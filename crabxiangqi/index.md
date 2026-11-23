@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của CrabXiangqi
 
-Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 09/10/2026.
+Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 23/11/2026.
 
 CrabXiangqi là game cờ tướng chơi offline cho Android, iPhone và iPad. Trên Google Play, app do
 **HaDoSolution** phát hành; trên App Store, người bán là **Luan Vo**. Mỗi bên chịu trách nhiệm về dữ
@@ -87,15 +87,19 @@ và quảng cáo vẫn hiện nhưng không dựa trên mã ấy. App không xin
 - vị trí gần đúng, do Google suy ra từ địa chỉ IP đã được che bớt;
 - màn hình đã mở và phiên sử dụng;
 - các sự kiện trong game: bắt đầu và kết thúc một ván (chế độ chơi, cấp độ máy, thời gian, kết
-  quả, số nước), dùng gợi ý, đi lại, hoàn thành một bài học, và đổi một cài đặt (tên cài đặt và
+  quả, số nước), dùng gợi ý, đi lại, hoàn thành một bài học, giải xong một bài cờ thế (mã bài, số
+  lần thử, có phải lần đầu giải không), mở một ván trong lịch sử, bật hay tắt việc chấm nước đi, app
+  mời bạn chấm điểm (sau một ván thắng hay sau một bài cờ thế), và đổi một cài đặt (tên cài đặt và
   giá trị mới).
 
 Các sự kiện này không chứa nước đi, tên hay bất cứ thứ gì bạn nhập vào. Chúng tôi chỉ xem chúng ở
-dạng tổng hợp. Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ, lựa chọn của bạn trong biểu mẫu
-ở mục 2 cũng quyết định Firebase được lưu những gì kể từ lúc đó. Biểu mẫu hiện ra sau khi app đã khởi
-động, nên trước khi bạn trả lời, Firebase có thể đã ghi các sự kiện tự động của nó, như lần đầu mở
-app (`first_open`) và một phiên sử dụng bắt đầu (`session_start`). Các sự kiện này chỉ mang các mã
-nhận dạng và vị trí gần đúng nêu ở trên, không có gì về ván cờ của bạn.
+dạng tổng hợp. Hộp chấm điểm là của Google Play hoặc App Store: số sao và lời nhận xét bạn gửi đi
+thẳng tới cửa hàng theo điều khoản của họ, và app không nhận được chúng. Ở Khu vực Kinh tế Châu Âu,
+Vương quốc Anh và Thuỵ Sĩ, lựa chọn của bạn trong biểu mẫu ở mục 2 cũng quyết định Firebase được lưu
+những gì kể từ lúc đó. Biểu mẫu hiện ra sau khi app đã khởi động, nên trước khi bạn trả lời,
+Firebase có thể đã ghi các sự kiện tự động của nó, như lần đầu mở app (`first_open`) và một phiên sử
+dụng bắt đầu (`session_start`). Các sự kiện này chỉ mang các mã nhận dạng và vị trí gần đúng nêu ở
+trên, không có gì về ván cờ của bạn.
 
 ## 4. Báo cáo sự cố — Firebase Crashlytics
 
@@ -164,14 +168,13 @@ Khi chính sách này đổi, chúng tôi cập nhật trang này và ngày có 
 
 ## 10. Liên hệ
 
-- Bản trên Google Play: HaDoSolution — hadosolution@gmail.com
-- Bản trên App Store: Luan Vo — hadosolution@gmail.com
+Email: hadosolution@gmail.com
 
 ---
 
 # CrabXiangqi Privacy Policy
 
-Effective 29 September 2026. Last updated 9 October 2026.
+Effective 29 September 2026. Last updated 23 November 2026.
 
 CrabXiangqi is an offline Xiangqi (Chinese chess) game for Android, iPhone and iPad. On Google Play
 it is published by **HaDoSolution**; on the App Store the seller is **Luan Vo**. Each is responsible
@@ -258,15 +261,19 @@ for Firebase:
 - your approximate location, which Google derives from a masked IP address;
 - which screens you open, and your sessions;
 - in-game events: starting and finishing a game (mode, AI level, time limit, result, number of
-  moves), using a hint, taking back a move, completing a lesson, and changing a setting (the
-  setting's name and new value).
+  moves), using a hint, taking back a move, completing a lesson, solving a puzzle (the puzzle's ID,
+  the number of tries, and whether it was the first solve), opening a game from your history,
+  turning move analysis on or off, the app inviting you to rate it (after a win or after a puzzle),
+  and changing a setting (the setting's name and new value).
 
-These events contain no moves, names or anything you type. We only look at them in aggregate. In
-the European Economic Area, the United Kingdom and Switzerland, your choice in the form described
-in section 2 also decides what Firebase may store from then on. The form appears once the app has
-started, so before you answer it Firebase may already record its automatic events, such as the app
-being opened for the first time (`first_open`) and the start of a session (`session_start`). Those
-carry only the identifiers and approximate location listed above, and nothing about your games.
+These events contain no moves, names or anything you type. We only look at them in aggregate. The
+rating prompt belongs to Google Play or the App Store: the stars and review you submit go straight
+to the store under its terms, and the app never receives them. In the European Economic Area, the
+United Kingdom and Switzerland, your choice in the form described in section 2 also decides what
+Firebase may store from then on. The form appears once the app has started, so before you answer it
+Firebase may already record its automatic events, such as the app being opened for the first time
+(`first_open`) and the start of a session (`session_start`). Those carry only the identifiers and
+approximate location listed above, and nothing about your games.
 
 ## 4. Crash reports — Firebase Crashlytics
 
@@ -336,5 +343,4 @@ When this policy changes, we update this page and the effective date at the top.
 
 ## 10. Contact
 
-- Google Play version: HaDoSolution — hadosolution@gmail.com
-- App Store version: Luan Vo — hadosolution@gmail.com
+Email: hadosolution@gmail.com
