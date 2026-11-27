@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của Lời Vọng Cổ
 
-Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 28/10/2026.
+Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 23/11/2026.
 
 Lời Vọng Cổ là ứng dụng tra cứu lời vọng cổ, cải lương xem được khi không có mạng, do
 **HaDoSolution** phát hành trên Google Play. Chính sách này nói rõ app lưu gì trên máy bạn, gửi gì
@@ -88,7 +88,10 @@ Google:
 - vị trí gần đúng, do Google suy ra từ địa chỉ IP;
 - các sự kiện tự động: lần đầu mở app, phiên sử dụng, màn hình đã mở, cập nhật app;
 - một lần duy nhất sau khi nâng cấp lên 3.0.0: **số** bài yêu thích đã được chuyển sang bản mới — chỉ
-  là con số, không có tên bài.
+  là con số, không có tên bài;
+- từ bản 3.0.6, khi bạn mở một bài, bấm tìm hay chạm một kết quả tìm, gửi yêu cầu bài hát, hay app
+  tải được dữ liệu bài hát mới: chỉ **loại thao tác** — bài mở từ danh sách nào, tìm theo kiểu nào
+  (soạn giả, lời, tên bài) và có ra bài không, số bản dữ liệu — không có tên bài hay từ khoá.
 
 App không gửi tên bài bạn xem hay từ khoá bạn tìm. Các sự kiện này không chứa tên, email hay bất cứ
 thứ gì nhận ra bạn. Chúng tôi chỉ xem chúng ở dạng tổng hợp.
@@ -191,7 +194,7 @@ HaDoSolution — hadosolution@gmail.com
 
 # Lời Vọng Cổ Privacy Policy
 
-Effective 28 October 2026. Last updated 28 October 2026.
+Effective 28 October 2026. Last updated 23 November 2026.
 
 Lời Vọng Cổ is an offline lyrics app for Vietnamese vọng cổ and cải lương opera songs, published on
 Google Play by **HaDoSolution**. This policy explains what the app stores on your device, what it
@@ -279,7 +282,11 @@ automatically sends Google:
 - your approximate location, which Google derives from your IP address;
 - automatic events: first open, sessions, screens viewed, app updates;
 - once, after upgrading to 3.0.0: the **number** of favourite songs carried over to the new version —
-  a count only, with no song titles.
+  a count only, with no song titles;
+- from version 3.0.6, when you open a song, run a search or tap a search result, send a song request,
+  or the app downloads new song data: only the **kind of action** — which list the song was opened
+  from, which kind of search (lyricist, lyrics, title) and whether it found a song, the data release
+  number — with no song titles or search words.
 
 The app does not send the titles of songs you read or the words you search for. These events contain
 no names, email addresses or anything that identifies you. We only look at them in aggregate.
