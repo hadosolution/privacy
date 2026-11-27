@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của Lời Vọng Cổ
 
-Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 23/11/2026.
+Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 28/11/2026.
 
 Lời Vọng Cổ là ứng dụng tra cứu lời vọng cổ, cải lương xem được khi không có mạng, do
 **HaDoSolution** phát hành trên Google Play. Chính sách này nói rõ app lưu gì trên máy bạn, gửi gì
@@ -177,10 +177,10 @@ Lời Vọng Cổ không nhắm tới trẻ em dưới 13 tuổi. Chúng tôi kh
 ## 10. Quyền của bạn
 
 Vì app không có tài khoản, chúng tôi không có cách nào gắn dữ liệu ở mục 2 và 3 với một người cụ
-thể, nên cũng không tra ra được dữ liệu của riêng bạn để xoá theo yêu cầu. Bạn vẫn kiểm soát được:
-xoá lịch sử hoặc toàn bộ dữ liệu trên máy (mục 1), đặt lại mã quảng cáo (mục 2), tắt tự tải dữ liệu
-(mục 6). Muốn xoá một yêu cầu bài hát hay thư góp ý đã gửi, hoặc có câu hỏi khác, hãy viết cho chúng
-tôi theo địa chỉ ở mục 12.
+thể. Chúng tôi không cung cấp cách yêu cầu xoá dữ liệu, kể cả yêu cầu bài hát và thư góp ý đã gửi
+(mục 5). Bạn vẫn kiểm soát được: xoá lịch sử hoặc toàn bộ dữ liệu trên máy (mục 1), đặt lại mã quảng
+cáo (mục 2), tắt tự tải dữ liệu (mục 6). Có câu hỏi về chính sách này, hãy viết cho chúng tôi theo
+địa chỉ ở mục 12.
 
 ## 11. Thay đổi chính sách
 
@@ -194,7 +194,7 @@ HaDoSolution — hadosolution@gmail.com
 
 # Lời Vọng Cổ Privacy Policy
 
-Effective 28 October 2026. Last updated 23 November 2026.
+Effective 28 October 2026. Last updated 28 November 2026.
 
 Lời Vọng Cổ is an offline lyrics app for Vietnamese vọng cổ and cải lương opera songs, published on
 Google Play by **HaDoSolution**. This policy explains what the app stores on your device, what it
@@ -374,10 +374,10 @@ under 13.
 ## 10. Your rights
 
 Because the app has no accounts, we have no way to link the data in sections 2 and 3 to a particular
-person, so we cannot look up your data to delete it on request. You stay in control: clear your
-history or all data on your device (section 1), reset your advertising ID (section 2), and turn off
-automatic downloads (section 6). To have a song request or feedback email deleted, or for any other
-question, write to us at the address in section 12.
+person. We do not offer a way to request that data be deleted, including song requests and feedback
+emails already sent (section 5). You stay in control: clear your history or all data on your device
+(section 1), reset your advertising ID (section 2), and turn off automatic downloads (section 6). For
+any question about this policy, write to us at the address in section 12.
 
 ## 11. Changes to this policy
 
