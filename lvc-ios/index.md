@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Lời Vọng Cổ
 
 # Chính sách quyền riêng tư – Lời Vọng Cổ
 
-*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 23/11/2026. English version at the end of this page.*
+*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 29/11/2026. English version at the end of this page.*
 
 Ứng dụng **Lời Vọng Cổ** cho iPhone và iPad (sau đây gọi là "ứng dụng") do
 Luan Vo phát triển và phát hành. Chính sách này giải thích ứng dụng
@@ -16,8 +16,9 @@ xử lý dữ liệu của bạn như thế nào.
   hay bất kỳ thông tin cá nhân nào.
 - Lời bài, danh sách yêu thích và thiết lập của bạn **nằm trên máy của bạn**,
   không được gửi đi đâu.
-- Ứng dụng hiển thị **quảng cáo của Google AdMob**. Google có thể thu thập một
-  số dữ liệu thiết bị để hiển thị và đo lường quảng cáo, như mô tả bên dưới.
+- Ứng dụng hiển thị **quảng cáo** từ các mạng Unity LevelPlay, Start.io và
+  Google AdMob. Các mạng này có thể thu thập một số dữ liệu thiết bị để hiển
+  thị và đo lường quảng cáo, như mô tả bên dưới.
 - Khi ứng dụng gặp lỗi và phải đóng, một **báo cáo sự cố** được gửi qua
   Firebase Crashlytics (Google) để chúng tôi sửa lỗi. Báo cáo không chứa thông
   tin về bạn.
@@ -41,7 +42,7 @@ Chúng tôi không nhận được các dữ liệu này. Xoá ứng dụng là 
 
 ## Kết nối mạng của ứng dụng
 
-Ngoài quảng cáo, báo cáo sự cố và thống kê sử dụng, ứng dụng chỉ dùng mạng trong bốn trường hợp:
+Ngoài quảng cáo, cấu hình quảng cáo, báo cáo sự cố và thống kê sử dụng, ứng dụng chỉ dùng mạng trong bốn trường hợp:
 
 1. **Kiểm tra máy chủ.** Khi mở, ứng dụng có thể gửi một yêu cầu tới máy chủ
    của chúng tôi để kiểm tra trạng thái của máy chủ.
@@ -89,20 +90,66 @@ số phiên, màn hình được xem và độ ổn định của từng phiên 
 
 - một mã ngẫu nhiên cho mỗi lần cài (app instance ID), không gắn với tên,
   email hay mã quảng cáo của bạn, và đổi khi bạn cài lại ứng dụng;
-- sự kiện sử dụng: lần mở đầu, phiên dùng, màn hình được xem, quảng cáo được
-  hiển thị;
+- sự kiện sử dụng: lần mở đầu, phiên dùng, màn hình được xem;
+- sự kiện quảng cáo: mạng quảng cáo nào được hỏi, có quảng cáo hay không,
+  quảng cáo nào được hiển thị và doanh thu ước tính của lượt hiển thị đó;
 - loại thiết bị, phiên bản hệ điều hành, phiên bản ứng dụng, ngôn ngữ;
 - vị trí ước lượng (quốc gia, thành phố) suy ra từ địa chỉ IP, không dùng GPS.
 
 Ứng dụng không gửi lên Analytics danh sách yêu thích, từ khoá bạn tìm hay nội
-dung yêu cầu bài hát. Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ,
-Analytics làm theo lựa chọn của bạn trong hộp thoại đồng ý (mục bên dưới). Cách Google xử lý dữ liệu Firebase:
+dung yêu cầu bài hát. Cách Google xử lý dữ liệu Firebase:
 <https://firebase.google.com/support/privacy>.
 
-## Quảng cáo (Google AdMob)
+## Cấu hình quảng cáo (Firebase Remote Config)
 
-Ứng dụng dùng Google Mobile Ads SDK (AdMob) để hiển thị banner quảng cáo.
-Theo khai báo của Google, SDK này có thể thu thập:
+Ứng dụng tải cấu hình quảng cáo — mạng quảng cáo nào được dùng, theo thứ tự
+nào, cách nhau bao lâu — qua **Firebase Remote Config** (Google), để chúng tôi
+đổi được cấu hình mà không cần ra bản cập nhật. Yêu cầu mang mã cài đặt ngẫu
+nhiên của Firebase (Firebase installation ID), không gắn với danh tính của bạn,
+để chọn cấu hình trả về. Cấu hình chỉ chứa thiết lập quảng cáo, không chứa
+thông tin về bạn. Cách Google xử lý dữ liệu Firebase:
+<https://firebase.google.com/support/privacy>.
+
+## Quảng cáo
+
+Ứng dụng hiển thị banner và quảng cáo toàn màn hình qua các mạng quảng cáo
+dưới đây. Mỗi lần ứng dụng chỉ hỏi một mạng; mạng tiếp theo chỉ được hỏi khi
+mạng trước không có quảng cáo. Mạng nào được dùng và theo thứ tự nào có thể
+thay đổi qua cấu hình ở mục trên.
+
+Ứng dụng **không** xin quyền App Tracking Transparency, nên không mạng nào đọc
+được mã nhận dạng quảng cáo (IDFA) của bạn. Ứng dụng cũng không xin quyền vị
+trí, nên các mạng không dùng được GPS.
+
+### Unity LevelPlay (Unity, trước đây là ironSource)
+
+Theo khai báo của Unity, SDK có thể thu thập:
+
+- mã nhận dạng thiết bị dùng cho quảng cáo;
+- dữ liệu quảng cáo và tương tác với quảng cáo (quảng cáo nào được hiển thị,
+  được chạm);
+- dữ liệu hiệu năng.
+
+Kèm theo là thư viện Unity Ad Quality, dùng mã nhận dạng thiết bị, dữ liệu
+hiệu năng và chẩn đoán để kiểm chất lượng quảng cáo hiển thị.
+
+Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng ứng dụng của Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+
+### Start.io
+
+Theo khai báo của Start.io, SDK có thể thu thập:
+
+- vị trí ước lượng suy ra từ địa chỉ IP;
+- mã nhận dạng thiết bị dùng cho quảng cáo;
+- dữ liệu quảng cáo và tương tác với quảng cáo;
+- dữ liệu khác phục vụ quảng cáo;
+- dữ liệu chẩn đoán: lỗi.
+
+Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng cuối của Start.io](https://www.start.io/policy/privacy-policy-site/)
+
+### Google AdMob
+
+Theo khai báo của Google, Google Mobile Ads SDK (AdMob) có thể thu thập:
 
 - vị trí ước lượng suy ra từ địa chỉ IP (không dùng GPS);
 - mã nhận dạng thiết bị dùng cho quảng cáo;
@@ -110,21 +157,20 @@ Theo khai báo của Google, SDK này có thể thu thập:
 - dữ liệu chẩn đoán: lỗi, hiệu năng.
 
 Google dùng dữ liệu này để hiển thị quảng cáo, đo lường hiệu quả quảng cáo và
-phân tích. Ứng dụng **không** xin quyền App Tracking Transparency, nên SDK
-không đọc được IDFA của bạn.
+phân tích.
 
 Tìm hiểu thêm:
 
 - [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy?hl=vi)
 - [Cách Google sử dụng dữ liệu từ các ứng dụng dùng dịch vụ của Google](https://policies.google.com/technologies/partner-sites?hl=vi)
 
-### Người dùng ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ
+### Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ
 
-Trước khi nạp quảng cáo, ứng dụng dùng nền tảng quản lý sự đồng ý của Google
-(User Messaging Platform) để hỏi bạn có đồng ý cho Google dùng dữ liệu cho
-quảng cáo và thống kê hay không. Trước khi bạn chọn, hoặc khi bạn không
-đồng ý, Analytics không lưu mã cài đặt và chỉ gửi tín hiệu không định danh. Bạn có thể thay đổi lựa chọn bất cứ lúc nào: mở menu **☰** trên
-màn hình chính, chọn **Quyền riêng tư**.
+Với người dùng ở các khu vực này, ứng dụng không hiển thị quảng cáo và không
+khởi động bộ công cụ quảng cáo nào, nên không gửi dữ liệu nào cho các mạng quảng
+cáo. Firebase Analytics chạy ở chế độ không được đồng ý (không lưu dữ liệu phân
+tích hay quảng cáo trên thiết bị). Ứng dụng nhận biết khu vực từ quốc gia của tài
+khoản App Store, vùng và múi giờ cài trên thiết bị; không dùng vị trí.
 
 ## Trẻ em
 
@@ -134,9 +180,9 @@ dữ liệu của trẻ em.
 ## Quyền của bạn
 
 Chúng tôi không lưu dữ liệu cá nhân của bạn, nên không có gì để chúng tôi
-cung cấp, sửa hay xoá. Với dữ liệu quảng cáo do Google xử lý, bạn có thể dùng
-các công cụ của Google ở các liên kết bên trên, hoặc đặt lại mã nhận dạng
-quảng cáo trong Cài đặt của iPhone/iPad. Mọi câu hỏi, hãy liên hệ chúng tôi.
+cung cấp, sửa hay xoá. Với dữ liệu quảng cáo do Unity, Start.io hay Google xử
+lý, bạn có thể dùng các công cụ của từng bên ở các liên kết bên trên, hoặc đặt
+lại mã nhận dạng quảng cáo trong Cài đặt của iPhone/iPad. Mọi câu hỏi, hãy liên hệ chúng tôi.
 
 ## Thay đổi chính sách
 
@@ -156,7 +202,7 @@ chúng tôi hỗ trợ dễ hơn. Ứng dụng không tự gửi thư: bạn xem
 
 # Privacy Policy – Lời Vọng Cổ (English)
 
-*Effective October 30, 2026, updated November 23, 2026.*
+*Effective October 30, 2026, updated November 29, 2026.*
 
 **Lời Vọng Cổ** for iPhone and iPad (the "app") is developed and published by
 Luan Vo. This policy explains how the app handles your data.
@@ -166,8 +212,9 @@ Luan Vo. This policy explains how the app handles your data.
 - The app has **no accounts** and never asks for your name, email, phone
   number or any other personal information.
 - Lyrics, your favourites and your settings **stay on your device**.
-- The app shows **Google AdMob ads**. Google may collect some device data to
-  serve and measure ads, as described below.
+- The app shows **ads** from the Unity LevelPlay, Start.io and Google AdMob
+  networks. These networks may collect some device data to serve and measure
+  ads, as described below.
 - When the app hits an error and has to close, a **crash report** is sent
   through Firebase Crashlytics (Google) so we can fix it. Reports contain no
   information about you.
@@ -187,7 +234,7 @@ We never receive this data. Deleting the app deletes it.
 
 ## Network use by the app
 
-Apart from ads, crash reports and usage statistics, the app uses the network in four cases only:
+Apart from ads, ad configuration, crash reports and usage statistics, the app uses the network in four cases only:
 
 1. **Server check.** On launch, the app may send a request to our server
    to check the server's status. The request carries no device identifier, name or any information about you. Like any
@@ -232,35 +279,72 @@ The app uses **Google Analytics for Firebase** (Google) to count users,
 sessions, screens viewed and the stability of each version. The data
 includes: a random ID for each installation (app instance ID) that is not
 tied to your name, email or advertising identifier and changes when you
-reinstall the app; usage events (first open, sessions, screens viewed, ads
-shown); device model, operating system version, app version and language;
+reinstall the app; usage events (first open, sessions, screens viewed); ad
+events (which ad network was asked, whether it had an ad, which ad was
+shown and its estimated revenue); device model, operating system version, app version and language;
 and approximate location (country, city) derived from the IP address, no
 GPS. The app never sends your favourites, your searches or the content of
-your song requests to Analytics. In the EEA, the UK and Switzerland,
-Analytics follows your choice in the consent dialog (see below).
+your song requests to Analytics.
 How Google handles Firebase data: <https://firebase.google.com/support/privacy>.
 
-## Advertising (Google AdMob)
+## Ad configuration (Firebase Remote Config)
 
-The app uses the Google Mobile Ads SDK (AdMob) to show banner ads. According
-to Google's disclosure, the SDK may collect: approximate location derived
-from the IP address (no GPS), device identifiers used for advertising, ad
-interaction data (which ads were shown or tapped), and diagnostic data
-(crashes, performance). Google uses this data for advertising, ad measurement
-and analytics. The app does **not** request App Tracking Transparency
-permission, so the SDK cannot read your IDFA.
+The app downloads its ad configuration — which ad networks are used, in what
+order and how far apart — through **Firebase Remote Config** (Google), so we
+can change it without releasing an update. The request carries a random
+Firebase installation ID, not tied to your identity, used to pick the
+configuration to return. The configuration holds only ad settings and no
+information about you. How Google handles Firebase data:
+<https://firebase.google.com/support/privacy>.
+
+## Advertising
+
+The app shows banner and full-screen ads through the ad networks below. It
+asks one network at a time; the next network is asked only when the previous
+one has no ad. Which networks are used, and in what order, can change through
+the configuration described above.
+
+The app does **not** request App Tracking Transparency permission, so no
+network can read your advertising identifier (IDFA). The app does not request
+location permission either, so no network can use GPS.
+
+### Unity LevelPlay (Unity, formerly ironSource)
+
+According to Unity's disclosure, the SDK may collect: device identifiers used
+for advertising, advertising and ad interaction data (which ads were shown or
+tapped), and performance data. It comes with the Unity Ad Quality library,
+which uses device identifiers, performance and diagnostic data to check the
+quality of the ads shown.
+
+Learn more: [Unity Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+
+### Start.io
+
+According to Start.io's disclosure, the SDK may collect: approximate location
+derived from the IP address, device identifiers used for advertising,
+advertising and ad interaction data, other data used for advertising, and
+diagnostic data (crashes).
+
+Learn more: [Start.io End User Privacy Policy](https://www.start.io/policy/privacy-policy-site/)
+
+### Google AdMob
+
+According to Google's disclosure, the Google Mobile Ads SDK (AdMob) may
+collect: approximate location derived from the IP address, device identifiers
+used for advertising, ad interaction data (which ads were shown or tapped),
+and diagnostic data (crashes, performance). Google uses this data for
+advertising, ad measurement and analytics.
 
 Learn more: [Google Privacy Policy](https://policies.google.com/privacy) ·
 [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)
 
-### Users in the EEA, the UK and Switzerland
+### The EEA, the UK and Switzerland
 
-Before loading ads, the app uses Google's consent management platform (User
-Messaging Platform) to ask whether you consent to Google using your data for
-advertising and analytics. Until you choose, or if you decline, Analytics
-stores no installation ID and sends only signals without identifiers. You
-can change your choice at any time from the **☰** menu on the main screen →
-**Quyền riêng tư** (Privacy).
+For users in these regions the app shows no ads and starts no advertising SDK,
+so no data is sent to ad networks. Firebase Analytics runs with consent denied
+(no analytics or advertising storage on the device). The app infers the region
+from the App Store account country and the region and time zone set on the
+device; it does not use location.
 
 ## Children
 
@@ -270,9 +354,9 @@ data from children.
 ## Your rights
 
 We do not store your personal data, so there is nothing for us to provide,
-correct or delete. For advertising data processed by Google, use Google's
-tools linked above or reset your advertising identifier in your device's
-Settings. For any question, contact us.
+correct or delete. For advertising data processed by Unity, Start.io or
+Google, use each party's tools linked above or reset your advertising
+identifier in your device's Settings. For any question, contact us.
 
 ## Changes
 
