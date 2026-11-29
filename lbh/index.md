@@ -2,15 +2,16 @@
 
 # Chính sách quyền riêng tư của Lời Bài Hát
 
-Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 28/11/2026.
+Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 30/11/2026.
 
 Lời Bài Hát là ứng dụng tra cứu lời bài hát Việt Nam xem được khi không có mạng, do
 **HaDoSolution** phát hành trên Google Play. Chính sách này nói rõ app lưu gì trên máy bạn, gửi gì
 ra ngoài, gửi cho ai, và bạn thay đổi điều đó bằng cách nào.
 
 Chính sách áp dụng cho **phiên bản 3.0.0 trở đi**. Trong thời gian bản 3.0.0 được phát hành dần, một
-số máy còn chạy phiên bản 2.6; chỗ nào phiên bản 2.6 làm khác, chính sách ghi rõ ở đó. Bạn xem
-phiên bản đang dùng ở *Cài đặt → Thông tin ứng dụng → Phiên bản*.
+số máy còn chạy phiên bản 2.6; chỗ nào phiên bản 2.6 làm khác, chính sách ghi rõ ở đó. Phiên bản
+3.1.0 đổi mạng quảng cáo và cách làm ở châu Âu (mục 2); chỗ nào các bản 3.0.x làm khác, chính sách
+cũng ghi rõ. Bạn xem phiên bản đang dùng ở *Cài đặt → Thông tin ứng dụng → Phiên bản*.
 
 ## Tóm tắt
 
@@ -18,8 +19,10 @@ phiên bản đang dùng ở *Cài đặt → Thông tin ứng dụng → Phiên
   nào để nhận ra bạn.
 - Bài yêu thích, lịch sử xem, lịch sử tìm kiếm và cài đặt **nằm trên máy bạn**. Chúng tôi không có
   bản sao nào.
-- App hiện **quảng cáo** của Google AdMob, gửi **số liệu sử dụng** cho Google Analytics for Firebase
-  và **báo cáo sự cố** cho Firebase Crashlytics.
+- App hiện **quảng cáo** của Unity LevelPlay và Start.io (Google AdMob có thể được bật lại), gửi **số
+  liệu sử dụng** cho Google Analytics for Firebase và **báo cáo sự cố** cho Firebase Crashlytics.
+- **Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ, app không hiện quảng cáo** và đặt Google
+  Analytics ở trạng thái từ chối (mục 2, 3).
 - Khi bạn **gửi yêu cầu bài hát**, nội dung bạn gõ được gửi về máy chủ của chúng tôi, kèm một mã
   ngẫu nhiên của lần cài để app báo cho bạn khi bài đã có (mục 5).
 - App **tải dữ liệu bài hát mới** từ máy chủ của chúng tôi hoặc từ GitHub; việc tải không gửi gì về
@@ -51,32 +54,50 @@ yêu thích ra một tệp ở thư mục gốc của bộ nhớ chung — nơi 
 đọc được; tệp chỉ chứa danh sách bài. Từ Android 10 trở đi, Android không cho app ghi vào đó nữa,
 nên mục này không còn tạo ra tệp nào.
 
-## 2. Quảng cáo — Google AdMob
+## 2. Quảng cáo — Unity LevelPlay, Start.io, Google AdMob
 
 App hiện một dải quảng cáo ở cuối danh sách bài và màn xem lời, và một quảng cáo toàn màn hình
-trước khi mở màn *Yêu cầu bài hát*. Để hiện và đo quảng cáo, SDK Google Mobile Ads **tự thu thập**
-và gửi cho Google:
+trước khi mở màn *Yêu cầu bài hát*. Từ phiên bản 3.1.0, quảng cáo đến từ **Unity LevelPlay** (mạng
+ironSource Ads của Unity), và từ **Start.io** khi LevelPlay không có quảng cáo. **Google AdMob** có
+thể được bật lại thay cho hai mạng đó mà không cần bản cập nhật. SDK của một mạng chỉ khởi động khi
+tới lượt mạng đó. Để hiện và đo quảng cáo, SDK của mạng đang dùng **tự thu thập** và gửi cho bên
+cung cấp mạng:
 
-- địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố);
+- địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố); Start.io cũng có thể ước
+  đoán từ mạng Wi-Fi máy đang kết nối;
 - mã quảng cáo Android (Advertising ID) và mã App set ID;
 - tương tác với app và với quảng cáo: mở app, chạm, lượt xem quảng cáo;
 - thông tin chẩn đoán về hiệu năng của app và của SDK.
 
-Google dùng các dữ liệu này để hiện quảng cáo, đo hiệu quả quảng cáo và chống gian lận. Cách Google
-xử lý chúng nằm ở [Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của
+App không có quyền vị trí, nên không mạng nào lấy được vị trí chính xác của bạn. App cũng không cho
+SDK quảng cáo xem danh sách các ứng dụng đã cài trên máy.
+
+Các bên này dùng dữ liệu để hiện quảng cáo, đo hiệu quả quảng cáo và chống gian lận, và có thể chia
+sẻ tiếp cho nhà quảng cáo và đối tác quảng cáo của họ. Cách họ xử lý dữ liệu nằm ở [Chính sách quyền
+riêng tư cho người chơi và người dùng ứng dụng của
+Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy), [Chính sách quyền riêng tư
+cho người dùng cuối của Start.io](https://www.start.io/policy/privacy-policy/) và [Cách Google sử
+dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của
 Google](https://policies.google.com/technologies/partner-sites).
 
-**Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ**, lần đầu mở app sẽ hiện biểu mẫu
-của Google để bạn đồng ý hoặc từ chối quảng cáo cá nhân hoá trước khi quảng cáo được tải. Bạn đổi
-lựa chọn đó bất cứ lúc nào ở *Cài đặt → Quyền riêng tư quảng cáo*; lựa chọn cũng được chuyển cho
-Google Analytics for Firebase (mục 3).
+**Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ**, từ phiên bản 3.1.0 app không
+hiện quảng cáo và không khởi động SDK quảng cáo nào, nên không gửi dữ liệu nào ở mục này; Google
+Analytics for Firebase được đặt ở trạng thái từ chối (mục 3). App nhận ra bạn đang ở đó qua quốc gia
+của SIM, quốc gia của mạng di động, vùng cài trong máy và múi giờ, **không dùng vị trí**, và xét lại
+mỗi khi bạn mở app hoặc quay lại app. Chỉ cần một trong các dấu hiệu đó chỉ vào các nơi này, app coi
+như bạn đang ở đó.
+
+*Phiên bản 3.0.x:* quảng cáo chỉ đến từ Google AdMob. Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và
+Thuỵ Sĩ, lần đầu mở app hiện biểu mẫu của Google để bạn đồng ý hoặc từ chối quảng cáo cá nhân hoá
+trước khi quảng cáo được tải; bạn đổi lựa chọn ở *Cài đặt → Quyền riêng tư quảng cáo*, và lựa chọn
+được chuyển cho Google Analytics for Firebase.
 
 **Ở mọi nơi**, bạn có thể đặt lại hoặc xoá mã quảng cáo ở *Cài đặt Android → Google → Quảng cáo*
 (tên mục khác nhau đôi chút giữa các máy); khi mã quảng cáo bị xoá, quảng cáo không còn được cá nhân
 hoá theo mã đó.
 
-*Phiên bản 2.6:* không có biểu mẫu đồng ý; cách đặt lại mã quảng cáo ở trên là cách tắt quảng cáo cá
-nhân hoá.
+*Phiên bản 2.6:* quảng cáo chỉ đến từ Google AdMob, không có biểu mẫu đồng ý; cách đặt lại mã quảng
+cáo ở trên là cách tắt quảng cáo cá nhân hoá.
 
 ## 3. Số liệu sử dụng và báo cáo sự cố — Google Analytics for Firebase, Firebase Crashlytics
 
@@ -91,10 +112,18 @@ Google:
   là con số, không có tên bài;
 - từ bản 3.0.6, khi bạn mở một bài, bấm tìm hay chạm một kết quả tìm, gửi yêu cầu bài hát, hay app
   tải được dữ liệu bài hát mới: chỉ **loại thao tác** — bài mở từ danh sách nào, tìm theo kiểu nào
-  (soạn giả, lời, tên bài) và có ra bài không, số bản dữ liệu — không có tên bài hay từ khoá.
+  (soạn giả, lời, tên bài) và có ra bài không, số bản dữ liệu — không có tên bài hay từ khoá;
+- từ bản 3.1.0, diễn biến của quảng cáo: mạng nào được thử, quảng cáo có tải được và được hiện không,
+  vì sao một quảng cáo bị bỏ qua, và doanh thu ước tính của mỗi lượt hiển thị.
 
 App không gửi tên bài bạn xem hay từ khoá bạn tìm. Các sự kiện này không chứa tên, email hay bất cứ
 thứ gì nhận ra bạn. Chúng tôi chỉ xem chúng ở dạng tổng hợp.
+
+Từ phiên bản 3.1.0, nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ (nhận ra như ở mục
+2), app báo cho Google Analytics for Firebase rằng bạn **không đồng ý** cho lưu trữ phân tích, lưu
+trữ quảng cáo, dữ liệu người dùng cho quảng cáo và quảng cáo cá nhân hoá (chế độ đồng ý — *consent
+mode* — của Google), kể cả khi trước đó bạn đã dùng app ở nơi khác. Google xử lý dữ liệu đó theo chế
+độ ấy.
 
 *Phiên bản 2.6* gửi đúng các sự kiện tự động ở trên, trừ số bài yêu thích chuyển sang bản mới.
 
@@ -113,9 +142,11 @@ Báo cáo không chứa bài yêu thích, từ khoá tìm kiếm hay bất cứ 
 
 App xin quyền truy cập Internet và trạng thái mạng (để hiện quảng cáo, gửi yêu cầu bài hát và tải
 dữ liệu bài hát mới), quyền rung (khi nhấn giữ một bài để lưu yêu thích), và quyền dùng mã quảng cáo
-(cho mục 2). Thư viện chạy việc nền của Android thêm quyền giữ máy thức trong lúc một lần tải dữ liệu
-đang chạy. App **không** xin quyền đọc bộ nhớ chung, quyền thông báo hay quyền đọc trạng thái điện
-thoại, và không đọc số điện thoại, mã IMEI hay danh bạ của bạn.
+(cho mục 2). SDK quảng cáo khai thêm các quyền quảng cáo của Android (Privacy Sandbox: mã quảng cáo,
+đo lường, chủ đề quan tâm) và, từ bản 3.1.0, quyền đọc trạng thái Wi-Fi (Start.io). Thư viện chạy
+việc nền của Android thêm quyền giữ máy thức trong lúc một lần tải dữ liệu đang chạy. App **không**
+xin quyền vị trí, quyền đọc bộ nhớ chung, quyền thông báo hay quyền đọc trạng thái điện thoại, và
+không đọc số điện thoại, mã IMEI hay danh bạ của bạn.
 
 *Phiên bản 2.6* xin thêm quyền đọc và ghi bộ nhớ chung cho mục sao lưu cũ ở mục 1.
 
@@ -154,15 +185,16 @@ Dữ liệu tải về được ký số và kiểm tra trước khi dùng.
 
 ## 7. Chia sẻ dữ liệu
 
-Dữ liệu ở mục 2 và 3 đi tới Google, bên cung cấp các dịch vụ ấy; với quảng cáo, Google có thể chia
-sẻ tiếp dữ liệu ở mục 2 theo chính sách của Google đã dẫn ở đó. Yêu cầu bài hát và thư góp ý chỉ tới
+Dữ liệu ở mục 2 đi tới bên cung cấp mạng quảng cáo đang hiện quảng cáo cho bạn — Unity, Start.io
+hoặc Google — và họ có thể chia sẻ tiếp theo chính sách đã dẫn ở đó. Dữ liệu ở mục 3 đi tới Google,
+bên cung cấp các dịch vụ ấy. Yêu cầu bài hát và thư góp ý chỉ tới
 chúng tôi. Ngoài địa chỉ IP mà GitHub nhận khi app tải dữ liệu (mục 6), chúng tôi không gửi dữ liệu
 của bạn cho ai khác và không bán nó.
 
 ## 8. Bảo mật
 
-Mọi dữ liệu mà các SDK của Google gửi đi, mọi yêu cầu bài hát và mọi lần tải dữ liệu bài hát đều đi
-qua kết nối mã hoá.
+Mọi dữ liệu mà các SDK quảng cáo và Firebase gửi đi, mọi yêu cầu bài hát và mọi lần tải dữ liệu bài
+hát đều đi qua kết nối mã hoá: app không cho phép kết nối không mã hoá.
 
 ## 9. Trẻ em
 
@@ -174,8 +206,9 @@ Lời Bài Hát không nhắm tới trẻ em dưới 13 tuổi. Chúng tôi khô
 Vì app không có tài khoản, chúng tôi không có cách nào gắn dữ liệu ở mục 2 và 3 với một người cụ
 thể. Chúng tôi không cung cấp cách yêu cầu xoá dữ liệu, kể cả yêu cầu bài hát và thư góp ý đã gửi
 (mục 5). Bạn vẫn kiểm soát được: xoá lịch sử hoặc toàn bộ dữ liệu trên máy (mục 1), đặt lại mã quảng
-cáo (mục 2), tắt tự tải dữ liệu (mục 6). Có câu hỏi về chính sách này, hãy viết cho chúng tôi theo
-địa chỉ ở mục 12.
+cáo (mục 2), tắt tự tải dữ liệu (mục 6). Muốn hỏi Unity, Start.io hay Google về dữ liệu họ giữ, hãy
+dùng cách liên hệ trong chính sách của họ (mục 2). Có câu hỏi về chính sách này, hãy viết cho chúng
+tôi theo địa chỉ ở mục 12.
 
 ## 11. Thay đổi chính sách
 
@@ -189,15 +222,17 @@ HaDoSolution — hadosolution@gmail.com
 
 # Lời Bài Hát Privacy Policy
 
-Effective 28 October 2026. Last updated 28 November 2026.
+Effective 28 October 2026. Last updated 30 November 2026.
 
 Lời Bài Hát is an offline lyrics app for Vietnamese songs, published on
 Google Play by **HaDoSolution**. This policy explains what the app stores on your device, what it
 sends out, who receives it, and how you can change that.
 
 This policy covers **version 3.0.0 and later**. While version 3.0.0 is being rolled out, some devices
-still run version 2.6; wherever version 2.6 behaves differently, the policy says so. You can see your
-version under *Settings → App information → Version*.
+still run version 2.6; wherever version 2.6 behaves differently, the policy says so. Version 3.1.0
+changes the ad networks and what happens in Europe (section 2); wherever the 3.0.x versions behave
+differently, the policy says so too. You can see your version under *Settings → App information →
+Version*.
 
 ## In short
 
@@ -205,8 +240,11 @@ version under *Settings → App information → Version*.
   that identifies you.
 - Your favourite songs, viewing history, search history and settings **stay on your device**. We
   keep no copy.
-- The app shows **ads** from Google AdMob, sends **usage statistics** to Google Analytics for
-  Firebase and **crash reports** to Firebase Crashlytics.
+- The app shows **ads** from Unity LevelPlay and Start.io (Google AdMob may be switched back on),
+  sends **usage statistics** to Google Analytics for Firebase and **crash reports** to Firebase
+  Crashlytics.
+- **In the European Economic Area, the United Kingdom and Switzerland the app shows no ads** and sets
+  Google Analytics to denied (sections 2 and 3).
 - When you **request a song**, what you type is sent to our server, with a random per-install code
   the app uses to tell you when the song is ready (section 5).
 - The app **downloads new song data** from our server or from GitHub; downloading sends nothing about
@@ -240,32 +278,48 @@ list of favourite songs to a file at the root of shared storage, where other app
 storage can read it too; the file holds only the list of songs. From Android 10 onwards Android no
 longer lets the app write there, so this option no longer creates any file.
 
-## 2. Ads — Google AdMob
+## 2. Ads — Unity LevelPlay, Start.io, Google AdMob
 
 The app shows a banner at the bottom of the song lists and the lyrics screen, and one full-screen ad
-before the *Request a song* screen opens. To serve and measure those ads, the Google Mobile Ads SDK
-**automatically collects** and sends to Google:
+before the *Request a song* screen opens. From version 3.1.0 the ads come from **Unity LevelPlay**
+(Unity's ironSource Ads network), and from **Start.io** when LevelPlay has no ad. **Google AdMob** may
+be switched back on in their place without an app update. A network's SDK only starts when that
+network's turn comes. To serve and measure ads, the SDK of the network in use **automatically
+collects** and sends to that network's provider:
 
-- your IP address, which may be used to estimate your general location (country, city);
+- your IP address, which may be used to estimate your general location (country, city); Start.io may
+  also estimate it from the Wi-Fi network the device is connected to;
 - your Android advertising ID and app set ID;
 - interactions with the app and with ads: app launches, taps, ad views;
 - diagnostic information about the performance of the app and the SDK.
 
-Google uses this data to serve ads, measure them and prevent fraud. How Google handles it is
-described in [How Google uses information from sites or apps that use our
-services](https://policies.google.com/technologies/partner-sites).
+The app has no location permission, so no network can get your precise location. The app also does
+not let the ad SDKs see the list of apps installed on your device.
 
-**If you are in the European Economic Area, the United Kingdom or Switzerland**, the first time you
-open the app it shows Google's form so you can accept or refuse personalised ads before any ad is
-loaded. You can change that choice at any time in *Settings → Quyền riêng tư quảng cáo* (ad
-privacy); it is also passed on to Google Analytics for Firebase (section 3).
+These providers use the data to serve ads, measure them and prevent fraud, and may share it further
+with advertisers and their advertising partners. How they handle it is described in [Unity's Game
+Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy),
+[Start.io's End User Privacy Policy](https://www.start.io/policy/privacy-policy/) and [How Google uses
+information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
+
+**If you are in the European Economic Area, the United Kingdom or Switzerland**, from version 3.1.0
+the app shows no ads and starts no ad SDK, so none of the data in this section is sent; Google
+Analytics for Firebase is set to denied (section 3). The app recognises that you are there from your
+SIM's country, the mobile network's country, the device's region setting and its time zone — **not
+from your location** — and checks again each time you open or return to the app. If any one of those
+points to these places, the app treats you as being there.
+
+*Version 3.0.x:* ads come only from Google AdMob. In the European Economic Area, the United Kingdom
+and Switzerland, the first time you open the app it shows Google's form so you can accept or refuse
+personalised ads before any ad is loaded; you can change that choice in *Settings → Quyền riêng tư
+quảng cáo* (ad privacy), and it is passed on to Google Analytics for Firebase.
 
 **Everywhere**, you can reset or delete your advertising ID in *Android Settings → Google → Ads* (the
 exact menu name varies slightly between devices); once it is deleted, ads are no longer personalised
 by that ID.
 
-*Version 2.6:* shows no consent form; resetting your advertising ID as above is how you turn off
-personalised ads.
+*Version 2.6:* ads come only from Google AdMob, with no consent form; resetting your advertising ID as
+above is how you turn off personalised ads.
 
 ## 3. Usage statistics and crash reports — Google Analytics for Firebase, Firebase Crashlytics
 
@@ -281,10 +335,17 @@ automatically sends Google:
 - from version 3.0.6, when you open a song, run a search or tap a search result, send a song request,
   or the app downloads new song data: only the **kind of action** — which list the song was opened
   from, which kind of search (lyricist, lyrics, title) and whether it found a song, the data release
-  number — with no song titles or search words.
+  number — with no song titles or search words;
+- from version 3.1.0, what happens with ads: which network was tried, whether an ad loaded and was
+  shown, why an ad was skipped, and the estimated revenue of each impression.
 
 The app does not send the titles of songs you read or the words you search for. These events contain
 no names, email addresses or anything that identifies you. We only look at them in aggregate.
+
+From version 3.1.0, if you are in the European Economic Area, the United Kingdom or Switzerland
+(recognised as in section 2), the app tells Google Analytics for Firebase that you **do not consent**
+to analytics storage, ad storage, user data for ads and ad personalisation (Google's *consent mode*),
+even if you used the app elsewhere before. Google handles that data according to that mode.
 
 *Version 2.6* sends the same automatic events as above, without the count of favourites carried
 over to the new version.
@@ -304,9 +365,11 @@ The report contains no favourites, searches or anything you type.
 
 The app asks for internet and network-state access (to show ads, send song requests and download new
 song data), vibration (when you long-press a song to save it as a favourite), and access to the
-advertising ID (for section 2). Android's background-work library adds permission to keep the device
-awake while a data download is running. The app does **not** ask for shared-storage, notification or
-phone-state access, and does not read your phone number, IMEI or contacts.
+advertising ID (for section 2). The ad SDKs add Android's advertising permissions (Privacy Sandbox:
+advertising ID, attribution, topics) and, from version 3.1.0, Wi-Fi state access (Start.io).
+Android's background-work library adds permission to keep the device awake while a data download is
+running. The app does **not** ask for location, shared-storage, notification or phone-state access,
+and does not read your phone number, IMEI or contacts.
 
 *Version 2.6* also asks for read and write access to shared storage, for the old backup in section 1.
 
@@ -347,15 +410,16 @@ Downloaded data is digitally signed and checked before it is used.
 
 ## 7. Sharing
 
-The data in sections 2 and 3 goes to Google, which provides those services; for ads, Google may
-share the data in section 2 further under the Google policy linked there. Song requests and feedback
+The data in section 2 goes to the provider of the ad network serving your ads — Unity, Start.io or
+Google — which may share it further under the policy linked there. The data in section 3 goes to
+Google, which provides those services. Song requests and feedback
 emails reach only us. Apart from the IP address GitHub sees when the app downloads data (section 6),
 we send your data to no one else, and we do not sell it.
 
 ## 8. Security
 
-All data sent by the Google SDKs, every song request and every song data download travel over
-encrypted connections.
+All data sent by the ad SDKs and Firebase, every song request and every song data download travel
+over encrypted connections: the app does not allow unencrypted connections.
 
 ## 9. Children
 
@@ -367,8 +431,9 @@ under 13.
 Because the app has no accounts, we have no way to link the data in sections 2 and 3 to a particular
 person. We do not offer a way to request that data be deleted, including song requests and feedback
 emails already sent (section 5). You stay in control: clear your history or all data on your device
-(section 1), reset your advertising ID (section 2), and turn off automatic downloads (section 6). For
-any question about this policy, write to us at the address in section 12.
+(section 1), reset your advertising ID (section 2), and turn off automatic downloads (section 6). To
+ask Unity, Start.io or Google about the data they hold, use the contact details in their policies
+(section 2). For any question about this policy, write to us at the address in section 12.
 
 ## 11. Changes to this policy
 
