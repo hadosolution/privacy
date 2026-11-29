@@ -67,10 +67,13 @@ cung cấp mạng:
   đoán từ mạng Wi-Fi máy đang kết nối;
 - mã quảng cáo Android (Advertising ID) và mã App set ID;
 - tương tác với app và với quảng cáo: mở app, chạm, lượt xem quảng cáo;
-- thông tin chẩn đoán về hiệu năng của app và của SDK.
+- thông tin chẩn đoán về hiệu năng của app và của SDK;
+- thông tin về ứng dụng đã cài trên máy (Start.io): máy có một số ứng dụng nhất định hay không, ví
+  dụ ứng dụng can thiệp hệ thống hay bẻ khoá mua hàng, hoặc ứng dụng đang được quảng cáo, để chống
+  gian lận và đo quảng cáo. Từ Android 11, hệ điều hành chỉ cho SDK thấy những ứng dụng nó được
+  phép thấy; trên Android 10 trở xuống, SDK có thể thấy mọi ứng dụng đã cài.
 
-App không có quyền vị trí, nên không mạng nào lấy được vị trí chính xác của bạn. App cũng không cho
-SDK quảng cáo xem danh sách các ứng dụng đã cài trên máy.
+App không có quyền vị trí, nên không mạng nào lấy được vị trí chính xác của bạn.
 
 Các bên này dùng dữ liệu để hiện quảng cáo, đo hiệu quả quảng cáo và chống gian lận, và có thể chia
 sẻ tiếp cho nhà quảng cáo và đối tác quảng cáo của họ. Cách họ xử lý dữ liệu nằm ở [Chính sách quyền
@@ -296,10 +299,13 @@ collects** and sends to that network's provider:
   also estimate it from the Wi-Fi network the device is connected to;
 - your Android advertising ID and app set ID;
 - interactions with the app and with ads: app launches, taps, ad views;
-- diagnostic information about the performance of the app and the SDK.
+- diagnostic information about the performance of the app and the SDK;
+- information about apps installed on your device (Start.io): whether certain apps are present, such
+  as apps that modify the system or bypass in-app purchases, or the app being advertised, to prevent
+  fraud and measure ads. From Android 11 the operating system only lets the SDK see the apps it is
+  allowed to see; on Android 10 and earlier the SDK can see every installed app.
 
-The app has no location permission, so no network can get your precise location. The app also does
-not let the ad SDKs see the list of apps installed on your device.
+The app has no location permission, so no network can get your precise location.
 
 These providers use the data to serve ads, measure them and prevent fraud, and may share it further
 with advertisers and their advertising partners. How they handle it is described in [Unity's Game
