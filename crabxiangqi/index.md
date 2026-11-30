@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của CrabXiangqi
 
-Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 23/11/2026.
+Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 01/12/2026.
 
 CrabXiangqi là game cờ tướng chơi offline cho Android, iPhone và iPad. Trên Google Play, app do
 **HaDoSolution** phát hành; trên App Store, người bán là **Luan Vo**. Mỗi bên chịu trách nhiệm về dữ
@@ -15,11 +15,14 @@ cách nào. Chỗ nào Android và iPhone/iPad khác nhau, chính sách ghi riê
 - App **không có tài khoản** và không bao giờ hỏi tên, email, số điện thoại hay bất kỳ thông tin
   nào để nhận ra bạn.
 - Ván cờ, lịch sử ván và cài đặt **nằm trên máy bạn**. Chúng tôi không có bản sao nào.
-- App hiện **một dải quảng cáo** của Google AdMob, gửi **số liệu sử dụng ẩn danh** cho Google
-  Analytics for Firebase, và gửi **báo cáo sự cố** cho Firebase Crashlytics khi app bị lỗi. Ba dịch
-  vụ này của Google là nơi duy nhất dữ liệu rời khỏi máy **tới một bên khác ngoài bạn**.
-- Trên iPhone và iPad, app **chỉ dùng mã quảng cáo của Apple khi bạn cho phép** trong hộp thoại
-  "theo dõi" của Apple (mục 2).
+- App hiện **một dải quảng cáo** trong ván cờ, qua các mạng quảng cáo Unity LevelPlay, Start.io và
+  Google AdMob (mục 2); gửi **số liệu sử dụng ẩn danh** cho Google Analytics for Firebase; tải **cấu
+  hình quảng cáo** từ Firebase Remote Config; và gửi **báo cáo sự cố** cho Firebase Crashlytics khi
+  app bị lỗi. Các dịch vụ này là nơi duy nhất dữ liệu rời khỏi máy **tới một bên khác ngoài bạn**.
+- Nếu bạn ở **Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ**, app **không hiện quảng cáo**,
+  không khởi động mạng quảng cáo nào, và đặt Firebase Analytics ở chế độ không được đồng ý (mục 2).
+- App **không xin quyền theo dõi** của Apple, nên trên iPhone và iPad không mạng nào đọc được mã quảng
+  cáo của Apple (IDFA). App cũng không xin quyền vị trí.
 - Khi bạn **chơi hai máy qua Wi-Fi**, tên máy và nước đi đi thẳng sang máy của người chơi cùng, trong
   mạng Wi-Fi của hai bạn. Chúng không đi qua Internet và không tới chúng tôi (mục 5).
 - Chúng tôi **không bán** dữ liệu của bạn cho ai.
@@ -33,7 +36,10 @@ App lưu trong bộ nhớ riêng của nó trên máy:
 - lịch sử tối đa 50 ván đã chơi và bảng thống kê thắng thua;
 - tiến độ bài học và cờ thế;
 - ngày mở app lần đầu, dùng để không hiện quảng cáo trong mấy ngày đầu;
-- tên máy bạn đặt cho việc chơi qua Wi-Fi, nếu bạn đã sửa nó.
+- tên máy bạn đặt cho việc chơi qua Wi-Fi, nếu bạn đã sửa nó;
+- cấu hình quảng cáo tải lần gần nhất (mục 2), để dùng khi không có mạng;
+- trên iPhone và iPad: kết quả lần xét vùng gần nhất (bạn có ở khu vực nêu ở mục 2 hay không), để
+  lần mở sau không hiện quảng cáo trước khi xét lại.
 
 Những dữ liệu này không được gửi cho chúng tôi.
 
@@ -46,15 +52,55 @@ Những dữ liệu này không được gửi cho chúng tôi.
   Apple](https://www.apple.com/legal/privacy/), và chúng tôi không đọc được nó. Muốn xoá hết, hãy gỡ
   app (giữ ngón tay trên biểu tượng → *Xoá ứng dụng*).
 
-## 2. Quảng cáo — Google AdMob
+## 2. Quảng cáo
 
-App hiện một dải quảng cáo nhỏ trong ván cờ, không hiện quảng cáo chen giữa ván. Để hiện và đo
-quảng cáo, SDK Google Mobile Ads **tự thu thập** và gửi cho Google:
+App hiện một dải quảng cáo nhỏ trong ván cờ, không hiện quảng cáo chen giữa ván. Quảng cáo đến từ
+các mạng dưới đây. Mỗi lần app chỉ hỏi một mạng; mạng tiếp theo chỉ được hỏi khi mạng trước không có
+quảng cáo. Một mạng chỉ được khởi động khi tới lượt nó. Mạng nào được dùng
+và theo thứ tự nào có thể thay đổi qua cấu hình quảng cáo nêu ở cuối mục này.
+
+App không xin quyền theo dõi (App Tracking Transparency) của Apple, nên trên iPhone và iPad không mạng
+nào đọc được IDFA; các mạng chỉ dùng được những mã nhận dạng giới hạn trong phạm vi app hoặc nhà phát
+triển (như IDFV). Trên Android, các mạng có thể đọc mã quảng cáo Android (Advertising ID) và mã App
+set ID. App không xin quyền vị trí trên nền tảng nào, nên không mạng nào dùng được GPS; vị trí chung
+(quốc gia, thành phố) vẫn có thể được ước đoán từ địa chỉ IP.
+
+### Unity LevelPlay (Unity, trước đây là ironSource)
+
+Theo khai báo của Unity, SDK có thể thu thập:
+
+- mã nhận dạng thiết bị dùng cho quảng cáo;
+- dữ liệu quảng cáo và tương tác với quảng cáo (quảng cáo nào được hiển thị, được chạm);
+- dữ liệu hiệu năng.
+
+Trên Android, kèm theo là thư viện Unity Ad Quality, dùng mã nhận dạng thiết bị, dữ liệu hiệu năng
+và chẩn đoán để kiểm chất lượng quảng cáo hiển thị. LevelPlay là nền tảng trung gian: nó có thể
+chuyển yêu cầu quảng cáo tới các mạng đối tác của Unity, theo chính sách của Unity.
+
+Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng ứng dụng của
+Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+
+### Start.io
+
+Theo khai báo của Start.io, SDK có thể thu thập:
+
+- vị trí ước lượng suy ra từ địa chỉ IP;
+- mã nhận dạng thiết bị dùng cho quảng cáo;
+- dữ liệu quảng cáo và tương tác với quảng cáo;
+- dữ liệu khác phục vụ quảng cáo;
+- dữ liệu chẩn đoán: lỗi.
+
+Trên Android, app không cho Start.io đọc danh sách ứng dụng đã cài trên máy bạn.
+
+Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng cuối của
+Start.io](https://www.start.io/policy/privacy-policy-site/)
+
+### Google AdMob
+
+Theo khai báo của Google, SDK Google Mobile Ads có thể thu thập:
 
 - địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố);
-- trên Android: mã quảng cáo Android (Advertising ID) và mã App set ID;
-- trên iPhone và iPad: mã quảng cáo của Apple (IDFA) **chỉ khi bạn cho phép theo dõi**, cùng các mã
-  nhận dạng chỉ dùng được trong phạm vi app hoặc nhà phát triển (như IDFV);
+- mã nhận dạng thiết bị dùng cho quảng cáo;
 - tương tác với app và với quảng cáo: mở app, chạm, lượt xem quảng cáo;
 - thông tin chẩn đoán về hiệu năng của app và của SDK.
 
@@ -62,21 +108,35 @@ Google dùng các dữ liệu này để hiện quảng cáo, đo hiệu quả q
 xử lý chúng nằm ở [Cách Google sử dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của
 Google](https://policies.google.com/technologies/partner-sites).
 
-**Hộp thoại "theo dõi" trên iPhone và iPad.** Lần đầu mở app, iOS hiện hộp thoại của Apple hỏi bạn
-có cho phép app theo dõi hoạt động của bạn qua app và trang web của công ty khác hay không. Cho phép
-thì SDK quảng cáo được đọc IDFA để chọn và đo quảng cáo; từ chối thì app không bao giờ nhận được IDFA,
-và quảng cáo vẫn hiện nhưng không dựa trên mã ấy. App không xin quảng cáo nào trước khi bạn trả lời.
+### Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ
+
+Nếu bạn ở các khu vực này, app **không hiện quảng cáo và không khởi động mạng quảng cáo nào**, nên
+không gửi dữ liệu nào cho các mạng ở trên. Firebase Analytics chạy ở chế độ không được đồng ý cho cả
+dữ liệu phân tích và dữ liệu quảng cáo (mục 3).
+
+App nhận biết khu vực từ các tín hiệu có sẵn trên máy, không dùng vị trí và không cần quyền nào:
+
+- trên Android: quốc gia của thẻ SIM, quốc gia của mạng di động, vùng và múi giờ cài trên máy;
+- trên iPhone và iPad: quốc gia của tài khoản App Store, vùng và múi giờ cài trên máy.
+
+Chỉ cần một tín hiệu chỉ vào các khu vực này là app coi bạn ở đó. App xét lại mỗi khi bạn quay lại
+app và khi múi giờ đổi; quảng cáo đang hiện bị gỡ ngay khi kết quả đổi. Trên iPhone và iPad, lần mở
+đầu tiên app không hiện quảng cáo cho tới khi biết quốc gia của tài khoản App Store.
+
+### Cấu hình quảng cáo (Firebase Remote Config)
+
+App tải cấu hình quảng cáo — mạng nào được dùng, theo thứ tự nào — qua Firebase Remote Config của
+Google, để chúng tôi đổi được cấu hình mà không cần ra bản cập nhật. Yêu cầu mang mã cài đặt ngẫu
+nhiên của Firebase, không gắn với danh tính của bạn. Cấu hình chỉ chứa thiết lập quảng cáo, không
+chứa thông tin về bạn. Cách Google xử lý dữ liệu Firebase:
+<https://firebase.google.com/support/privacy>.
 
 **Bạn có thể:**
 
 - trên Android: đặt lại hoặc xoá mã quảng cáo ở *Cài đặt Android → Google → Quảng cáo* (tên mục
   khác nhau đôi chút giữa các máy);
-- trên iPhone và iPad: đổi lựa chọn "theo dõi" bất cứ lúc nào ở *Cài đặt → Quyền riêng tư & Bảo mật
-  → Theo dõi*;
-- nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ: app hỏi bạn đồng ý qua một biểu
-  mẫu của Google — trên iPhone và iPad, biểu mẫu này hiện trước hộp thoại của Apple — và không xin
-  quảng cáo nào trước khi bạn trả lời. Bạn đổi lựa chọn bất cứ lúc nào ở *Cài đặt → Quyền riêng tư*
-  trong app. Không đồng ý cá nhân hoá thì quảng cáo không được cá nhân hoá.
+- trên iPhone và iPad: không cần làm gì để chặn IDFA — app không bao giờ xin nó;
+- dùng các công cụ mà Unity, Start.io và Google cung cấp ở các liên kết bên trên.
 
 ## 3. Số liệu sử dụng — Google Analytics for Firebase
 
@@ -90,16 +150,20 @@ và quảng cáo vẫn hiện nhưng không dựa trên mã ấy. App không xin
   quả, số nước), dùng gợi ý, đi lại, hoàn thành một bài học, giải xong một bài cờ thế (mã bài, số
   lần thử, có phải lần đầu giải không), mở một ván trong lịch sử, bật hay tắt việc chấm nước đi, app
   mời bạn chấm điểm (sau một ván thắng hay sau một bài cờ thế), và đổi một cài đặt (tên cài đặt và
-  giá trị mới).
+  giá trị mới);
+- các sự kiện quảng cáo: mạng nào được hỏi, có quảng cáo hay không, lượt hiển thị quảng cáo kèm
+  doanh thu ước tính mà mạng báo về, và lỗi khi tải cấu hình quảng cáo.
 
 Các sự kiện này không chứa nước đi, tên hay bất cứ thứ gì bạn nhập vào. Chúng tôi chỉ xem chúng ở
 dạng tổng hợp. Hộp chấm điểm là của Google Play hoặc App Store: số sao và lời nhận xét bạn gửi đi
-thẳng tới cửa hàng theo điều khoản của họ, và app không nhận được chúng. Ở Khu vực Kinh tế Châu Âu,
-Vương quốc Anh và Thuỵ Sĩ, lựa chọn của bạn trong biểu mẫu ở mục 2 cũng quyết định Firebase được lưu
-những gì kể từ lúc đó. Biểu mẫu hiện ra sau khi app đã khởi động, nên trước khi bạn trả lời,
-Firebase có thể đã ghi các sự kiện tự động của nó, như lần đầu mở app (`first_open`) và một phiên sử
-dụng bắt đầu (`session_start`). Các sự kiện này chỉ mang các mã nhận dạng và vị trí gần đúng nêu ở
-trên, không có gì về ván cờ của bạn.
+thẳng tới cửa hàng theo điều khoản của họ, và app không nhận được chúng.
+
+Ở lần mở app đầu tiên, Firebase Analytics bắt đầu ở chế độ **không được đồng ý** cho cả dữ liệu
+phân tích và dữ liệu quảng cáo. Mỗi khi app xét khu vực (mục 2), app đặt lại chế độ theo kết quả:
+không ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hay Thuỵ Sĩ thì được đồng ý; ở đó thì không được đồng
+ý — kể cả khi trước đó bạn từng mở app ở nơi khác. Ở chế độ không được đồng ý, Firebase không đọc hay
+ghi mã nhận dạng phân tích trên máy, và chỉ có thể gửi các sự kiện không kèm mã nhận dạng nào. Google
+mô tả chế độ này tại <https://support.google.com/analytics/answer/9976101>.
 
 ## 4. Báo cáo sự cố — Firebase Crashlytics
 
@@ -115,13 +179,14 @@ chúng tôi tìm và sửa lỗi ấy. Báo cáo gồm:
 
 Báo cáo không chứa ván cờ, nước đi hay bất cứ thứ gì bạn nhập vào. Firebase chỉ dùng dữ liệu này để
 cung cấp dịch vụ báo cáo sự cố. Báo cáo được gửi ở mọi nơi, kể cả châu Âu, vì nó chỉ dùng để sửa lỗi
-của app; lựa chọn của bạn trong biểu mẫu ở mục 2 không ảnh hưởng tới nó.
+của app; việc xét khu vực ở mục 2 không ảnh hưởng tới nó.
 
 ## 5. Chia sẻ dữ liệu
 
-Dữ liệu ở mục 2, 3 và 4 đi tới Google, bên cung cấp các dịch vụ ấy; với quảng cáo, Google có thể
-chia sẻ tiếp dữ liệu ở mục 2 theo chính sách của Google đã dẫn ở đó. Chúng tôi không gửi dữ liệu
-của bạn cho ai khác và không bán nó.
+Dữ liệu ở mục 2 đi tới mạng quảng cáo đang được hỏi — Unity, Start.io hoặc Google — và mỗi bên có
+thể chia sẻ tiếp theo chính sách của mình đã dẫn ở đó. Dữ liệu ở mục 3 và 4, cùng yêu cầu tải cấu
+hình quảng cáo, đi tới Google, bên cung cấp các dịch vụ Firebase. Chúng tôi không gửi dữ liệu của bạn
+cho ai khác và không bán nó.
 
 Trên iPhone và iPad, nếu bạn bật *Chia sẻ với nhà phát triển ứng dụng* trong cài đặt Phân tích của
 iOS, Apple gửi cho chúng tôi báo cáo sự cố và số liệu sử dụng tổng hợp theo [chính sách của
@@ -146,9 +211,10 @@ dữ liệu nào trong số này.
 
 ## 6. Bảo mật
 
-Mọi dữ liệu mà các SDK của Google gửi đi đều được mã hoá trên đường truyền (TLS). Dữ liệu của chế độ
-chơi qua Wi-Fi (mục 5) **không** được mã hoá: nó chỉ đi trong mạng nội bộ của bạn, nhưng thiết bị khác
-trong cùng mạng về kỹ thuật có thể đọc được.
+Mọi dữ liệu mà các SDK của Google gửi đi đều được mã hoá trên đường truyền (TLS). Unity và Start.io
+mô tả cách họ bảo vệ dữ liệu trong chính sách của họ đã dẫn ở mục 2. Dữ liệu của chế độ chơi qua
+Wi-Fi (mục 5) **không** được mã hoá: nó chỉ đi trong mạng nội bộ của bạn, nhưng thiết bị khác trong
+cùng mạng về kỹ thuật có thể đọc được.
 
 ## 7. Trẻ em
 
@@ -159,8 +225,9 @@ thập dữ liệu của trẻ dưới 13 tuổi.
 
 Vì app không có tài khoản, chúng tôi không có cách nào gắn dữ liệu ở mục 2, 3 và 4 với một người cụ
 thể, và cũng không tra ra được dữ liệu của riêng bạn để xoá theo yêu cầu. Bạn vẫn kiểm soát được:
-xoá dữ liệu trên máy (mục 1), đặt lại mã quảng cáo trên Android hoặc tắt "theo dõi" trên iPhone và
-iPad (mục 2), và — ở châu Âu — đổi lựa chọn đồng ý trong app. Mọi câu hỏi khác, hãy viết cho chúng tôi theo địa chỉ ở mục 10.
+xoá dữ liệu trên máy (mục 1), đặt lại mã quảng cáo trên Android, và dùng các công cụ mà Unity,
+Start.io và Google cung cấp cho dữ liệu quảng cáo họ xử lý (mục 2). Mọi câu hỏi khác, hãy viết cho
+chúng tôi theo địa chỉ ở mục 10.
 
 ## 9. Thay đổi chính sách
 
@@ -174,7 +241,7 @@ Email: hadosolution@gmail.com
 
 # CrabXiangqi Privacy Policy
 
-Effective 29 September 2026. Last updated 23 November 2026.
+Effective 29 September 2026. Last updated 1 December 2026.
 
 CrabXiangqi is an offline Xiangqi (Chinese chess) game for Android, iPhone and iPad. On Google Play
 it is published by **HaDoSolution**; on the App Store the seller is **Luan Vo**. Each is responsible
@@ -187,12 +254,15 @@ Where Android and iPhone/iPad differ, the policy says so for each.
 - The app has **no accounts** and never asks for your name, email, phone number or anything else
   that identifies you.
 - Your games, game history and settings **stay on your device**. We keep no copy.
-- The app shows **one banner ad** from Google AdMob, sends **anonymous usage statistics** to
-  Google Analytics for Firebase, and sends a **crash report** to Firebase Crashlytics when the app
-  fails. Those three Google services are the only places data leaves your device **for anyone other
-  than you**.
-- On iPhone and iPad, the app **uses Apple's advertising identifier only if you allow it** in Apple's
-  tracking prompt (section 2).
+- The app shows **one banner ad** during a game, through the Unity LevelPlay, Start.io and Google
+  AdMob ad networks (section 2); sends **anonymous usage statistics** to Google Analytics for
+  Firebase; downloads its **ad configuration** from Firebase Remote Config; and sends a **crash
+  report** to Firebase Crashlytics when the app fails. Those services are the only places data leaves
+  your device **for anyone other than you**.
+- If you are in the **European Economic Area, the United Kingdom or Switzerland**, the app **shows no
+  ads**, starts no ad network, and runs Firebase Analytics with consent denied (section 2).
+- The app **does not ask for Apple's tracking permission**, so on iPhone and iPad no network can read
+  Apple's advertising identifier (IDFA). The app does not ask for location permission either.
 - When you **play two devices over Wi-Fi**, your device name and your moves go straight to the other
   player's device, on your shared Wi-Fi. They never cross the internet and never reach us (section 5).
 - We **do not sell** your data to anyone.
@@ -206,7 +276,10 @@ The app keeps, in its own private storage on your device:
 - a history of up to 50 finished games, and your win/loss statistics;
 - your progress through the lessons and puzzles;
 - the date you first opened the app, used to show no ads during the first few days;
-- the device name you set for playing over Wi-Fi, if you changed it.
+- the device name you set for playing over Wi-Fi, if you changed it;
+- the most recently downloaded ad configuration (section 2), for use when you are offline;
+- on iPhone and iPad: the result of the last region check (whether you are in a region listed in
+  section 2), so that the next launch shows no ads before the region is checked again.
 
 None of this is sent to us.
 
@@ -219,15 +292,55 @@ None of this is sent to us.
   Policy](https://www.apple.com/legal/privacy/), and we cannot read it. To erase everything, delete
   the app (touch and hold its icon → *Delete App*).
 
-## 2. Ads — Google AdMob
+## 2. Ads
 
-The app shows a small banner during a game and no ads that interrupt play. To serve and measure
-those ads, the Google Mobile Ads SDK **automatically collects** and sends to Google:
+The app shows a small banner during a game and no ads that interrupt play. The ads come from the
+networks below. The app asks one network at a time; the next network is asked only when the previous
+one has no ad. A network is started only when its turn comes. Which
+networks are used, and in what order, can change through the ad configuration described at the end
+of this section.
+
+The app does not ask for Apple's App Tracking Transparency permission, so on iPhone and iPad no
+network can read the IDFA; networks can only use identifiers limited to the app or developer (such
+as the IDFV). On Android, networks may read your Android advertising ID and app set ID. The app does
+not ask for location permission on any platform, so no network can use GPS; your general location
+(country, city) may still be estimated from your IP address.
+
+### Unity LevelPlay (Unity, formerly ironSource)
+
+According to Unity's disclosure, the SDK may collect:
+
+- device identifiers used for advertising;
+- ad data and interactions with ads (which ads were shown, which were tapped);
+- performance data.
+
+On Android it comes with the Unity Ad Quality library, which uses device identifiers, performance
+and diagnostic data to check the quality of the ads shown. LevelPlay is a mediation platform: it may
+pass ad requests on to Unity's partner networks, under Unity's policy.
+
+Learn more: [Unity Game Player and App User Privacy
+Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+
+### Start.io
+
+According to Start.io's disclosure, the SDK may collect:
+
+- approximate location derived from your IP address;
+- device identifiers used for advertising;
+- ad data and interactions with ads;
+- other data used for advertising;
+- diagnostic data: errors.
+
+On Android, the app does not let Start.io read the list of apps installed on your device.
+
+Learn more: [Start.io End User Privacy Policy](https://www.start.io/policy/privacy-policy-site/)
+
+### Google AdMob
+
+According to Google's disclosure, the Google Mobile Ads SDK may collect:
 
 - your IP address, which may be used to estimate your general location (country, city);
-- on Android: your Android advertising ID and app set ID;
-- on iPhone and iPad: Apple's advertising identifier (IDFA) **only if you allow tracking**, and
-  identifiers limited to the app or developer (such as the IDFV);
+- device identifiers used for advertising;
 - interactions with the app and with ads: app launches, taps, ad views;
 - diagnostic information about the performance of the app and the SDK.
 
@@ -235,21 +348,39 @@ Google uses this data to serve ads, measure them and prevent fraud. How Google h
 described in [How Google uses information from sites or apps that use our
 services](https://policies.google.com/technologies/partner-sites).
 
-**Apple's tracking prompt on iPhone and iPad.** The first time you open the app, iOS shows Apple's
-prompt asking whether the app may track your activity across other companies' apps and websites. If
-you allow it, the ads SDK may read the IDFA to choose and measure ads; if you don't, the app never
-receives the IDFA, and ads still appear without it. The app requests no ads until you answer.
+### The European Economic Area, the United Kingdom and Switzerland
+
+If you are in these regions, the app **shows no ads and starts no ad network**, so no data is sent to
+the networks above. Firebase Analytics runs with consent denied for both analytics and advertising
+data (section 3).
+
+The app works out your region from signals already on your device, without using your location and
+without asking for any permission:
+
+- on Android: the country of your SIM card, the country of your mobile network, and the region and
+  time zone set on your device;
+- on iPhone and iPad: the country of your App Store account, and the region and time zone set on
+  your device.
+
+One signal pointing to these regions is enough for the app to treat you as being there. The app
+checks again whenever you return to it and when the time zone changes; an ad on screen is removed as
+soon as the result changes. On iPhone and iPad, the very first launch shows no ads until the country
+of your App Store account is known.
+
+### Ad configuration (Firebase Remote Config)
+
+The app downloads its ad configuration — which networks are used and in what order — through
+Google's Firebase Remote Config, so that we can change it without releasing an update. The request
+carries a random Firebase installation ID that is not tied to your identity. The configuration holds
+only ad settings and nothing about you. How Google handles Firebase data:
+<https://firebase.google.com/support/privacy>.
 
 **You can:**
 
 - on Android: reset or delete your advertising ID in *Android Settings → Google → Ads* (the exact
   menu name varies slightly between devices);
-- on iPhone and iPad: change your tracking choice at any time in *Settings → Privacy & Security →
-  Tracking*;
-- if you are in the European Economic Area, the United Kingdom or Switzerland: the app asks for
-  your consent through a Google form — on iPhone and iPad, before Apple's prompt — and requests no
-  ads at all until you answer. You can change your choice at any time under *Settings → Privacy* in
-  the app. If you do not consent to personalisation, the ads you see are not personalised.
+- on iPhone and iPad: nothing needs to be done to block the IDFA — the app never asks for it;
+- use the tools that Unity, Start.io and Google offer at the links above.
 
 ## 3. Usage statistics — Google Analytics for Firebase
 
@@ -264,16 +395,20 @@ for Firebase:
   moves), using a hint, taking back a move, completing a lesson, solving a puzzle (the puzzle's ID,
   the number of tries, and whether it was the first solve), opening a game from your history,
   turning move analysis on or off, the app inviting you to rate it (after a win or after a puzzle),
-  and changing a setting (the setting's name and new value).
+  and changing a setting (the setting's name and new value);
+- ad events: which network was asked, whether it had an ad, ad impressions with the estimated
+  revenue the network reports, and errors while loading the ad configuration.
 
 These events contain no moves, names or anything you type. We only look at them in aggregate. The
 rating prompt belongs to Google Play or the App Store: the stars and review you submit go straight
-to the store under its terms, and the app never receives them. In the European Economic Area, the
-United Kingdom and Switzerland, your choice in the form described in section 2 also decides what
-Firebase may store from then on. The form appears once the app has started, so before you answer it
-Firebase may already record its automatic events, such as the app being opened for the first time
-(`first_open`) and the start of a session (`session_start`). Those carry only the identifiers and
-approximate location listed above, and nothing about your games.
+to the store under its terms, and the app never receives them.
+
+The first time you open the app, Firebase Analytics begins with **consent denied** for both analytics
+and advertising data. Each time the app checks your region (section 2), it sets consent from the
+result: granted if you are not in the European Economic Area, the United Kingdom or Switzerland;
+denied if you are — even if you opened the app somewhere else before. With consent denied, Firebase
+neither reads nor writes analytics identifiers on your device, and may only send events that carry
+no identifier. Google describes this mode at <https://support.google.com/analytics/answer/9976101>.
 
 ## 4. Crash reports — Firebase Crashlytics
 
@@ -290,12 +425,13 @@ crash report so that we can find and fix the problem. The report contains:
 
 The report contains no games, moves or anything you type. Firebase uses this data only to provide
 its crash reporting service. Crash reports are sent everywhere, including Europe, because they are
-used only to fix the app; your choice in the form described in section 2 does not affect them.
+used only to fix the app; the region check described in section 2 does not affect them.
 
 ## 5. Sharing
 
-The data in sections 2, 3 and 4 goes to Google, which provides those services; for ads, Google may
-share the data in section 2 further under the Google policy linked there. We send your data to no
+The data in section 2 goes to the ad network being asked — Unity, Start.io or Google — and each may
+share it further under its own policy linked there. The data in sections 3 and 4, and the request
+for the ad configuration, go to Google, which provides the Firebase services. We send your data to no
 one else, and we do not sell it.
 
 On iPhone and iPad, if you turn on *Share With App Developers* in the iOS Analytics settings, Apple
@@ -321,9 +457,10 @@ none of this data.
 
 ## 6. Security
 
-All data sent by the Google SDKs is encrypted in transit (TLS). Data from playing over Wi-Fi
-(section 5) is **not** encrypted: it stays on your local network, but other devices on the same
-network could technically read it.
+All data sent by the Google SDKs is encrypted in transit (TLS). Unity and Start.io describe how they
+protect data in their policies linked in section 2. Data from playing over Wi-Fi (section 5) is
+**not** encrypted: it stays on your local network, but other devices on the same network could
+technically read it.
 
 ## 7. Children
 
@@ -334,8 +471,9 @@ knowingly collect data from children under 13.
 
 Because the app has no accounts, we have no way to link the data in sections 2, 3 and 4 to a
 particular person, so we cannot look up your data to delete it on request. You stay in control:
-clear the data on your device (section 1), reset your advertising ID on Android or turn off tracking
-on iPhone and iPad (section 2), and — in Europe — change your consent in the app. For any other question, write to us at the address in section 10.
+clear the data on your device (section 1), reset your advertising ID on Android, and use the tools
+that Unity, Start.io and Google offer for the ad data they process (section 2). For any other
+question, write to us at the address in section 10.
 
 ## 9. Changes to this policy
 
