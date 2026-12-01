@@ -88,9 +88,12 @@ Theo khai báo của Start.io, SDK có thể thu thập:
 - mã nhận dạng thiết bị dùng cho quảng cáo;
 - dữ liệu quảng cáo và tương tác với quảng cáo;
 - dữ liệu khác phục vụ quảng cáo;
-- dữ liệu chẩn đoán: lỗi.
+- dữ liệu chẩn đoán: lỗi;
+- trên Android: thông tin về một số ứng dụng đã cài trên máy — để nhận ra máy đã root hay bẻ khoá, và
+  để biết ứng dụng đang được quảng cáo đã có trên máy chưa.
 
-Trên Android, app không cho Start.io đọc danh sách ứng dụng đã cài trên máy bạn.
+App không cho Start.io quyền xem toàn bộ danh sách ứng dụng, nhưng trên Android 10 trở xuống hệ điều
+hành không giới hạn việc này, nên SDK vẫn kiểm tra được các ứng dụng ấy.
 
 Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng cuối của
 Start.io](https://www.start.io/policy/privacy-policy-site/)
@@ -329,9 +332,12 @@ According to Start.io's disclosure, the SDK may collect:
 - device identifiers used for advertising;
 - ad data and interactions with ads;
 - other data used for advertising;
-- diagnostic data: errors.
+- diagnostic data: errors;
+- on Android: information about some apps installed on your device — to detect rooted or jailbroken
+  devices, and to know whether an advertised app is already installed.
 
-On Android, the app does not let Start.io read the list of apps installed on your device.
+The app does not grant Start.io access to the full list of apps, but on Android 10 and earlier the
+system does not restrict this, so the SDK can still check for those apps.
 
 Learn more: [Start.io End User Privacy Policy](https://www.start.io/policy/privacy-policy-site/)
 
