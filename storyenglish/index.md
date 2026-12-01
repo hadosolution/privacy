@@ -131,8 +131,8 @@ contact us at the address below.
 - Delete everything the app stores on your device by uninstalling it.
 - Depending on where you live, you may have rights to access or delete
   personal data. Because we do not hold an account or profile for you, requests
-  about ad and analytics data are best made to Google; you can also contact us
-  and we will help.
+  about ad data are best made to Unity, Start.io or Google, and requests about
+  analytics data to Google; you can also contact us and we will help.
 
 ## Changes to this policy
 
