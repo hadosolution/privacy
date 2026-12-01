@@ -73,7 +73,7 @@ của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách hai
 [chính sách quyền riêng tư của Unity](https://unity.com/legal/privacy-policy) và
 [chính sách quyền riêng tư của Start.io](https://www.start.io/policy/privacy-policy/).
 
-### 4.2. Phân tích và báo lỗi: Google Firebase
+### 4.2. Phân tích, báo lỗi và cấu hình: Google Firebase
 
 - **Firebase Analytics** thu mã phiên bản cài đặt (app-instance ID), mã quảng cáo Android, vị
   trí gần đúng suy ra từ IP và các sự kiện sử dụng (mở ứng dụng, màn hình đã xem, phiên dùng).
@@ -81,6 +81,11 @@ của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách hai
   Anh và Thuỵ Sĩ, Firebase Analytics **bị tắt**, như quảng cáo ở mục 4.1.
 - **Firebase Crashlytics** thu thông tin khi ứng dụng bị lỗi: nội dung lỗi, trạng thái ứng dụng
   lúc lỗi, thông tin thiết bị và một mã cài đặt ngẫu nhiên. Chúng tôi dùng chúng để sửa lỗi.
+- **Firebase Remote Config** cho phép chúng tôi đổi cấu hình của ứng dụng, như cách sắp xếp
+  quảng cáo, mà không cần phát hành bản mới. Khi tải cấu hình, thư viện gửi mã cài đặt Firebase
+  (Firebase installation ID), mã quốc gia, ngôn ngữ, múi giờ, phiên bản Android và phiên bản ứng
+  dụng. Việc này diễn ra ở mọi vùng, kể cả EEA, Vương quốc Anh và Thuỵ Sĩ; ở các vùng đó
+  Firebase Analytics bị tắt nên Remote Config không nhận dữ liệu phân tích nào.
 
 Google xử lý dữ liệu này theo [chính sách quyền riêng tư của Google](https://policies.google.com/privacy)
 và [điều khoản về dữ liệu của Firebase](https://firebase.google.com/support/privacy).
@@ -99,7 +104,6 @@ xoá các thông tin này trước khi gửi. Email chỉ được gửi khi b�
 | Internet, trạng thái mạng | Tải danh sách sách và phát âm thanh |
 | Thông báo, dịch vụ nền phát nhạc, giữ máy thức | Điều khiển phát từ thanh thông báo và tiếp tục phát khi tắt màn hình |
 | Mã quảng cáo (`AD_ID`), App set ID và các quyền quảng cáo của Android | Quảng cáo và phân tích, như mục 4 |
-| Chạy khi khởi động máy | Thư viện quảng cáo Start.io dùng để cập nhật cấu hình |
 
 Ứng dụng không xin quyền vị trí, danh bạ, micro, máy ảnh hay quyền đọc ảnh và tệp trên máy.
 
@@ -161,9 +165,13 @@ version above, which prevails if they differ.
   device from the SIM, network operator, region setting and time zone. The app never consents on
   your behalf. See the [Unity privacy policy](https://unity.com/legal/privacy-policy) and
   the [Start.io privacy policy](https://www.start.io/policy/privacy-policy/).
-- **Analytics and crash reporting – Google Firebase:** Analytics collects an app-instance ID,
+- **Analytics, crash reporting and configuration – Google Firebase:** Analytics collects an app-instance ID,
   the Advertising ID, coarse location from IP and usage events; Crashlytics collects crash
-  traces, app state, device information and a random installation ID. See the
+  traces, app state, device information and a random installation ID. Remote Config lets us
+  change app settings, such as ad ordering, without a new release; when fetching them it sends the
+  Firebase installation ID, country code, language, time zone, Android version and app version.
+  This happens in every region, including the EEA, the UK and Switzerland, where Analytics stays
+  off so Remote Config receives no analytics data. See the
   [Google Privacy Policy](https://policies.google.com/privacy).
 - **Feedback email:** the app pre-fills your Android version, app version and device model in
   your own email app; you can edit it before sending.
