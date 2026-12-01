@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Sách Nói Hay
 
 # Chính sách quyền riêng tư của ứng dụng Sách Nói Hay
 
-*Có hiệu lực từ ngày 27/10/2026.* [English version below](#privacy-policy-english).
+*Có hiệu lực từ ngày 01/12/2026.* [English version below](#privacy-policy-english).
 
 Chính sách này giải thích ứng dụng Android **Sách Nói Hay** (mã ứng dụng `com.hadoso.sachnoi`)
 do **HaDoSolution** phát triển (sau đây gọi là "chúng tôi") thu thập, sử dụng và chia sẻ dữ liệu
@@ -14,8 +14,9 @@ nào khi bạn dùng ứng dụng. Chính sách chỉ áp dụng cho ứng dụn
 
 - Ứng dụng **không có tài khoản** và **không hỏi** tên, email hay số điện thoại của bạn.
 - Lịch sử nghe, chỗ đang nghe dở, dấu trang và tốc độ phát **chỉ lưu trên máy của bạn**.
-- Ứng dụng **có quảng cáo** do Start.io cung cấp. Start.io và Google Firebase thu một số dữ liệu
-  thiết bị, như mã quảng cáo (Advertising ID), như mô tả ở mục 4.
+- Ứng dụng **có quảng cáo** do Unity LevelPlay (ironSource Ads) và Start.io cung cấp. Các bên này
+  và Google Firebase thu một số dữ liệu thiết bị, như mã quảng cáo (Advertising ID), như mô tả ở
+  mục 4.
 - Chúng tôi **không bán** dữ liệu của bạn.
 
 ## 2. Dữ liệu lưu trên máy của bạn
@@ -35,8 +36,7 @@ cài đặt ứng dụng của Android sẽ xoá toàn bộ dữ liệu này.
 
 ## 3. Dữ liệu gửi tới máy chủ của chúng tôi
 
-Để hiển thị và phát sách, ứng dụng kết nối tới máy chủ `api.code2smile.com` và máy chủ phát âm
-thanh `static.code2smile.com` (đi qua mạng Cloudflare). Các yêu cầu này gồm:
+Để hiển thị và phát sách, ứng dụng kết nối tới máy chủ của chúng tôi. Các yêu cầu này gồm:
 
 - **Nội dung bạn xem:** danh mục, danh sách sách, chi tiết sách và các chương bạn mở.
 - **Từ khoá tìm kiếm** bạn nhập vào ô tìm kiếm.
@@ -52,27 +52,33 @@ một thời gian ngắn.
 
 ## 4. Dịch vụ của bên thứ ba
 
-### 4.1. Quảng cáo: Start.io
+### 4.1. Quảng cáo: Unity LevelPlay (ironSource Ads) và Start.io
 
-Ứng dụng hiển thị quảng cáo banner và quảng cáo toàn màn hình của **Start.io**. Để chọn và đo
-lường quảng cáo, thư viện Start.io có thể thu:
+Ứng dụng hiển thị quảng cáo banner và quảng cáo toàn màn hình của **Unity LevelPlay** (ironSource
+Ads, thuộc Unity Technologies); khi LevelPlay không có quảng cáo thì ứng dụng hỏi **Start.io**.
+Để chọn, đo lường quảng cáo và chống gian lận quảng cáo, thư viện của hai bên có thể thu:
 
-- Mã quảng cáo Android (Advertising ID), khi có.
+- Mã quảng cáo Android (Advertising ID), khi có, và các mã thiết bị khác của thư viện (như App
+  set ID).
 - Địa chỉ IP và vị trí gần đúng suy ra từ địa chỉ IP. Ứng dụng **không xin quyền vị trí**, nên
   không có vị trí chính xác.
 - Thông tin thiết bị (hãng, model, phiên bản Android, ngôn ngữ, nhà mạng) và tương tác với quảng
   cáo (lượt hiển thị, lượt bấm).
-- Dữ liệu hiệu năng của thư viện, để Start.io sửa lỗi.
+- Dữ liệu chẩn đoán và hiệu năng của thư viện, để sửa lỗi.
 
-Ở những nơi pháp luật yêu cầu (ví dụ Liên minh châu Âu), Start.io hiện hộp thoại để bạn đồng ý
-hoặc từ chối quảng cáo cá nhân hoá. Ứng dụng không tự đồng ý thay bạn. Cách Start.io xử lý dữ
-liệu được mô tả trong [chính sách quyền riêng tư của Start.io](https://www.start.io/policy/privacy-policy/).
+Ở Khu vực Kinh tế châu Âu (EEA), Vương quốc Anh và Thuỵ Sĩ, ứng dụng **không hiển thị quảng cáo**
+và không khởi động thư viện quảng cáo nào, vì ở đó cần sự đồng ý của bạn mà ứng dụng chưa có cách
+hỏi. Ứng dụng nhận biết vùng từ thẻ SIM, nhà mạng, cài đặt vùng và múi giờ của máy, chỉ trên máy
+của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách hai bên xử lý dữ liệu được mô tả trong
+[chính sách quyền riêng tư của Unity](https://unity.com/legal/privacy-policy) và
+[chính sách quyền riêng tư của Start.io](https://www.start.io/policy/privacy-policy/).
 
 ### 4.2. Phân tích và báo lỗi: Google Firebase
 
 - **Firebase Analytics** thu mã phiên bản cài đặt (app-instance ID), mã quảng cáo Android, vị
   trí gần đúng suy ra từ IP và các sự kiện sử dụng (mở ứng dụng, màn hình đã xem, phiên dùng).
-  Chúng tôi dùng chúng để biết tính năng nào được dùng và cải thiện ứng dụng.
+  Chúng tôi dùng chúng để biết tính năng nào được dùng và cải thiện ứng dụng. Ở EEA, Vương quốc
+  Anh và Thuỵ Sĩ, Firebase Analytics **bị tắt**, như quảng cáo ở mục 4.1.
 - **Firebase Crashlytics** thu thông tin khi ứng dụng bị lỗi: nội dung lỗi, trạng thái ứng dụng
   lúc lỗi, thông tin thiết bị và một mã cài đặt ngẫu nhiên. Chúng tôi dùng chúng để sửa lỗi.
 
@@ -92,7 +98,7 @@ xoá các thông tin này trước khi gửi. Email chỉ được gửi khi b�
 |---|---|
 | Internet, trạng thái mạng | Tải danh sách sách và phát âm thanh |
 | Thông báo, dịch vụ nền phát nhạc, giữ máy thức | Điều khiển phát từ thanh thông báo và tiếp tục phát khi tắt màn hình |
-| Mã quảng cáo (`AD_ID`) và các quyền quảng cáo của Android | Quảng cáo và phân tích, như mục 4 |
+| Mã quảng cáo (`AD_ID`), App set ID và các quyền quảng cáo của Android | Quảng cáo và phân tích, như mục 4 |
 | Chạy khi khởi động máy | Thư viện quảng cáo Start.io dùng để cập nhật cấu hình |
 
 Ứng dụng không xin quyền vị trí, danh bạ, micro, máy ảnh hay quyền đọc ảnh và tệp trên máy.
@@ -109,8 +115,9 @@ xoá các thông tin này trước khi gửi. Email chỉ được gửi khi b�
 - **Đặt lại hoặc xoá mã quảng cáo:** vào Cài đặt Android > Google > Quảng cáo (tên mục có thể
   khác tuỳ máy). Sau khi xoá, quảng cáo không còn được cá nhân hoá theo mã đó.
 - **Xoá dữ liệu trên máy:** gỡ ứng dụng hoặc chọn "Xoá dữ liệu" trong phần cài đặt ứng dụng.
-- **Yêu cầu khác về dữ liệu:** gửi email tới địa chỉ ở mục 11. Với dữ liệu do Start.io thu, bạn
-  cũng có thể liên hệ trực tiếp Start.io qua support@start.io.
+- **Yêu cầu khác về dữ liệu:** gửi email tới địa chỉ ở mục 11. Với dữ liệu do các bên quảng cáo
+  thu, bạn cũng có thể liên hệ trực tiếp Unity qua privacy@unity3d.com, hoặc Start.io qua
+  support@start.io.
 
 ## 9. Trẻ em
 
@@ -132,7 +139,7 @@ HaDoSolution, email: **hadosolution@gmail.com**
 
 # Privacy Policy – Sách Nói Hay (English)
 
-*Effective 27 October 2026.* This policy covers the Android app **Sách Nói Hay**
+*Effective 1 December 2026.* This policy covers the Android app **Sách Nói Hay**
 (`com.hadoso.sachnoi`), developed by **HaDoSolution**. This summary follows the Vietnamese
 version above, which prevails if they differ.
 
@@ -141,14 +148,18 @@ version above, which prevails if they differ.
   playback speed, settings, a cached catalogue, and an API access token. Android backup may
   include these (except the token) in your own Google account backup. Uninstalling or clearing
   the app's data removes them.
-- **Sent to our servers** (`api.code2smile.com`, `static.code2smile.com` via Cloudflare, over
-  HTTPS): what you browse and play, search terms, and book requests (title, author, narrator).
+- **Sent to our servers** (over HTTPS): what you browse and play, search terms, and book requests (title, author, narrator).
   Servers receive your IP address and keep short-lived access logs for operation and abuse
   prevention.
-- **Advertising – Start.io:** banner and full-screen ads. The Start.io SDK may collect the Android
-  Advertising ID, IP address and coarse location derived from it (the app requests no location
-  permission), device information, ad interactions and SDK diagnostics. Where required by law,
-  Start.io asks for your consent to personalised ads; the app never consents on your behalf. See
+- **Advertising – Unity LevelPlay (ironSource Ads) and Start.io:** banner and full-screen ads from
+  LevelPlay, falling back to Start.io. Their SDKs may collect the Android Advertising ID and other
+  SDK device IDs (such as the App set ID), IP address and coarse location derived from it (the app
+  requests no location permission), device information, ad interactions and SDK diagnostics, for
+  ad delivery, measurement and fraud prevention. In the EEA, the UK and
+  Switzerland the app shows no ads, starts no ad SDK and turns Firebase Analytics off, because
+  consent is required there and the app has no way to ask yet; the region is inferred on your
+  device from the SIM, network operator, region setting and time zone. The app never consents on
+  your behalf. See the [Unity privacy policy](https://unity.com/legal/privacy-policy) and
   the [Start.io privacy policy](https://www.start.io/policy/privacy-policy/).
 - **Analytics and crash reporting – Google Firebase:** Analytics collects an app-instance ID,
   the Advertising ID, coarse location from IP and usage events; Crashlytics collects crash
@@ -159,6 +170,7 @@ version above, which prevails if they differ.
 - **We do not sell personal data.** Data is shared only with the providers above for the stated
   purposes, or when required by law.
 - **Your choices:** reset or delete your Advertising ID in Android settings; clear the app's data;
-  email us for other requests, or contact Start.io at support@start.io.
+  email us for other requests, or contact Unity at privacy@unity3d.com or Start.io at
+  support@start.io.
 - **Children:** the app is not directed to children under 13.
 - **Contact:** HaDoSolution, hadosolution@gmail.com
