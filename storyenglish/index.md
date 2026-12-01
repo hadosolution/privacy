@@ -4,7 +4,7 @@ title: ESL English — Privacy Policy
 
 # Privacy Policy for ESL English
 
-_Last updated: 13 November 2026_
+_Last updated: 1 December 2026_
 
 This policy explains what information the Android app **ESL English**
 (package `com.hadoso.android.storyenglish`, "the app") collects, why, and what
@@ -16,9 +16,12 @@ choices you have. The app is published by HaDoSolution ("we").
   phone number, contacts, photos or precise location.
 - Stories, your reading settings, your progress and any audio you download are
   stored only on your device.
-- The app shows ads through Google AdMob, measures app usage through Google
-  Analytics for Firebase, and reports crashes through Firebase Crashlytics.
-  These Google services collect some device information, described below.
+- The app shows banner ads through Unity LevelPlay and Start.io (and may also
+  show ads from Google AdMob), measures app usage through Google Analytics for
+  Firebase, and reports crashes through Firebase Crashlytics. These services
+  collect some device information, described below.
+- If you are in the European Economic Area, the United Kingdom or Switzerland,
+  the app shows no ads and does not collect usage analytics.
 
 ## Information stored only on your device
 
@@ -33,26 +36,47 @@ of this.
 
 ## Information collected by third-party services
 
-### Advertising — Google AdMob
+### Advertising — Unity LevelPlay, Start.io and Google AdMob
 
-The app is free and shows banner ads served by Google AdMob. To serve and
-measure ads and to prevent fraud, the Google Mobile Ads SDK collects and shares
-with Google:
+The app is free and shows a small banner ad; it never shows full-screen ads.
+Banners are requested from Unity LevelPlay (Unity's ad mediation platform,
+formerly ironSource) first and from Start.io if no LevelPlay ad is available.
+Google AdMob is included in the app and may also serve banners when we turn it
+on. To serve and measure ads and to prevent fraud, these ad services collect and
+process:
 
 - **Device and advertising identifiers**, such as the Android advertising ID
   and app set ID.
 - **IP address**, which can be used to estimate your general (not precise)
   location.
-- **Interactions with ads and the app**, such as app launches and ad taps.
-- **Diagnostic information**, such as app performance data.
+- **Device information**, such as device model, operating system version,
+  language and network type.
+- **Interactions with ads and the app**, such as ad views, ad taps and app
+  launches.
+- **Whether certain apps are installed** on your device (Start.io checks for
+  apps from a fixed list).
+- **Diagnostic information**, such as ad loading errors.
 
-If you are in the European Economic Area, the United Kingdom or Switzerland,
-the app asks for your consent through Google's consent form before ads are
-loaded, and you can change your choice at any time from **Privacy settings** in
-the app menu. In every region you can reset or delete your advertising ID, or
-opt out of personalised ads, in your device's Android settings.
+Which ad services are used, and in what order, can be adjusted remotely through
+Firebase Remote Config, which identifies the app installation by a Firebase
+installation ID.
 
-How Google uses this data: <https://policies.google.com/technologies/partner-sites>
+**No ads in the EEA, the UK and Switzerland.** If any of these signals points
+to the European Economic Area, the United Kingdom or Switzerland — the country
+of your SIM card, of your mobile network, your device's region setting, or its
+time zone — or if none of them is available, the app does not start any ad
+service and shows no ads. These signals are read on your device only, without
+asking for your location, and are not sent to us. The app checks them again
+whenever you open it and when your time zone changes.
+
+In every region you can reset or delete your advertising ID, or opt out of
+personalised ads, in your device's Android settings.
+
+How these services use data:
+
+- Unity: <https://unity.com/legal/game-player-and-app-user-privacy-policy>
+- Start.io: <https://www.start.io/policy/privacy-policy/>
+- Google: <https://policies.google.com/technologies/partner-sites>
 
 ### Usage analytics — Google Analytics for Firebase
 
@@ -61,7 +85,8 @@ collects app-instance and advertising identifiers, a coarse location derived
 from a masked IP address, and app usage events such as sessions, screen
 views, and which stories are opened, played to the end or downloaded, and
 whether audio was streamed or played from the device. This data is not linked
-to your name or any account.
+to your name or any account. In the EEA, the UK and Switzerland, determined as
+described above, usage analytics are turned off.
 
 Google's privacy policy: <https://policies.google.com/privacy>
 
@@ -89,8 +114,8 @@ transit using HTTPS/TLS.
 
 ## We do not sell your data
 
-We do not sell personal information. We share data only with the Google
-services named above, for the purposes described.
+We do not sell personal information. We share data only with the services
+named above (Google, Unity and Start.io), for the purposes described.
 
 ## Children
 
@@ -103,8 +128,6 @@ contact us at the address below.
 
 - Reset or delete your advertising ID, or opt out of ads personalisation, in
   Android settings.
-- In the EEA, UK and Switzerland, change your ad consent from **Privacy
-  settings** in the app.
 - Delete everything the app stores on your device by uninstalling it.
 - Depending on where you live, you may have rights to access or delete
   personal data. Because we do not hold an account or profile for you, requests
