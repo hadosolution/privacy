@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Lời Vọng Cổ
 
 # Chính sách quyền riêng tư – Lời Vọng Cổ
 
-*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 29/11/2026. English version at the end of this page.*
+*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 03/12/2026. English version at the end of this page.*
 
 Ứng dụng **Lời Vọng Cổ** cho iPhone và iPad (sau đây gọi là "ứng dụng") do
 Luan Vo phát triển và phát hành. Chính sách này giải thích ứng dụng
@@ -90,7 +90,9 @@ số phiên, màn hình được xem và độ ổn định của từng phiên 
 
 - một mã ngẫu nhiên cho mỗi lần cài (app instance ID), không gắn với tên,
   email hay mã quảng cáo của bạn, và đổi khi bạn cài lại ứng dụng;
-- sự kiện sử dụng: lần mở đầu, phiên dùng, màn hình được xem;
+- sự kiện sử dụng: lần mở đầu, phiên dùng, màn hình được xem; mở một bài;
+  một lần tìm kiếm, chỉ kèm loại tìm kiếm (theo tên, tác giả, lời…) và có ra
+  bài hay không; gửi được một yêu cầu bài hát; lời mời đánh giá ứng dụng;
 - sự kiện quảng cáo: mạng quảng cáo nào được hỏi, có quảng cáo hay không,
   quảng cáo nào được hiển thị và doanh thu ước tính của lượt hiển thị đó;
 - loại thiết bị, phiên bản hệ điều hành, phiên bản ứng dụng, ngôn ngữ;
@@ -202,7 +204,7 @@ chúng tôi hỗ trợ dễ hơn. Ứng dụng không tự gửi thư: bạn xem
 
 # Privacy Policy – Lời Vọng Cổ (English)
 
-*Effective October 30, 2026, updated November 29, 2026.*
+*Effective October 30, 2026, updated December 3, 2026.*
 
 **Lời Vọng Cổ** for iPhone and iPad (the "app") is developed and published by
 Luan Vo. This policy explains how the app handles your data.
@@ -279,11 +281,13 @@ The app uses **Google Analytics for Firebase** (Google) to count users,
 sessions, screens viewed and the stability of each version. The data
 includes: a random ID for each installation (app instance ID) that is not
 tied to your name, email or advertising identifier and changes when you
-reinstall the app; usage events (first open, sessions, screens viewed); ad
+reinstall the app; usage events (first open, sessions, screens viewed;
+opening a song; a search, with only its type (by name, author, lyrics…) and
+whether it found songs; a song request sent; the prompt to rate the app); ad
 events (which ad network was asked, whether it had an ad, which ad was
 shown and its estimated revenue); device model, operating system version, app version and language;
 and approximate location (country, city) derived from the IP address, no
-GPS. The app never sends your favourites, your searches or the content of
+GPS. The app never sends your favourites, the words you search for or the content of
 your song requests to Analytics.
 How Google handles Firebase data: <https://firebase.google.com/support/privacy>.
 
