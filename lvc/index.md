@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của Lời Vọng Cổ
 
-Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 30/11/2026.
+Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 03/12/2026.
 
 Lời Vọng Cổ là ứng dụng tra cứu lời vọng cổ, cải lương xem được khi không có mạng, do
 **HaDoSolution** phát hành trên Google Play. Chính sách này nói rõ app lưu gì trên máy bạn, gửi gì
@@ -20,7 +20,8 @@ cũng ghi rõ. Bạn xem phiên bản đang dùng ở *Cài đặt → Thông ti
 - Bài yêu thích, lịch sử xem, lịch sử tìm kiếm và cài đặt **nằm trên máy bạn**. Chúng tôi không có
   bản sao nào.
 - App hiện **quảng cáo** của Unity LevelPlay và Start.io (Google AdMob có thể được bật lại), gửi **số
-  liệu sử dụng** cho Google Analytics for Firebase và **báo cáo sự cố** cho Firebase Crashlytics.
+  liệu sử dụng** cho Google Analytics for Firebase, **báo cáo sự cố** cho Firebase Crashlytics, và lấy
+  **cấu hình quảng cáo** từ Firebase Remote Config.
 - **Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ, app không hiện quảng cáo** và đặt Google
   Analytics ở trạng thái từ chối (mục 2, 3).
 - Khi bạn **gửi yêu cầu bài hát**, nội dung bạn gõ được gửi về máy chủ của chúng tôi, kèm một mã
@@ -102,7 +103,7 @@ hoá theo mã đó.
 *Phiên bản 2.6:* quảng cáo chỉ đến từ Google AdMob, không có biểu mẫu đồng ý; cách đặt lại mã quảng
 cáo ở trên là cách tắt quảng cáo cá nhân hoá.
 
-## 3. Số liệu sử dụng và báo cáo sự cố — Google Analytics for Firebase, Firebase Crashlytics
+## 3. Số liệu sử dụng, báo cáo sự cố và cấu hình từ xa — Google Analytics for Firebase, Firebase Crashlytics, Firebase Remote Config
 
 **Số liệu sử dụng.** Để biết app được dùng thế nào, SDK Google Analytics for Firebase tự gửi cho
 Google:
@@ -146,15 +147,29 @@ báo cáo sự cố để chúng tôi tìm và sửa lỗi ấy. Báo cáo gồm
 
 Báo cáo không chứa bài yêu thích, từ khoá tìm kiếm hay bất cứ thứ gì bạn gõ.
 
+**Cấu hình từ xa.** Từ phiên bản 3.1.0, mỗi khi app khởi động, SDK Firebase Remote Config hỏi Google
+cấu hình quảng cáo mới nhất — mạng nào được thử trước — để chúng tôi đổi được cấu hình đó mà không
+cần bản cập nhật. Để trả lời, SDK tự gửi cho Google:
+
+- mã quốc gia, do Google suy ra từ địa chỉ IP (hoặc lấy từ Google Analytics for Firebase), ngôn ngữ
+  và múi giờ của máy;
+- phiên bản Android, tên gói và mã ứng dụng Firebase của app, phiên bản SDK;
+- một mã cài đặt ngẫu nhiên (Firebase installation ID) mà Firebase tạo cho mỗi lần cài.
+
+Việc này diễn ra ở mọi nơi, kể cả Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ, vì nó không
+hiện hay cá nhân hoá quảng cáo nào. App không dùng Remote Config cho việc gì khác.
+
 ## 4. Quyền trên máy
 
-App xin quyền truy cập Internet và trạng thái mạng (để hiện quảng cáo, gửi yêu cầu bài hát và tải
-dữ liệu bài hát mới), quyền rung (khi nhấn giữ một bài để lưu yêu thích), và quyền dùng mã quảng cáo
+App xin quyền truy cập Internet và trạng thái mạng (để hiện quảng cáo, gửi yêu cầu bài hát và tải dữ
+liệu bài hát mới), quyền rung (khi nhấn giữ một bài để lưu yêu thích), và quyền dùng mã quảng cáo
 (cho mục 2). SDK quảng cáo khai thêm các quyền quảng cáo của Android (Privacy Sandbox: mã quảng cáo,
 đo lường, chủ đề quan tâm) và, từ bản 3.1.0, quyền đọc trạng thái Wi-Fi (Start.io). Thư viện chạy
-việc nền của Android thêm quyền giữ máy thức trong lúc một lần tải dữ liệu đang chạy. App **không**
-xin quyền vị trí, quyền đọc bộ nhớ chung, quyền thông báo hay quyền đọc trạng thái điện thoại, và
-không đọc số điện thoại, mã IMEI hay danh bạ của bạn.
+việc nền của Android thêm quyền giữ máy thức trong lúc một lần tải dữ liệu đang chạy, và quyền chạy
+dịch vụ tiền cảnh mà app không dùng tới. Google Analytics for Firebase và Start.io khai quyền đọc
+nguồn cài đặt từ Google Play (Install Referrer) — app được cài qua đường dẫn hay chiến dịch nào — để
+đo nguồn cài đặt. App **không** xin quyền vị trí, quyền đọc bộ nhớ chung, quyền thông báo hay quyền
+đọc trạng thái điện thoại, và không đọc số điện thoại, mã IMEI hay danh bạ của bạn.
 
 *Phiên bản 2.6* xin thêm quyền ghi bộ nhớ chung cho mục sao lưu cũ ở mục 1.
 
@@ -230,7 +245,7 @@ HaDoSolution — hadosolution@gmail.com
 
 # Lời Vọng Cổ Privacy Policy
 
-Effective 28 October 2026. Last updated 30 November 2026.
+Effective 28 October 2026. Last updated 3 December 2026.
 
 Lời Vọng Cổ is an offline lyrics app for Vietnamese vọng cổ and cải lương opera songs, published on
 Google Play by **HaDoSolution**. This policy explains what the app stores on your device, what it
@@ -250,7 +265,7 @@ Version*.
   keep no copy.
 - The app shows **ads** from Unity LevelPlay and Start.io (Google AdMob may be switched back on),
   sends **usage statistics** to Google Analytics for Firebase and **crash reports** to Firebase
-  Crashlytics.
+  Crashlytics, and fetches its **ad configuration** from Firebase Remote Config.
 - **In the European Economic Area, the United Kingdom and Switzerland the app shows no ads** and sets
   Google Analytics to denied (sections 2 and 3).
 - When you **request a song**, what you type is sent to our server, with a random per-install code
@@ -332,7 +347,7 @@ by that ID.
 *Version 2.6:* ads come only from Google AdMob, with no consent form; resetting your advertising ID as
 above is how you turn off personalised ads.
 
-## 3. Usage statistics and crash reports — Google Analytics for Firebase, Firebase Crashlytics
+## 3. Usage statistics, crash reports and remote configuration — Google Analytics for Firebase, Firebase Crashlytics, Firebase Remote Config
 
 **Usage statistics.** To learn how the app is used, the Google Analytics for Firebase SDK
 automatically sends Google:
@@ -376,6 +391,18 @@ sends Google a crash report so that we can find and fix the problem. The report 
 
 The report contains no favourites, searches or anything you type.
 
+**Remote configuration.** From version 3.1.0, each time the app starts, the Firebase Remote Config
+SDK asks Google for the latest ad configuration — which network to try first — so that we can change
+it without an app update. To answer, the SDK automatically sends Google:
+
+- a country code, which Google derives from your IP address (or takes from Google Analytics for
+  Firebase), and the device's language and time zone;
+- the Android version, the app's package name and Firebase app ID, and the SDK version;
+- a random installation ID (Firebase installation ID) that Firebase creates for each installation.
+
+This happens everywhere, including the European Economic Area, the United Kingdom and Switzerland,
+because it neither shows nor personalises any ad. The app uses Remote Config for nothing else.
+
 ## 4. Device permissions
 
 The app asks for internet and network-state access (to show ads, send song requests and download new
@@ -383,8 +410,11 @@ song data), vibration (when you long-press a song to save it as a favourite), an
 advertising ID (for section 2). The ad SDKs add Android's advertising permissions (Privacy Sandbox:
 advertising ID, attribution, topics) and, from version 3.1.0, Wi-Fi state access (Start.io).
 Android's background-work library adds permission to keep the device awake while a data download is
-running. The app does **not** ask for location, shared-storage, notification or phone-state access,
-and does not read your phone number, IMEI or contacts.
+running, and permission to run a foreground service, which the app does not use. Google Analytics
+for Firebase and Start.io declare access to the Google Play install referrer — which link or
+campaign the app was installed from — to measure where installs come from. The app does **not** ask
+for location, shared-storage, notification or phone-state access, and does not read your phone
+number, IMEI or contacts.
 
 *Version 2.6* also asks for write access to shared storage, for the old backup in section 1.
 
