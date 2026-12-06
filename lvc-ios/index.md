@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Lời Vọng Cổ
 
 # Chính sách quyền riêng tư – Lời Vọng Cổ
 
-*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 03/12/2026. English version at the end of this page.*
+*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 07/12/2026. English version at the end of this page.*
 
 Ứng dụng **Lời Vọng Cổ** cho iPhone và iPad (sau đây gọi là "ứng dụng") do
 Luan Vo phát triển và phát hành. Chính sách này giải thích ứng dụng
@@ -16,8 +16,8 @@ xử lý dữ liệu của bạn như thế nào.
   hay bất kỳ thông tin cá nhân nào.
 - Lời bài, danh sách yêu thích và thiết lập của bạn **nằm trên máy của bạn**,
   không được gửi đi đâu.
-- Ứng dụng hiển thị **quảng cáo** từ các mạng Unity LevelPlay, Start.io và
-  Google AdMob. Các mạng này có thể thu thập một số dữ liệu thiết bị để hiển
+- Ứng dụng hiển thị **quảng cáo** từ các mạng Unity LevelPlay (kèm Unity Ads)
+  và Google AdMob. Các mạng này có thể thu thập một số dữ liệu thiết bị để hiển
   thị và đo lường quảng cáo, như mô tả bên dưới.
 - Khi ứng dụng gặp lỗi và phải đóng, một **báo cáo sự cố** được gửi qua
   Firebase Crashlytics (Google) để chúng tôi sửa lỗi. Báo cáo không chứa thông
@@ -135,19 +135,20 @@ Theo khai báo của Unity, SDK có thể thu thập:
 Kèm theo là thư viện Unity Ad Quality, dùng mã nhận dạng thiết bị, dữ liệu
 hiệu năng và chẩn đoán để kiểm chất lượng quảng cáo hiển thị.
 
+LevelPlay lấy quảng cáo từ mạng Unity Ads, cũng của Unity. Theo khai báo của
+Unity, Unity Ads SDK có thể thu thập:
+
+- vị trí ước lượng ở mức quốc gia;
+- mã nhận dạng thiết bị và mã nhận dạng người dùng;
+- dữ liệu quảng cáo, tương tác với quảng cáo và dữ liệu sử dụng khác;
+- lịch sử mua hàng (ứng dụng này không bán gì trong ứng dụng);
+- dữ liệu hiệu năng, như tốc độ khởi động và mức dùng năng lượng của SDK;
+- thông tin thiết bị: ngôn ngữ, hãng, đời máy, cỡ màn hình, loại kết nối;
+- nội dung bạn gửi khi báo cáo một quảng cáo.
+
+Unity dùng dữ liệu này để hiển thị quảng cáo, phân tích và vận hành SDK.
+
 Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng ứng dụng của Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy)
-
-### Start.io
-
-Theo khai báo của Start.io, SDK có thể thu thập:
-
-- vị trí ước lượng suy ra từ địa chỉ IP;
-- mã nhận dạng thiết bị dùng cho quảng cáo;
-- dữ liệu quảng cáo và tương tác với quảng cáo;
-- dữ liệu khác phục vụ quảng cáo;
-- dữ liệu chẩn đoán: lỗi.
-
-Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng cuối của Start.io](https://www.start.io/policy/privacy-policy-site/)
 
 ### Google AdMob
 
@@ -182,7 +183,7 @@ dữ liệu của trẻ em.
 ## Quyền của bạn
 
 Chúng tôi không lưu dữ liệu cá nhân của bạn, nên không có gì để chúng tôi
-cung cấp, sửa hay xoá. Với dữ liệu quảng cáo do Unity, Start.io hay Google xử
+cung cấp, sửa hay xoá. Với dữ liệu quảng cáo do Unity hay Google xử
 lý, bạn có thể dùng các công cụ của từng bên ở các liên kết bên trên, hoặc đặt
 lại mã nhận dạng quảng cáo trong Cài đặt của iPhone/iPad. Mọi câu hỏi, hãy liên hệ chúng tôi.
 
@@ -204,7 +205,7 @@ chúng tôi hỗ trợ dễ hơn. Ứng dụng không tự gửi thư: bạn xem
 
 # Privacy Policy – Lời Vọng Cổ (English)
 
-*Effective October 30, 2026, updated December 3, 2026.*
+*Effective October 30, 2026, updated December 7, 2026.*
 
 **Lời Vọng Cổ** for iPhone and iPad (the "app") is developed and published by
 Luan Vo. This policy explains how the app handles your data.
@@ -214,8 +215,8 @@ Luan Vo. This policy explains how the app handles your data.
 - The app has **no accounts** and never asks for your name, email, phone
   number or any other personal information.
 - Lyrics, your favourites and your settings **stay on your device**.
-- The app shows **ads** from the Unity LevelPlay, Start.io and Google AdMob
-  networks. These networks may collect some device data to serve and measure
+- The app shows **ads** from the Unity LevelPlay (with Unity Ads) and Google
+  AdMob networks. These networks may collect some device data to serve and measure
   ads, as described below.
 - When the app hits an error and has to close, a **crash report** is sent
   through Firebase Crashlytics (Google) so we can fix it. Reports contain no
@@ -320,16 +321,16 @@ tapped), and performance data. It comes with the Unity Ad Quality library,
 which uses device identifiers, performance and diagnostic data to check the
 quality of the ads shown.
 
+LevelPlay gets ads from the Unity Ads network, also run by Unity. According to
+Unity's disclosure, the Unity Ads SDK may collect: country-level approximate
+location, device and user identifiers, advertising, ad interaction and other
+usage data, purchase history (this app sells nothing in the app), performance
+data such as the SDK's start-up speed and energy use, device information
+(language, make, model, screen size, connection type), and what you send if
+you report an ad. Unity uses this data for advertising, analytics and to run
+the SDK.
+
 Learn more: [Unity Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
-
-### Start.io
-
-According to Start.io's disclosure, the SDK may collect: approximate location
-derived from the IP address, device identifiers used for advertising,
-advertising and ad interaction data, other data used for advertising, and
-diagnostic data (crashes).
-
-Learn more: [Start.io End User Privacy Policy](https://www.start.io/policy/privacy-policy-site/)
 
 ### Google AdMob
 
@@ -358,9 +359,9 @@ data from children.
 ## Your rights
 
 We do not store your personal data, so there is nothing for us to provide,
-correct or delete. For advertising data processed by Unity, Start.io or
-Google, use each party's tools linked above or reset your advertising
-identifier in your device's Settings. For any question, contact us.
+correct or delete. For advertising data processed by Unity or Google, use
+each party's tools linked above or reset your advertising identifier in your
+device's Settings. For any question, contact us.
 
 ## Changes
 
