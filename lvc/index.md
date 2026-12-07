@@ -67,7 +67,11 @@ thập** và gửi cho bên cung cấp mạng:
 - địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố);
 - mã quảng cáo Android (Advertising ID) và mã App set ID;
 - tương tác với app và với quảng cáo: mở app, chạm, lượt xem quảng cáo, thời gian dùng app;
-- thông tin chẩn đoán về hiệu năng của app và của SDK.
+- thông tin chẩn đoán về hiệu năng của app và của SDK;
+- thông tin về ứng dụng đã cài trên máy (Unity Ads, từ phiên bản 3.2.0): máy có cài một số chợ ứng
+  dụng hay không, như Google Play, Samsung Galaxy Store, Xiaomi GetApps, Huawei AppGallery, để mở
+  quảng cáo đúng chợ và đo quảng cáo. Từ Android 11, hệ điều hành chỉ cho SDK thấy những ứng dụng nó
+  được phép thấy; trên Android 10 trở xuống, SDK có thể thấy mọi ứng dụng đã cài.
 
 App không có quyền vị trí, nên không mạng nào lấy được vị trí chính xác của bạn.
 
@@ -307,7 +311,12 @@ network in use **automatically collects** and sends to that network's provider:
 - your IP address, which may be used to estimate your general location (country, city);
 - your Android advertising ID and app set ID;
 - interactions with the app and with ads: app launches, taps, ad views, time spent in the app;
-- diagnostic information about the performance of the app and the SDK.
+- diagnostic information about the performance of the app and the SDK;
+- information about apps installed on your device (Unity Ads, from version 3.2.0): whether certain
+  app stores are installed, such as Google Play, Samsung Galaxy Store, Xiaomi GetApps or Huawei
+  AppGallery, to open an ad in the right store and to measure ads. From Android 11 the operating
+  system only lets the SDK see the apps it is allowed to see; on Android 10 and earlier the SDK can
+  see every installed app.
 
 The app has no location permission, so no network can get your precise location.
 
