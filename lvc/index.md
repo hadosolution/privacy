@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của Lời Vọng Cổ
 
-Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 03/12/2026.
+Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 07/12/2026.
 
 Lời Vọng Cổ là ứng dụng tra cứu lời vọng cổ, cải lương xem được khi không có mạng, do
 **HaDoSolution** phát hành trên Google Play. Chính sách này nói rõ app lưu gì trên máy bạn, gửi gì
@@ -19,8 +19,8 @@ cũng ghi rõ. Bạn xem phiên bản đang dùng ở *Cài đặt → Thông ti
   nào để nhận ra bạn.
 - Bài yêu thích, lịch sử xem, lịch sử tìm kiếm và cài đặt **nằm trên máy bạn**. Chúng tôi không có
   bản sao nào.
-- App hiện **quảng cáo** của Unity LevelPlay và Start.io (Google AdMob có thể được bật lại), gửi **số
-  liệu sử dụng** cho Google Analytics for Firebase, **báo cáo sự cố** cho Firebase Crashlytics, và lấy
+- App hiện **quảng cáo** của Unity LevelPlay (Google AdMob có thể được bật lại), gửi **số liệu sử
+  dụng** cho Google Analytics for Firebase, **báo cáo sự cố** cho Firebase Crashlytics, và lấy
   **cấu hình quảng cáo** từ Firebase Remote Config.
 - **Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ, app không hiện quảng cáo** và đặt Google
   Analytics ở trạng thái từ chối (mục 2, 3).
@@ -55,33 +55,27 @@ yêu thích ra một tệp ở thư mục gốc của bộ nhớ chung — nơi 
 đọc được; tệp chỉ chứa danh sách bài. Từ Android 10 trở đi, Android không cho app ghi vào đó nữa,
 nên mục này không còn tạo ra tệp nào.
 
-## 2. Quảng cáo — Unity LevelPlay, Start.io, Google AdMob
+## 2. Quảng cáo — Unity LevelPlay, Google AdMob
 
 App hiện một dải quảng cáo ở cuối danh sách bài và màn xem lời, và một quảng cáo toàn màn hình
-trước khi mở màn *Yêu cầu bài hát*. Từ phiên bản 3.1.0, quảng cáo đến từ **Unity LevelPlay** (mạng
-ironSource Ads của Unity), và từ **Start.io** khi LevelPlay không có quảng cáo. **Google AdMob** có
-thể được bật lại thay cho hai mạng đó mà không cần bản cập nhật. SDK của một mạng chỉ khởi động khi
-tới lượt mạng đó. Để hiện và đo quảng cáo, SDK của mạng đang dùng **tự thu thập** và gửi cho bên
-cung cấp mạng:
+trước khi mở màn *Yêu cầu bài hát*. Quảng cáo đến từ **Unity LevelPlay**, nền tảng quảng cáo của
+Unity; từ phiên bản 3.2.0, LevelPlay lấy quảng cáo từ hai mạng của Unity là ironSource Ads và Unity
+Ads. **Google AdMob** có thể được bật lại thay cho LevelPlay mà không cần bản cập nhật. SDK của một
+mạng chỉ khởi động khi tới lượt mạng đó. Để hiện và đo quảng cáo, SDK của mạng đang dùng **tự thu
+thập** và gửi cho bên cung cấp mạng:
 
-- địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố); Start.io cũng có thể ước
-  đoán từ mạng Wi-Fi máy đang kết nối;
+- địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố);
 - mã quảng cáo Android (Advertising ID) và mã App set ID;
-- tương tác với app và với quảng cáo: mở app, chạm, lượt xem quảng cáo;
-- thông tin chẩn đoán về hiệu năng của app và của SDK;
-- thông tin về ứng dụng đã cài trên máy (Start.io): máy có một số ứng dụng nhất định hay không, ví
-  dụ ứng dụng can thiệp hệ thống hay bẻ khoá mua hàng, hoặc ứng dụng đang được quảng cáo, để chống
-  gian lận và đo quảng cáo. Từ Android 11, hệ điều hành chỉ cho SDK thấy những ứng dụng nó được
-  phép thấy; trên Android 10 trở xuống, SDK có thể thấy mọi ứng dụng đã cài.
+- tương tác với app và với quảng cáo: mở app, chạm, lượt xem quảng cáo, thời gian dùng app;
+- thông tin chẩn đoán về hiệu năng của app và của SDK.
 
 App không có quyền vị trí, nên không mạng nào lấy được vị trí chính xác của bạn.
 
 Các bên này dùng dữ liệu để hiện quảng cáo, đo hiệu quả quảng cáo và chống gian lận, và có thể chia
 sẻ tiếp cho nhà quảng cáo và đối tác quảng cáo của họ. Cách họ xử lý dữ liệu nằm ở [Chính sách quyền
 riêng tư cho người chơi và người dùng ứng dụng của
-Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy), [Chính sách quyền riêng tư
-cho người dùng cuối của Start.io](https://www.start.io/policy/privacy-policy/) và [Cách Google sử
-dụng thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của
+Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy) và [Cách Google sử dụng
+thông tin từ các trang web hoặc ứng dụng sử dụng dịch vụ của
 Google](https://policies.google.com/technologies/partner-sites).
 
 **Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ**, từ phiên bản 3.1.0 app không
@@ -164,12 +158,12 @@ hiện hay cá nhân hoá quảng cáo nào. App không dùng Remote Config cho 
 App xin quyền truy cập Internet và trạng thái mạng (để hiện quảng cáo, gửi yêu cầu bài hát và tải dữ
 liệu bài hát mới), quyền rung (khi nhấn giữ một bài để lưu yêu thích), và quyền dùng mã quảng cáo
 (cho mục 2). SDK quảng cáo khai thêm các quyền quảng cáo của Android (Privacy Sandbox: mã quảng cáo,
-đo lường, chủ đề quan tâm) và, từ bản 3.1.0, quyền đọc trạng thái Wi-Fi (Start.io). Thư viện chạy
-việc nền của Android thêm quyền giữ máy thức trong lúc một lần tải dữ liệu đang chạy, và quyền chạy
-dịch vụ tiền cảnh mà app không dùng tới. Google Analytics for Firebase và Start.io khai quyền đọc
-nguồn cài đặt từ Google Play (Install Referrer) — app được cài qua đường dẫn hay chiến dịch nào — để
-đo nguồn cài đặt. App **không** xin quyền vị trí, quyền đọc bộ nhớ chung, quyền thông báo hay quyền
-đọc trạng thái điện thoại, và không đọc số điện thoại, mã IMEI hay danh bạ của bạn.
+đo lường, chủ đề quan tâm). Thư viện chạy việc nền của Android thêm quyền giữ máy thức trong lúc một
+lần tải dữ liệu đang chạy, và quyền chạy dịch vụ tiền cảnh mà app không dùng tới. Google Analytics
+for Firebase khai quyền đọc nguồn cài đặt từ Google Play (Install Referrer) — app được cài qua đường
+dẫn hay chiến dịch nào — để đo nguồn cài đặt. App **không** xin quyền vị trí, quyền đọc bộ nhớ
+chung, quyền thông báo hay quyền đọc trạng thái điện thoại, và không đọc số điện thoại, mã IMEI hay
+danh bạ của bạn.
 
 *Phiên bản 2.6* xin thêm quyền ghi bộ nhớ chung cho mục sao lưu cũ ở mục 1.
 
@@ -208,8 +202,8 @@ Dữ liệu tải về được ký số và kiểm tra trước khi dùng.
 
 ## 7. Chia sẻ dữ liệu
 
-Dữ liệu ở mục 2 đi tới bên cung cấp mạng quảng cáo đang hiện quảng cáo cho bạn — Unity, Start.io
-hoặc Google — và họ có thể chia sẻ tiếp theo chính sách đã dẫn ở đó. Dữ liệu ở mục 3 đi tới Google,
+Dữ liệu ở mục 2 đi tới bên cung cấp mạng quảng cáo đang hiện quảng cáo cho bạn — Unity hoặc Google —
+và họ có thể chia sẻ tiếp theo chính sách đã dẫn ở đó. Dữ liệu ở mục 3 đi tới Google,
 bên cung cấp các dịch vụ ấy. Yêu cầu bài hát và thư góp ý chỉ tới
 chúng tôi. Ngoài địa chỉ IP mà GitHub nhận khi app tải dữ liệu (mục 6), chúng tôi không gửi dữ liệu
 của bạn cho ai khác và không bán nó.
@@ -229,7 +223,7 @@ Lời Vọng Cổ không nhắm tới trẻ em dưới 13 tuổi. Chúng tôi kh
 Vì app không có tài khoản, chúng tôi không có cách nào gắn dữ liệu ở mục 2 và 3 với một người cụ
 thể. Chúng tôi không cung cấp cách yêu cầu xoá dữ liệu, kể cả yêu cầu bài hát và thư góp ý đã gửi
 (mục 5). Bạn vẫn kiểm soát được: xoá lịch sử hoặc toàn bộ dữ liệu trên máy (mục 1), đặt lại mã quảng
-cáo (mục 2), tắt tự tải dữ liệu (mục 6). Muốn hỏi Unity, Start.io hay Google về dữ liệu họ giữ, hãy
+cáo (mục 2), tắt tự tải dữ liệu (mục 6). Muốn hỏi Unity hay Google về dữ liệu họ giữ, hãy
 dùng cách liên hệ trong chính sách của họ (mục 2). Có câu hỏi về chính sách này, hãy viết cho chúng
 tôi theo địa chỉ ở mục 12.
 
@@ -245,7 +239,7 @@ HaDoSolution — hadosolution@gmail.com
 
 # Lời Vọng Cổ Privacy Policy
 
-Effective 28 October 2026. Last updated 3 December 2026.
+Effective 28 October 2026. Last updated 7 December 2026.
 
 Lời Vọng Cổ is an offline lyrics app for Vietnamese vọng cổ and cải lương opera songs, published on
 Google Play by **HaDoSolution**. This policy explains what the app stores on your device, what it
@@ -263,15 +257,15 @@ Version*.
   that identifies you.
 - Your favourite songs, viewing history, search history and settings **stay on your device**. We
   keep no copy.
-- The app shows **ads** from Unity LevelPlay and Start.io (Google AdMob may be switched back on),
-  sends **usage statistics** to Google Analytics for Firebase and **crash reports** to Firebase
-  Crashlytics, and fetches its **ad configuration** from Firebase Remote Config.
-- **In the European Economic Area, the United Kingdom and Switzerland the app shows no ads** and sets
-  Google Analytics to denied (sections 2 and 3).
+- The app shows **ads** from Unity LevelPlay (Google AdMob may be switched back on), sends **usage
+  statistics** to Google Analytics for Firebase and **crash reports** to Firebase Crashlytics, and
+  fetches its **ad configuration** from Firebase Remote Config.
+- **In the European Economic Area, the United Kingdom and Switzerland the app shows no ads** and
+  sets Google Analytics to denied (sections 2 and 3).
 - When you **request a song**, what you type is sent to our server, with a random per-install code
   the app uses to tell you when the song is ready (section 5).
-- The app **downloads new song data** from our server or from GitHub; downloading sends nothing about
-  you (section 6).
+- The app **downloads new song data** from our server or from GitHub; downloading sends nothing
+  about you (section 6).
 - We **do not sell** your data to anyone.
 
 ## 1. Data stored on your device
@@ -301,32 +295,27 @@ list of favourite songs to a file at the root of shared storage, where other app
 storage can read it too; the file holds only the list of songs. From Android 10 onwards Android no
 longer lets the app write there, so this option no longer creates any file.
 
-## 2. Ads — Unity LevelPlay, Start.io, Google AdMob
+## 2. Ads — Unity LevelPlay, Google AdMob
 
 The app shows a banner at the bottom of the song lists and the lyrics screen, and one full-screen ad
-before the *Request a song* screen opens. From version 3.1.0 the ads come from **Unity LevelPlay**
-(Unity's ironSource Ads network), and from **Start.io** when LevelPlay has no ad. **Google AdMob** may
-be switched back on in their place without an app update. A network's SDK only starts when that
-network's turn comes. To serve and measure ads, the SDK of the network in use **automatically
-collects** and sends to that network's provider:
+before the *Request a song* screen opens. The ads come from **Unity LevelPlay**, Unity's ad
+platform; from version 3.2.0 LevelPlay sources ads from two Unity networks, ironSource Ads and Unity
+Ads. **Google AdMob** may be switched back on in place of LevelPlay without an app update. A
+network's SDK only starts when that network's turn comes. To serve and measure ads, the SDK of the
+network in use **automatically collects** and sends to that network's provider:
 
-- your IP address, which may be used to estimate your general location (country, city); Start.io may
-  also estimate it from the Wi-Fi network the device is connected to;
+- your IP address, which may be used to estimate your general location (country, city);
 - your Android advertising ID and app set ID;
-- interactions with the app and with ads: app launches, taps, ad views;
-- diagnostic information about the performance of the app and the SDK;
-- information about apps installed on your device (Start.io): whether certain apps are present, such
-  as apps that modify the system or bypass in-app purchases, or the app being advertised, to prevent
-  fraud and measure ads. From Android 11 the operating system only lets the SDK see the apps it is
-  allowed to see; on Android 10 and earlier the SDK can see every installed app.
+- interactions with the app and with ads: app launches, taps, ad views, time spent in the app;
+- diagnostic information about the performance of the app and the SDK.
 
 The app has no location permission, so no network can get your precise location.
 
 These providers use the data to serve ads, measure them and prevent fraud, and may share it further
 with advertisers and their advertising partners. How they handle it is described in [Unity's Game
-Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy),
-[Start.io's End User Privacy Policy](https://www.start.io/policy/privacy-policy/) and [How Google uses
-information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
+Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
+and [How Google uses information from sites or apps that use our
+services](https://policies.google.com/technologies/partner-sites).
 
 **If you are in the European Economic Area, the United Kingdom or Switzerland**, from version 3.1.0
 the app shows no ads and starts no ad SDK, so none of the data in this section is sent; Google
@@ -344,8 +333,8 @@ quảng cáo* (ad privacy), and it is passed on to Google Analytics for Firebase
 exact menu name varies slightly between devices); once it is deleted, ads are no longer personalised
 by that ID.
 
-*Version 2.6:* ads come only from Google AdMob, with no consent form; resetting your advertising ID as
-above is how you turn off personalised ads.
+*Version 2.6:* ads come only from Google AdMob, with no consent form; resetting your advertising ID
+as above is how you turn off personalised ads.
 
 ## 3. Usage statistics, crash reports and remote configuration — Google Analytics for Firebase, Firebase Crashlytics, Firebase Remote Config
 
@@ -408,13 +397,12 @@ because it neither shows nor personalises any ad. The app uses Remote Config for
 The app asks for internet and network-state access (to show ads, send song requests and download new
 song data), vibration (when you long-press a song to save it as a favourite), and access to the
 advertising ID (for section 2). The ad SDKs add Android's advertising permissions (Privacy Sandbox:
-advertising ID, attribution, topics) and, from version 3.1.0, Wi-Fi state access (Start.io).
-Android's background-work library adds permission to keep the device awake while a data download is
-running, and permission to run a foreground service, which the app does not use. Google Analytics
-for Firebase and Start.io declare access to the Google Play install referrer — which link or
-campaign the app was installed from — to measure where installs come from. The app does **not** ask
-for location, shared-storage, notification or phone-state access, and does not read your phone
-number, IMEI or contacts.
+advertising ID, attribution, topics). Android's background-work library adds permission to keep the
+device awake while a data download is running, and permission to run a foreground service, which the
+app does not use. Google Analytics for Firebase declares access to the Google Play install referrer
+— which link or campaign the app was installed from — to measure where installs come from. The app
+does **not** ask for location, shared-storage, notification or phone-state access, and does not read
+your phone number, IMEI or contacts.
 
 *Version 2.6* also asks for write access to shared storage, for the old backup in section 1.
 
@@ -455,8 +443,8 @@ Downloaded data is digitally signed and checked before it is used.
 
 ## 7. Sharing
 
-The data in section 2 goes to the provider of the ad network serving your ads — Unity, Start.io or
-Google — which may share it further under the policy linked there. The data in section 3 goes to
+The data in section 2 goes to the provider of the ad network serving your ads — Unity or Google —
+which may share it further under the policy linked there. The data in section 3 goes to
 Google, which provides those services. Song requests and feedback
 emails reach only us. Apart from the IP address GitHub sees when the app downloads data (section 6),
 we send your data to no one else, and we do not sell it.
@@ -477,7 +465,7 @@ Because the app has no accounts, we have no way to link the data in sections 2 a
 person. We do not offer a way to request that data be deleted, including song requests and feedback
 emails already sent (section 5). You stay in control: clear your history or all data on your device
 (section 1), reset your advertising ID (section 2), and turn off automatic downloads (section 6). To
-ask Unity, Start.io or Google about the data they hold, use the contact details in their policies
+ask Unity or Google about the data they hold, use the contact details in their policies
 (section 2). For any question about this policy, write to us at the address in section 12.
 
 ## 11. Changes to this policy
