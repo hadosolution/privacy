@@ -6,7 +6,7 @@
 
 ## Tiếng Việt
 
-**Cập nhật lần cuối: 02/12/2026**
+**Cập nhật lần cuối: 08/12/2026**
 
 Ứng dụng: **Ca dao - Tục ngữ Việt Nam**, package `com.hadoso.cadao`.
 Liên hệ: **hadosolution@gmail.com**
@@ -56,24 +56,22 @@ Gỡ ứng dụng là xóa hết những dữ liệu này.
 
 ### Dữ liệu được gửi đi tự động
 
-#### Quảng cáo — Unity LevelPlay, Start.io, Google AdMob
+#### Quảng cáo — Unity LevelPlay, Google AdMob
 
 Ứng dụng hiển thị một biểu ngữ quảng cáo phía trên danh sách câu. Từ bản cập
-nhật sau phiên bản 1.3.0, quảng cáo đến từ **Unity LevelPlay** (mạng ironSource
-Ads của Unity), và từ **Start.io** khi LevelPlay không có quảng cáo. **Google
-AdMob** có thể được bật lại thay cho hai mạng đó mà không cần bản cập nhật. SDK
-của một mạng chỉ khởi động khi tới lượt mạng đó. Để hiện và đo lường quảng cáo,
-SDK của mạng đang dùng tự thu thập và gửi cho bên cung cấp mạng:
+nhật sau phiên bản 1.3.0, quảng cáo đến từ **Unity LevelPlay**, gồm hai mạng của
+Unity: ironSource Ads và Unity Ads. **Google AdMob** có thể được bật lại thay cho
+LevelPlay mà không cần bản cập nhật. SDK của một mạng chỉ khởi động khi tới lượt
+mạng đó. Để hiện và đo lường quảng cáo, SDK của mạng đang dùng tự thu thập và gửi
+cho bên cung cấp mạng:
 
 - địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố);
-  Start.io cũng có thể ước đoán từ mạng Wi-Fi máy đang kết nối;
 - mã quảng cáo Android (Advertising ID) và mã App set ID;
 - thông tin thiết bị, và tương tác với ứng dụng và với quảng cáo: mở ứng dụng,
-  chạm, lượt xem quảng cáo;
+  thời gian dùng ứng dụng, chạm, lượt xem quảng cáo;
 - thông tin chẩn đoán về hiệu năng của ứng dụng và của SDK;
-- thông tin về ứng dụng đã cài trên máy (Start.io): máy có một số ứng dụng nhất
-  định hay không, ví dụ ứng dụng can thiệp hệ thống hay bẻ khóa mua hàng, hoặc
-  ứng dụng đang được quảng cáo, để chống gian lận và đo lường quảng cáo. Từ
+- thông tin về ứng dụng đã cài trên máy (Unity Ads): máy có những chợ ứng dụng
+  nào (CH Play, Galaxy Store…), để đo lường quảng cáo và chống gian lận. Từ
   Android 11, hệ điều hành chỉ cho SDK thấy những ứng dụng nó được phép thấy;
   trên Android 10 trở xuống, SDK có thể thấy mọi ứng dụng đã cài.
 
@@ -82,7 +80,6 @@ bạn. Các bên này dùng dữ liệu để hiện quảng cáo, đo hiệu qu
 gian lận, và có thể chia sẻ tiếp cho nhà quảng cáo và đối tác quảng cáo của họ.
 
 - Chính sách của Unity: https://unity.com/legal/game-player-and-app-user-privacy-policy
-- Chính sách của Start.io: https://www.start.io/policy/privacy-policy/
 - Chính sách của Google: https://policies.google.com/technologies/partner-sites
 
 **Nếu bạn ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thụy Sĩ**, từ bản cập
@@ -135,7 +132,7 @@ hình tải về chỉ quyết định quảng cáo, không mang gì về bạn.
 | Quyền | Dùng để làm gì |
 | --- | --- |
 | Internet | Tải quảng cáo và cấu hình quảng cáo, gửi báo cáo sự cố và số liệu sử dụng |
-| Xem trạng thái mạng và Wi-Fi | Để thư viện quảng cáo biết máy có mạng hay không; Start.io còn dùng mạng Wi-Fi để ước đoán vị trí chung (xem mục Quảng cáo) |
+| Xem trạng thái mạng và Wi-Fi | Để thư viện quảng cáo biết máy có mạng hay không |
 | Mã quảng cáo (AD_ID) và quảng cáo của Android (ID quảng cáo, đo lường, chủ đề quan tâm) | Để mạng quảng cáo chọn và đo lường quảng cáo |
 
 Thư viện của Google còn thêm vài quyền chạy nền (giữ máy thức, dịch vụ chạy nền,
@@ -169,7 +166,7 @@ ngày cập nhật mới.
 
 ## English
 
-**Last updated: 2 December 2026**
+**Last updated: 8 December 2026**
 
 App: **Ca dao - Tục ngữ Việt Nam** (Vietnamese folk verses and proverbs), package
 `com.hadoso.cadao`.
@@ -220,34 +217,31 @@ Uninstalling the app deletes all of it.
 
 ### Data sent automatically
 
-#### Ads — Unity LevelPlay, Start.io, Google AdMob
+#### Ads — Unity LevelPlay, Google AdMob
 
 The app shows a banner ad above the list of sentences. From the update after
-version 1.3.0, the ads come from **Unity LevelPlay** (Unity's ironSource Ads
-network), and from **Start.io** when LevelPlay has no ad. **Google AdMob** may be
-switched back on in place of those two networks without an app update. A
-network's SDK starts only when that network's turn comes. To show and measure
-ads, the SDK of the network in use collects the following on its own and sends
-it to the network's provider:
+version 1.3.0, the ads come from **Unity LevelPlay**, which brings two of Unity's
+networks: ironSource Ads and Unity Ads. **Google AdMob** may be switched back on in
+place of LevelPlay without an app update. A network's SDK starts only when that
+network's turn comes. To show and measure ads, the SDK of the network in use
+collects the following on its own and sends it to the network's provider:
 
 - your IP address, which may be used to estimate your general location (country,
-  city); Start.io may also estimate it from the Wi-Fi network the device is on;
+  city);
 - the Android advertising ID and the App set ID;
 - device information, and your interactions with the app and with ads: opening
-  the app, taps, ad views;
+  the app, how long you use it, taps, ad views;
 - diagnostic information about the performance of the app and of the SDK;
-- information about apps installed on your device (Start.io): whether certain
-  apps are present, such as apps that tamper with the system or crack in-app
-  purchases, or the app being advertised, to prevent fraud and measure ads. From
-  Android 11, the system only lets the SDK see the apps it is allowed to see; on
-  Android 10 and earlier, the SDK may see every installed app.
+- information about apps installed on your device (Unity Ads): which app stores
+  are present (Google Play, Galaxy Store, …), to measure ads and prevent fraud.
+  From Android 11, the system only lets the SDK see the apps it is allowed to see;
+  on Android 10 and earlier, the SDK may see every installed app.
 
 The app has no location permission, so no network can get your precise location.
 These providers use the data to show ads, measure them and prevent fraud, and may
 share it further with advertisers and their advertising partners.
 
 - Unity's policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
-- Start.io's policy: https://www.start.io/policy/privacy-policy/
 - Google's policy: https://policies.google.com/technologies/partner-sites
 
 **If you are in the European Economic Area, the United Kingdom or Switzerland**,
@@ -303,7 +297,7 @@ decides the ads and carries nothing about you.
 | Permission | Used for |
 | --- | --- |
 | Internet | Loading ads and the ad configuration, sending crash reports and usage statistics |
-| View network and Wi-Fi state | Letting the ad library know whether the device is online; Start.io also uses the Wi-Fi network to estimate your general location (see Ads) |
+| View network and Wi-Fi state | Letting the ad library know whether the device is online |
 | Advertising ID (AD_ID) and Android's ad services (advertising ID, attribution, topics) | Letting the ad networks select and measure ads |
 
 Google's libraries also add a few background permissions (keeping the device
