@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Sách Nói Hay
 
 # Chính sách quyền riêng tư của ứng dụng Sách Nói Hay
 
-*Có hiệu lực từ ngày 01/12/2026.* [English version below](#privacy-policy-english).
+*Có hiệu lực từ ngày 09/12/2026.* [English version below](#privacy-policy-english).
 
 Chính sách này giải thích ứng dụng Android **Sách Nói Hay** (mã ứng dụng `com.hadoso.sachnoi`)
 do **HaDoSolution** phát triển (sau đây gọi là "chúng tôi") thu thập, sử dụng và chia sẻ dữ liệu
@@ -14,7 +14,7 @@ nào khi bạn dùng ứng dụng. Chính sách chỉ áp dụng cho ứng dụn
 
 - Ứng dụng **không có tài khoản** và **không hỏi** tên, email hay số điện thoại của bạn.
 - Lịch sử nghe, chỗ đang nghe dở, dấu trang và tốc độ phát **chỉ lưu trên máy của bạn**.
-- Ứng dụng **có quảng cáo** do Unity LevelPlay (ironSource Ads) và Start.io cung cấp. Các bên này
+- Ứng dụng **có quảng cáo** do Unity LevelPlay (gồm ironSource Ads và Unity Ads) cung cấp. Unity
   và Google Firebase thu một số dữ liệu thiết bị, như mã quảng cáo (Advertising ID), như mô tả ở
   mục 4.
 - Chúng tôi **không bán** dữ liệu của bạn.
@@ -52,11 +52,11 @@ một thời gian ngắn.
 
 ## 4. Dịch vụ của bên thứ ba
 
-### 4.1. Quảng cáo: Unity LevelPlay (ironSource Ads) và Start.io
+### 4.1. Quảng cáo: Unity LevelPlay (ironSource Ads, Unity Ads)
 
-Ứng dụng hiển thị quảng cáo banner và quảng cáo toàn màn hình của **Unity LevelPlay** (ironSource
-Ads, thuộc Unity Technologies); khi LevelPlay không có quảng cáo thì ứng dụng hỏi **Start.io**.
-Để chọn, đo lường quảng cáo và chống gian lận quảng cáo, thư viện của hai bên có thể thu:
+Ứng dụng hiển thị quảng cáo banner và quảng cáo toàn màn hình qua **Unity LevelPlay**, thuộc Unity
+Technologies. LevelPlay chọn quảng cáo từ hai mạng của Unity là **ironSource Ads** và **Unity
+Ads**. Để chọn, đo lường quảng cáo và chống gian lận quảng cáo, các thư viện này có thể thu:
 
 - Mã quảng cáo Android (Advertising ID), khi có, và các mã thiết bị khác của thư viện (như App
   set ID).
@@ -64,14 +64,16 @@ Ads, thuộc Unity Technologies); khi LevelPlay không có quảng cáo thì ứ
   không có vị trí chính xác.
 - Thông tin thiết bị (hãng, model, phiên bản Android, ngôn ngữ, nhà mạng) và tương tác với quảng
   cáo (lượt hiển thị, lượt bấm).
+- Thời gian bạn dùng ứng dụng, để đo mức quay lại và chọn quảng cáo phù hợp hơn.
+- Thông tin về ứng dụng đã cài trên máy: Unity Ads kiểm máy có những chợ ứng dụng nào (như Google
+  Play, Samsung Galaxy Store), để đo lượt cài đặt từ quảng cáo.
 - Dữ liệu chẩn đoán và hiệu năng của thư viện, để sửa lỗi.
 
 Ở Khu vực Kinh tế châu Âu (EEA), Vương quốc Anh và Thuỵ Sĩ, ứng dụng **không hiển thị quảng cáo**
 và không khởi động thư viện quảng cáo nào, vì ở đó cần sự đồng ý của bạn mà ứng dụng chưa có cách
 hỏi. Ứng dụng nhận biết vùng từ thẻ SIM, nhà mạng, cài đặt vùng và múi giờ của máy, chỉ trên máy
-của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách hai bên xử lý dữ liệu được mô tả trong
-[chính sách quyền riêng tư của Unity](https://unity.com/legal/privacy-policy) và
-[chính sách quyền riêng tư của Start.io](https://www.start.io/policy/privacy-policy/).
+của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách Unity xử lý dữ liệu được mô tả trong
+[chính sách quyền riêng tư của Unity](https://unity.com/legal/privacy-policy).
 
 ### 4.2. Phân tích, báo lỗi và cấu hình: Google Firebase
 
@@ -120,8 +122,7 @@ xoá các thông tin này trước khi gửi. Email chỉ được gửi khi b�
   khác tuỳ máy). Sau khi xoá, quảng cáo không còn được cá nhân hoá theo mã đó.
 - **Xoá dữ liệu trên máy:** gỡ ứng dụng hoặc chọn "Xoá dữ liệu" trong phần cài đặt ứng dụng.
 - **Yêu cầu khác về dữ liệu:** gửi email tới địa chỉ ở mục 11. Với dữ liệu do các bên quảng cáo
-  thu, bạn cũng có thể liên hệ trực tiếp Unity qua privacy@unity3d.com, hoặc Start.io qua
-  support@start.io.
+  thu, bạn cũng có thể liên hệ trực tiếp Unity qua privacy@unity3d.com.
 
 ## 9. Trẻ em
 
@@ -143,7 +144,7 @@ HaDoSolution, email: **hadosolution@gmail.com**
 
 # Privacy Policy – Sách Nói Hay (English)
 
-*Effective 1 December 2026.* This policy covers the Android app **Sách Nói Hay**
+*Effective 9 December 2026.* This policy covers the Android app **Sách Nói Hay**
 (`com.hadoso.sachnoi`), developed by **HaDoSolution**. This summary follows the Vietnamese
 version above, which prevails if they differ.
 
@@ -155,16 +156,16 @@ version above, which prevails if they differ.
 - **Sent to our servers** (over HTTPS): what you browse and play, search terms, and book requests (title, author, narrator).
   Servers receive your IP address and keep short-lived access logs for operation and abuse
   prevention.
-- **Advertising – Unity LevelPlay (ironSource Ads) and Start.io:** banner and full-screen ads from
-  LevelPlay, falling back to Start.io. Their SDKs may collect the Android Advertising ID and other
-  SDK device IDs (such as the App set ID), IP address and coarse location derived from it (the app
-  requests no location permission), device information, ad interactions and SDK diagnostics, for
-  ad delivery, measurement and fraud prevention. In the EEA, the UK and
+- **Advertising – Unity LevelPlay (ironSource Ads, Unity Ads):** banner and full-screen ads through
+  LevelPlay, which picks ads from Unity's two networks, ironSource Ads and Unity Ads. Their SDKs may
+  collect the Android Advertising ID and other SDK device IDs (such as the App set ID), IP address and coarse location derived from it (the app requests no
+  location permission), device information, ad interactions, app usage time, which app stores are installed on the device (Unity
+  Ads, to attribute installs) and SDK diagnostics, for ad delivery, measurement and fraud
+  prevention. In the EEA, the UK and
   Switzerland the app shows no ads, starts no ad SDK and turns Firebase Analytics off, because
   consent is required there and the app has no way to ask yet; the region is inferred on your
   device from the SIM, network operator, region setting and time zone. The app never consents on
-  your behalf. See the [Unity privacy policy](https://unity.com/legal/privacy-policy) and
-  the [Start.io privacy policy](https://www.start.io/policy/privacy-policy/).
+  your behalf. See the [Unity privacy policy](https://unity.com/legal/privacy-policy).
 - **Analytics, crash reporting and configuration – Google Firebase:** Analytics collects an app-instance ID,
   the Advertising ID, coarse location from IP and usage events; Crashlytics collects crash
   traces, app state, device information and a random installation ID. Remote Config lets us
@@ -178,7 +179,6 @@ version above, which prevails if they differ.
 - **We do not sell personal data.** Data is shared only with the providers above for the stated
   purposes, or when required by law.
 - **Your choices:** reset or delete your Advertising ID in Android settings; clear the app's data;
-  email us for other requests, or contact Unity at privacy@unity3d.com or Start.io at
-  support@start.io.
+  email us for other requests, or contact Unity at privacy@unity3d.com.
 - **Children:** the app is not directed to children under 13.
 - **Contact:** HaDoSolution, hadosolution@gmail.com
