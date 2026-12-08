@@ -10,7 +10,7 @@ title: Chính sách quyền riêng tư – Đờn Ca Tài Tử
 
 ## Tiếng Việt
 
-**Cập nhật lần cuối: 02/12/2026**
+**Cập nhật lần cuối: 09/12/2026**
 
 Ứng dụng: **Đờn Ca Tài Tử**, package `com.hadoso.dancataitu`.
 Liên hệ: **hadosolution@gmail.com**
@@ -23,7 +23,7 @@ trong ứng dụng; bài bạn đánh dấu, bài vừa xem và lịch sử tìm
 **trên chính máy bạn**.
 
 Ứng dụng tải bản thu từ máy chủ của nhà phát triển khi bạn nghe, hiển thị quảng
-cáo của Unity LevelPlay và Start.io (Google AdMob có thể được bật lại), và thu
+cáo của Unity LevelPlay (Google AdMob có thể được bật lại), và thu
 thập số liệu sự cố cùng số liệu sử dụng. Ở Khu vực Kinh tế châu Âu (EEA), Vương
 quốc Anh và Thuỵ Sĩ, ứng dụng không hiển thị quảng cáo và tắt số liệu sử dụng.
 Phần dưới nói rõ từng thứ.
@@ -72,25 +72,25 @@ Khi bạn nghe một bản thu chưa có trên máy, ứng dụng tải nó từ
 phát triển (`api.code2smile.com`). Máy chủ nhận yêu cầu tải tệp đó cùng địa chỉ
 IP của kết nối, như mọi trang web. Ứng dụng không gửi kèm mã nhận dạng nào.
 
-#### Quảng cáo — Unity LevelPlay, Start.io, Google AdMob
+#### Quảng cáo — Unity LevelPlay, Google AdMob
 
 Ứng dụng hiển thị biểu ngữ quảng cáo ở các màn danh mục, lòng bản và nghe nhạc,
 và một quảng cáo toàn màn hình trước khi mở màn Yêu cầu bài bản. Quảng cáo đến từ
-**Unity LevelPlay** (mạng ironSource Ads của Unity), và từ **Start.io** khi
-LevelPlay không có quảng cáo. **Google AdMob** có thể được bật lại thay cho hai
-mạng đó mà không cần bản cập nhật. Thư viện của một mạng chỉ khởi động khi tới
-lượt mạng đó. Để hiển thị, đo lường quảng cáo và chống gian lận, thư viện của mạng
+**Unity LevelPlay**, nền tảng quảng cáo của Unity; LevelPlay lấy quảng cáo từ hai
+mạng của Unity là ironSource Ads và Unity Ads. **Google AdMob** có thể được bật lại
+thay cho LevelPlay mà không cần bản cập nhật. Thư viện của một mạng chỉ khởi động
+khi tới lượt mạng đó. Để hiển thị, đo lường quảng cáo và chống gian lận, thư viện của mạng
 đang dùng tự thu thập và gửi cho bên cung cấp mạng:
 
-- địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố); Start.io
-  cũng có thể ước đoán từ mạng Wi-Fi máy đang kết nối;
+- địa chỉ IP, có thể dùng để ước đoán vị trí chung (quốc gia, thành phố);
 - mã quảng cáo Android (Advertising ID) và mã App set ID;
 - thông tin thiết bị (hãng, kiểu máy, phiên bản Android, ngôn ngữ, nhà mạng);
-- tương tác với ứng dụng và với quảng cáo: mở ứng dụng, chạm, lượt xem quảng cáo;
+- tương tác với ứng dụng và với quảng cáo: mở ứng dụng, chạm, lượt xem quảng cáo,
+  thời gian dùng ứng dụng;
 - thông tin chẩn đoán về hiệu năng của ứng dụng và của thư viện;
-- thông tin về ứng dụng đã cài trên máy (Start.io): máy có một số ứng dụng nhất
-  định hay không, ví dụ ứng dụng can thiệp hệ thống hay bẻ khoá mua hàng, hoặc ứng
-  dụng đang được quảng cáo, để chống gian lận và đo quảng cáo. Từ Android 11, hệ
+- thông tin về ứng dụng đã cài trên máy (Unity Ads): máy có cài một số chợ ứng
+  dụng hay không, như Google Play, Samsung Galaxy Store, Xiaomi GetApps, Huawei
+  AppGallery, để mở quảng cáo đúng chợ và đo quảng cáo. Từ Android 11, hệ
   điều hành chỉ cho thư viện thấy những ứng dụng nó được phép thấy; trên Android 10
   trở xuống, thư viện có thể thấy mọi ứng dụng đã cài.
 
@@ -106,7 +106,6 @@ và xét lại mỗi khi bạn mở hoặc quay lại ứng dụng. Chỉ cần 
 đó chỉ vào các nơi này, ứng dụng coi như bạn đang ở đó.
 
 Chính sách của Unity: https://unity.com/legal/game-player-and-app-user-privacy-policy
-Chính sách của Start.io: https://www.start.io/policy/privacy-policy/
 Chính sách của Google: https://policies.google.com/technologies/partner-sites
 
 #### Báo cáo sự cố — Firebase Crashlytics
@@ -141,7 +140,7 @@ Chính sách của Google: https://firebase.google.com/support/privacy
 | Quyền | Dùng để làm gì |
 | --- | --- |
 | Internet | Tải bản thu, gửi yêu cầu bài bản, tải quảng cáo, gửi báo cáo sự cố và số liệu sử dụng |
-| Xem trạng thái mạng và Wi-Fi | Để thư viện quảng cáo biết máy có mạng hay không; Start.io có thể dùng mạng Wi-Fi để ước đoán vị trí chung |
+| Xem trạng thái mạng và Wi-Fi | Để thư viện quảng cáo biết máy có mạng hay không |
 | Chạy dịch vụ nền phát nhạc (foreground service, media playback) | Nghe tiếp khi rời ứng dụng hoặc tắt màn hình |
 | Thông báo (Android 13 trở lên) | Hiện tên bài và nút điều khiển trên thanh thông báo khi đang phát; từ chối thì nhạc vẫn phát |
 | Giữ máy không ngủ (wake lock) | Để bản thu tiếp tục tải khi màn hình tắt |
@@ -163,7 +162,7 @@ trẻ em.
 - Xoá bài vừa xem: nút **Xoá** ở mục Xem gần đây trên trang chủ
 - Xóa toàn bộ dữ liệu ứng dụng: gỡ ứng dụng
 - Với dữ liệu do các mạng quảng cáo thu: liên hệ trực tiếp Unity qua
-  **privacy@unity3d.com**, hoặc Start.io qua **support@start.io**
+  **privacy@unity3d.com**
 
 ### Thay đổi chính sách
 
@@ -174,7 +173,7 @@ ngày cập nhật mới.
 
 ## English
 
-**Last updated: 2 December 2026**
+**Last updated: 9 December 2026**
 
 App: **Đờn Ca Tài Tử** (a reference of Southern Vietnamese traditional music and
 cải lương opera scores), package `com.hadoso.dancataitu`.
@@ -188,7 +187,7 @@ app; your bookmarks, recently viewed songs and search history are stored **on
 your own device**.
 
 The app downloads recordings from the developer's server when you listen, shows
-ads from Unity LevelPlay and Start.io (Google AdMob may be turned back on), and
+ads from Unity LevelPlay (Google AdMob may be turned back on), and
 collects crash reports and usage statistics. In the European Economic Area (EEA),
 the United Kingdom and Switzerland, the app shows no ads and turns usage
 statistics off. Each of these is described below.
@@ -238,26 +237,28 @@ from the developer's server (`api.code2smile.com`). The server receives the
 request for that file and the connection's IP address, like any website. The
 app sends no identifier with it.
 
-#### Ads — Unity LevelPlay, Start.io, Google AdMob
+#### Ads — Unity LevelPlay, Google AdMob
 
 The app shows banner ads on the catalogue, score and listening screens, and a
 full-screen ad before opening the song request screen. Ads come from **Unity
-LevelPlay** (Unity's ironSource Ads network), and from **Start.io** when LevelPlay
-has no ad. **Google AdMob** may be turned back on in place of those two networks
-without an app update. A network's SDK starts only when that network's turn comes.
+LevelPlay**, Unity's ad platform; LevelPlay sources ads from two Unity networks,
+ironSource Ads and Unity Ads. **Google AdMob** may be turned back on in place of
+LevelPlay without an app update. A network's SDK starts only when that network's turn comes.
 To show and measure ads and to prevent fraud, the SDK of the network in use
 collects and sends to its provider:
 
 - your IP address, which may be used to estimate your general location (country,
-  city); Start.io may also estimate it from the Wi-Fi network the device is on;
+  city);
 - the Android advertising ID and the App set ID;
 - device information (brand, model, Android version, language, carrier);
-- interactions with the app and with ads: app launches, taps, ad views;
+- interactions with the app and with ads: app launches, taps, ad views, time spent
+  in the app;
 - diagnostic information about the performance of the app and the SDK;
-- information about apps installed on your device (Start.io): whether certain apps
-  are present, such as apps that modify the system or bypass in-app purchases, or
-  the app being advertised, to prevent fraud and measure ads. From Android 11 the
-  operating system only lets the SDK see the apps it is allowed to see; on
+- information about apps installed on your device (Unity Ads): whether certain app
+  stores are installed, such as Google Play, Samsung Galaxy Store, Xiaomi GetApps or
+  Huawei AppGallery, to open an ad in the right store and to measure ads. From
+  Android 11 the operating system only lets the SDK see the apps it is allowed to
+  see; on
   Android 10 and earlier the SDK can see every installed app.
 
 The app has no location permission, so no network can get your precise location.
@@ -273,7 +274,6 @@ return to the app. If any one of those signals points to these places, the app
 treats you as being there.
 
 Unity's policy: https://unity.com/legal/game-player-and-app-user-privacy-policy
-Start.io's policy: https://www.start.io/policy/privacy-policy/
 Google's policy: https://policies.google.com/technologies/partner-sites
 
 #### Crash reports — Firebase Crashlytics
@@ -309,7 +309,7 @@ Google's policy: https://firebase.google.com/support/privacy
 | Permission | Used for |
 | --- | --- |
 | Internet | Downloading recordings, sending song requests, loading ads, sending crash reports and usage statistics |
-| View network and Wi-Fi state | Letting the ad library know whether the device is online; Start.io may use the Wi-Fi network to estimate general location |
+| View network and Wi-Fi state | Letting the ad library know whether the device is online |
 | Foreground service for media playback | Keeping playback going when you leave the app or turn the screen off |
 | Notifications (Android 13 and later) | Showing the song and playback controls in the notification shade; if denied, playback still works |
 | Prevent the device from sleeping (wake lock) | Letting a recording keep downloading while the screen is off |
@@ -333,7 +333,7 @@ from children.
   recent list (the app's screens are in Vietnamese)
 - Delete all app data: uninstall the app
 - For data collected by the ad networks: contact Unity at
-  **privacy@unity3d.com**, or Start.io at **support@start.io**
+  **privacy@unity3d.com**
 
 ### Changes to this policy
 
