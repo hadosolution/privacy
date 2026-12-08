@@ -4,7 +4,7 @@ title: ESL English — Privacy Policy
 
 # Privacy Policy for ESL English
 
-_Last updated: 1 December 2026_
+_Last updated: 8 December 2026_
 
 This policy explains what information the Android app **ESL English**
 (package `com.hadoso.android.storyenglish`, "the app") collects, why, and what
@@ -16,8 +16,8 @@ choices you have. The app is published by HaDoSolution ("we").
   phone number, contacts, photos or precise location.
 - Stories, your reading settings, your progress and any audio you download are
   stored only on your device.
-- The app shows banner ads through Unity LevelPlay and Start.io (and may also
-  show ads from Google AdMob), measures app usage through Google Analytics for
+- The app shows banner ads through Unity LevelPlay (and may also show ads from
+  Google AdMob), measures app usage through Google Analytics for
   Firebase, and reports crashes through Firebase Crashlytics. These services
   collect some device information, described below.
 - If you are in the European Economic Area, the United Kingdom or Switzerland,
@@ -36,14 +36,14 @@ of this.
 
 ## Information collected by third-party services
 
-### Advertising — Unity LevelPlay, Start.io and Google AdMob
+### Advertising — Unity LevelPlay and Google AdMob
 
 The app is free and shows a small banner ad; it never shows full-screen ads.
 Banners are requested from Unity LevelPlay (Unity's ad mediation platform,
-formerly ironSource) first and from Start.io if no LevelPlay ad is available.
-Google AdMob is included in the app and may also serve banners when we turn it
-on. To serve and measure ads and to prevent fraud, these ad services collect and
-process:
+formerly ironSource), which fills them with ads from ironSource Ads and Unity
+Ads. Google AdMob is included in the app and may also serve banners when we turn
+it on. To serve and measure ads and to prevent fraud, these ad services collect
+and process:
 
 - **Device and advertising identifiers**, such as the Android advertising ID
   and app set ID.
@@ -51,10 +51,10 @@ process:
   location.
 - **Device information**, such as device model, operating system version,
   language and network type.
-- **Interactions with ads and the app**, such as ad views, ad taps and app
-  launches.
-- **Whether certain apps are installed** on your device (Start.io checks for
-  apps from a fixed list).
+- **Interactions with ads and the app**, such as ad views, ad taps, app
+  launches and time spent in the app.
+- **Whether certain apps are installed** on your device (Unity Ads checks for
+  app stores from a fixed list).
 - **Diagnostic information**, such as ad loading errors.
 
 Which ad services are used, and in what order, can be adjusted remotely through
@@ -75,7 +75,6 @@ personalised ads, in your device's Android settings.
 How these services use data:
 
 - Unity: <https://unity.com/legal/game-player-and-app-user-privacy-policy>
-- Start.io: <https://www.start.io/policy/privacy-policy/>
 - Google: <https://policies.google.com/technologies/partner-sites>
 
 ### Usage analytics — Google Analytics for Firebase
@@ -115,7 +114,7 @@ transit using HTTPS/TLS.
 ## We do not sell your data
 
 We do not sell personal information. We share data only with the services
-named above (Google, Unity and Start.io), for the purposes described.
+named above (Google and Unity), for the purposes described.
 
 ## Children
 
@@ -131,7 +130,7 @@ contact us at the address below.
 - Delete everything the app stores on your device by uninstalling it.
 - Depending on where you live, you may have rights to access or delete
   personal data. Because we do not hold an account or profile for you, requests
-  about ad data are best made to Unity, Start.io or Google, and requests about
+  about ad data are best made to Unity or Google, and requests about
   analytics data to Google; you can also contact us and we will help.
 
 ## Changes to this policy
