@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của CrabXiangqi
 
-Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 01/12/2026.
+Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 11/12/2026.
 
 CrabXiangqi là game cờ tướng chơi offline cho Android, iPhone và iPad. Trên Google Play, app do
 **HaDoSolution** phát hành; trên App Store, người bán là **Luan Vo**. Mỗi bên chịu trách nhiệm về dữ
@@ -15,7 +15,7 @@ cách nào. Chỗ nào Android và iPhone/iPad khác nhau, chính sách ghi riê
 - App **không có tài khoản** và không bao giờ hỏi tên, email, số điện thoại hay bất kỳ thông tin
   nào để nhận ra bạn.
 - Ván cờ, lịch sử ván và cài đặt **nằm trên máy bạn**. Chúng tôi không có bản sao nào.
-- App hiện **một dải quảng cáo** trong ván cờ, qua các mạng quảng cáo Unity LevelPlay, Start.io và
+- App hiện **một dải quảng cáo** trong ván cờ, qua các mạng quảng cáo Unity LevelPlay (gồm Unity Ads) và
   Google AdMob (mục 2); gửi **số liệu sử dụng ẩn danh** cho Google Analytics for Firebase; tải **cấu
   hình quảng cáo** từ Firebase Remote Config; và gửi **báo cáo sự cố** cho Firebase Crashlytics khi
   app bị lỗi. Các dịch vụ này là nơi duy nhất dữ liệu rời khỏi máy **tới một bên khác ngoài bạn**.
@@ -77,26 +77,26 @@ Trên Android, kèm theo là thư viện Unity Ad Quality, dùng mã nhận dạ
 và chẩn đoán để kiểm chất lượng quảng cáo hiển thị. LevelPlay là nền tảng trung gian: nó có thể
 chuyển yêu cầu quảng cáo tới các mạng đối tác của Unity, theo chính sách của Unity.
 
+Một trong các mạng ấy là **Unity Ads**, cũng của Unity, có SDK đi kèm trong app. Theo khai báo của
+Unity, SDK Unity Ads có thể thu thập:
+
+- vị trí ước lượng suy ra từ địa chỉ IP (mức quốc gia);
+- mã nhận dạng thiết bị dùng cho quảng cáo, và một mã nhận dạng do Unity tạo;
+- lượt xem và lượt chạm **bên trong quảng cáo**, không phải trong ván cờ;
+- thời gian dùng app, để đo mức quay lại app;
+- dữ liệu hiệu năng và chẩn đoán của SDK;
+- thông tin chung của máy (ngôn ngữ, hãng, đời máy, cỡ màn hình, loại kết nối) để chọn quảng cáo hợp
+  với máy;
+- lịch sử mua hàng trong app, nếu app có — CrabXiangqi không bán gì trong app.
+
+Trên Android, SDK Unity Ads còn kiểm tra xem máy có cài một số cửa hàng ứng dụng hay không (như Google
+Play, Samsung Galaxy Store, Xiaomi GetApps, Huawei AppGallery, Amazon Appstore) và các ứng dụng ghi nhận
+nguồn cài đặt. Bảng khai báo của Unity không nêu điều này, nhưng SDK có làm, nên chúng tôi ghi ra. App
+không cho Unity Ads quyền xem toàn bộ danh sách ứng dụng, nhưng trên Android 10 trở xuống hệ điều hành
+không giới hạn việc này.
+
 Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng ứng dụng của
 Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy)
-
-### Start.io
-
-Theo khai báo của Start.io, SDK có thể thu thập:
-
-- vị trí ước lượng suy ra từ địa chỉ IP;
-- mã nhận dạng thiết bị dùng cho quảng cáo;
-- dữ liệu quảng cáo và tương tác với quảng cáo;
-- dữ liệu khác phục vụ quảng cáo;
-- dữ liệu chẩn đoán: lỗi;
-- trên Android: thông tin về một số ứng dụng đã cài trên máy — để nhận ra máy đã root hay bẻ khoá, và
-  để biết ứng dụng đang được quảng cáo đã có trên máy chưa.
-
-App không cho Start.io quyền xem toàn bộ danh sách ứng dụng, nhưng trên Android 10 trở xuống hệ điều
-hành không giới hạn việc này, nên SDK vẫn kiểm tra được các ứng dụng ấy.
-
-Tìm hiểu thêm: [Chính sách quyền riêng tư cho người dùng cuối của
-Start.io](https://www.start.io/policy/privacy-policy-site/)
 
 ### Google AdMob
 
@@ -139,7 +139,7 @@ chứa thông tin về bạn. Cách Google xử lý dữ liệu Firebase:
 - trên Android: đặt lại hoặc xoá mã quảng cáo ở *Cài đặt Android → Google → Quảng cáo* (tên mục
   khác nhau đôi chút giữa các máy);
 - trên iPhone và iPad: không cần làm gì để chặn IDFA — app không bao giờ xin nó;
-- dùng các công cụ mà Unity, Start.io và Google cung cấp ở các liên kết bên trên.
+- dùng các công cụ mà Unity và Google cung cấp ở các liên kết bên trên.
 
 ## 3. Số liệu sử dụng — Google Analytics for Firebase
 
@@ -186,7 +186,7 @@ của app; việc xét khu vực ở mục 2 không ảnh hưởng tới nó.
 
 ## 5. Chia sẻ dữ liệu
 
-Dữ liệu ở mục 2 đi tới mạng quảng cáo đang được hỏi — Unity, Start.io hoặc Google — và mỗi bên có
+Dữ liệu ở mục 2 đi tới mạng quảng cáo đang được hỏi — Unity hoặc Google — và mỗi bên có
 thể chia sẻ tiếp theo chính sách của mình đã dẫn ở đó. Dữ liệu ở mục 3 và 4, cùng yêu cầu tải cấu
 hình quảng cáo, đi tới Google, bên cung cấp các dịch vụ Firebase. Chúng tôi không gửi dữ liệu của bạn
 cho ai khác và không bán nó.
@@ -214,8 +214,8 @@ dữ liệu nào trong số này.
 
 ## 6. Bảo mật
 
-Mọi dữ liệu mà các SDK của Google gửi đi đều được mã hoá trên đường truyền (TLS). Unity và Start.io
-mô tả cách họ bảo vệ dữ liệu trong chính sách của họ đã dẫn ở mục 2. Dữ liệu của chế độ chơi qua
+Mọi dữ liệu mà các SDK của Google gửi đi đều được mã hoá trên đường truyền (TLS). Unity mô tả
+cách họ bảo vệ dữ liệu trong chính sách của họ đã dẫn ở mục 2. Dữ liệu của chế độ chơi qua
 Wi-Fi (mục 5) **không** được mã hoá: nó chỉ đi trong mạng nội bộ của bạn, nhưng thiết bị khác trong
 cùng mạng về kỹ thuật có thể đọc được.
 
@@ -228,8 +228,8 @@ thập dữ liệu của trẻ dưới 13 tuổi.
 
 Vì app không có tài khoản, chúng tôi không có cách nào gắn dữ liệu ở mục 2, 3 và 4 với một người cụ
 thể, và cũng không tra ra được dữ liệu của riêng bạn để xoá theo yêu cầu. Bạn vẫn kiểm soát được:
-xoá dữ liệu trên máy (mục 1), đặt lại mã quảng cáo trên Android, và dùng các công cụ mà Unity,
-Start.io và Google cung cấp cho dữ liệu quảng cáo họ xử lý (mục 2). Mọi câu hỏi khác, hãy viết cho
+xoá dữ liệu trên máy (mục 1), đặt lại mã quảng cáo trên Android, và dùng các công cụ mà Unity và
+Google cung cấp cho dữ liệu quảng cáo họ xử lý (mục 2). Mọi câu hỏi khác, hãy viết cho
 chúng tôi theo địa chỉ ở mục 10.
 
 ## 9. Thay đổi chính sách
@@ -244,7 +244,7 @@ Email: hadosolution@gmail.com
 
 # CrabXiangqi Privacy Policy
 
-Effective 29 September 2026. Last updated 1 December 2026.
+Effective 29 September 2026. Last updated 11 December 2026.
 
 CrabXiangqi is an offline Xiangqi (Chinese chess) game for Android, iPhone and iPad. On Google Play
 it is published by **HaDoSolution**; on the App Store the seller is **Luan Vo**. Each is responsible
@@ -257,8 +257,8 @@ Where Android and iPhone/iPad differ, the policy says so for each.
 - The app has **no accounts** and never asks for your name, email, phone number or anything else
   that identifies you.
 - Your games, game history and settings **stay on your device**. We keep no copy.
-- The app shows **one banner ad** during a game, through the Unity LevelPlay, Start.io and Google
-  AdMob ad networks (section 2); sends **anonymous usage statistics** to Google Analytics for
+- The app shows **one banner ad** during a game, through the Unity LevelPlay (including Unity Ads)
+  and Google AdMob ad networks (section 2); sends **anonymous usage statistics** to Google Analytics for
   Firebase; downloads its **ad configuration** from Firebase Remote Config; and sends a **crash
   report** to Firebase Crashlytics when the app fails. Those services are the only places data leaves
   your device **for anyone other than you**.
@@ -321,25 +321,26 @@ On Android it comes with the Unity Ad Quality library, which uses device identif
 and diagnostic data to check the quality of the ads shown. LevelPlay is a mediation platform: it may
 pass ad requests on to Unity's partner networks, under Unity's policy.
 
+One of those networks is **Unity Ads**, also run by Unity, whose SDK is included in the app.
+According to Unity's disclosure, the Unity Ads SDK may collect:
+
+- approximate location derived from your IP address (country level);
+- device identifiers used for advertising, and an identifier created by Unity;
+- views and taps **inside the ad**, not during your game;
+- how long you use the app, to measure retention;
+- performance and diagnostic data about the SDK;
+- general device information (language, make, model, screen size, connection type) to pick ads that
+  suit the device;
+- in-app purchase history, where an app has one — CrabXiangqi sells nothing in the app.
+
+On Android, the Unity Ads SDK also checks whether certain app stores are installed on your device (such
+as Google Play, Samsung Galaxy Store, Xiaomi GetApps, Huawei AppGallery and Amazon Appstore), and apps
+that record where an install came from. Unity's disclosure does not list this, but the SDK does it, so
+we state it here. The app does not give Unity Ads permission to see your full list of apps, but on
+Android 10 and earlier the operating system does not restrict this.
+
 Learn more: [Unity Game Player and App User Privacy
 Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy)
-
-### Start.io
-
-According to Start.io's disclosure, the SDK may collect:
-
-- approximate location derived from your IP address;
-- device identifiers used for advertising;
-- ad data and interactions with ads;
-- other data used for advertising;
-- diagnostic data: errors;
-- on Android: information about some apps installed on your device — to detect rooted or jailbroken
-  devices, and to know whether an advertised app is already installed.
-
-The app does not grant Start.io access to the full list of apps, but on Android 10 and earlier the
-system does not restrict this, so the SDK can still check for those apps.
-
-Learn more: [Start.io End User Privacy Policy](https://www.start.io/policy/privacy-policy-site/)
 
 ### Google AdMob
 
@@ -386,7 +387,7 @@ only ad settings and nothing about you. How Google handles Firebase data:
 - on Android: reset or delete your advertising ID in *Android Settings → Google → Ads* (the exact
   menu name varies slightly between devices);
 - on iPhone and iPad: nothing needs to be done to block the IDFA — the app never asks for it;
-- use the tools that Unity, Start.io and Google offer at the links above.
+- use the tools that Unity and Google offer at the links above.
 
 ## 3. Usage statistics — Google Analytics for Firebase
 
@@ -435,7 +436,7 @@ used only to fix the app; the region check described in section 2 does not affec
 
 ## 5. Sharing
 
-The data in section 2 goes to the ad network being asked — Unity, Start.io or Google — and each may
+The data in section 2 goes to the ad network being asked — Unity or Google — and each may
 share it further under its own policy linked there. The data in sections 3 and 4, and the request
 for the ad configuration, go to Google, which provides the Firebase services. We send your data to no
 one else, and we do not sell it.
@@ -463,8 +464,8 @@ none of this data.
 
 ## 6. Security
 
-All data sent by the Google SDKs is encrypted in transit (TLS). Unity and Start.io describe how they
-protect data in their policies linked in section 2. Data from playing over Wi-Fi (section 5) is
+All data sent by the Google SDKs is encrypted in transit (TLS). Unity describes how it protects
+data in their policies linked in section 2. Data from playing over Wi-Fi (section 5) is
 **not** encrypted: it stays on your local network, but other devices on the same network could
 technically read it.
 
@@ -478,7 +479,7 @@ knowingly collect data from children under 13.
 Because the app has no accounts, we have no way to link the data in sections 2, 3 and 4 to a
 particular person, so we cannot look up your data to delete it on request. You stay in control:
 clear the data on your device (section 1), reset your advertising ID on Android, and use the tools
-that Unity, Start.io and Google offer for the ad data they process (section 2). For any other
+that Unity and Google offer for the ad data they process (section 2). For any other
 question, write to us at the address in section 10.
 
 ## 9. Changes to this policy
