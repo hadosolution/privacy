@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Sách Nói Hay
 
 # Chính sách quyền riêng tư của ứng dụng Sách Nói Hay
 
-*Có hiệu lực từ ngày 09/12/2026.* [English version below](#privacy-policy-english).
+*Có hiệu lực từ ngày 11/12/2026.* [English version below](#privacy-policy-english).
 
 Chính sách này giải thích ứng dụng Android **Sách Nói Hay** (mã ứng dụng `com.hadoso.sachnoi`)
 do **HaDoSolution** phát triển (sau đây gọi là "chúng tôi") thu thập, sử dụng và chia sẻ dữ liệu
@@ -13,7 +13,9 @@ nào khi bạn dùng ứng dụng. Chính sách chỉ áp dụng cho ứng dụn
 ## 1. Tóm tắt
 
 - Ứng dụng **không có tài khoản** và **không hỏi** tên, email hay số điện thoại của bạn.
-- Lịch sử nghe, chỗ đang nghe dở, dấu trang và tốc độ phát **chỉ lưu trên máy của bạn**.
+- Danh sách nghe gần đây, chỗ đang nghe dở, dấu trang và tốc độ phát **lưu trên máy của bạn**.
+  Firebase Analytics nhận sự kiện bắt đầu nghe và nghe hết chương, kèm mã sách và số chương, như
+  mô tả ở mục 4.2.
 - Ứng dụng **có quảng cáo** do Unity LevelPlay (gồm ironSource Ads và Unity Ads) cung cấp. Unity
   và Google Firebase thu một số dữ liệu thiết bị, như mã quảng cáo (Advertising ID), như mô tả ở
   mục 4.
@@ -78,7 +80,10 @@ của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách Uni
 ### 4.2. Phân tích, báo lỗi và cấu hình: Google Firebase
 
 - **Firebase Analytics** thu mã phiên bản cài đặt (app-instance ID), mã quảng cáo Android, vị
-  trí gần đúng suy ra từ IP và các sự kiện sử dụng (mở ứng dụng, màn hình đã xem, phiên dùng).
+  trí gần đúng suy ra từ IP và các sự kiện sử dụng: mở ứng dụng, màn hình đã xem, phiên dùng;
+  sách bạn bắt đầu nghe và chương bạn nghe hết (mã sách, số chương); số kết quả của một lần tìm
+  kiếm (không gửi từ khoá bạn gõ); việc gửi một yêu cầu sách; lần ứng dụng mời bạn đánh giá; và
+  sự kiện quảng cáo (khởi tạo, tải, hiển thị, doanh thu ước tính của lượt hiển thị).
   Chúng tôi dùng chúng để biết tính năng nào được dùng và cải thiện ứng dụng. Ở EEA, Vương quốc
   Anh và Thuỵ Sĩ, Firebase Analytics **bị tắt**, như quảng cáo ở mục 4.1.
 - **Firebase Crashlytics** thu thông tin khi ứng dụng bị lỗi: nội dung lỗi, trạng thái ứng dụng
@@ -144,15 +149,16 @@ HaDoSolution, email: **hadosolution@gmail.com**
 
 # Privacy Policy – Sách Nói Hay (English)
 
-*Effective 9 December 2026.* This policy covers the Android app **Sách Nói Hay**
+*Effective 11 December 2026.* This policy covers the Android app **Sách Nói Hay**
 (`com.hadoso.sachnoi`), developed by **HaDoSolution**. This summary follows the Vietnamese
 version above, which prevails if they differ.
 
 - **No account.** The app does not ask for your name, email or phone number.
-- **Kept on your device only:** listening history, playback position, bookmarks and notes,
+- **Kept on your device:** listening history, playback position, bookmarks and notes,
   playback speed, settings, a cached catalogue, and an API access token. Android backup may
   include these (except the token) in your own Google account backup. Uninstalling or clearing
-  the app's data removes them.
+  the app's data removes them. Firebase Analytics receives listening events by book ID and
+  chapter number, as described below.
 - **Sent to our servers** (over HTTPS): what you browse and play, search terms, and book requests (title, author, narrator).
   Servers receive your IP address and keep short-lived access logs for operation and abuse
   prevention.
@@ -167,7 +173,10 @@ version above, which prevails if they differ.
   device from the SIM, network operator, region setting and time zone. The app never consents on
   your behalf. See the [Unity privacy policy](https://unity.com/legal/privacy-policy).
 - **Analytics, crash reporting and configuration – Google Firebase:** Analytics collects an app-instance ID,
-  the Advertising ID, coarse location from IP and usage events; Crashlytics collects crash
+  the Advertising ID, coarse location from IP and usage events (app opens, screens, sessions;
+  the book you start and the chapters you finish, as book ID and chapter number; the number of
+  search results, never the search terms; book requests sent; review prompts; ad events such as
+  loads, impressions and estimated revenue); Crashlytics collects crash
   traces, app state, device information and a random installation ID. Remote Config lets us
   change app settings, such as ad ordering, without a new release; when fetching them it sends the
   Firebase installation ID, country code, language, time zone, Android version and app version.
