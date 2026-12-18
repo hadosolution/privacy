@@ -1,12 +1,14 @@
 <!--
-Nội dung chính sách quyền riêng tư tác giả đăng lên web (quyết định 34). App mở URL của trang
-đã đăng, không đọc file này. Sửa ở đây rồi đăng lại khi app thu thập thêm dữ liệu hoặc thêm
-SDK, và đổi ngày hiệu lực.
+Nội dung chính sách quyền riêng tư tác giả đăng tại
+https://hadosolution.github.io/privacy/spotmyname/ (quyết định 34). App mở URL đó, không đọc file này.
+Sửa ở đây rồi đăng lại khi app thu thập thêm dữ liệu hoặc thêm SDK, và đổi ngày hiệu lực. Chỉ nêu
+những gì bản phát hành đang có (conventions.md § Chính sách quyền riêng tư): tính năng chưa bật
+thì thêm vào lúc bật.
 -->
 
 # Chính sách quyền riêng tư — SpotMyName
 
-*Hiệu lực từ: 15/11/2026*
+*Hiệu lực từ: 19/12/2026*
 
 SpotMyName ("ứng dụng") do Hadoso phát triển. Trang này nói rõ ứng dụng dùng dữ liệu gì,
 vì sao, và bạn kiểm soát nó thế nào.
@@ -26,24 +28,46 @@ nhập lại. Chúng không được gửi đến chúng tôi hay bên nào khá
 
 ## Quảng cáo
 
-Bản miễn phí hiện quảng cáo banner qua **Google AdMob**. Để hiện quảng cáo, Google có thể thu
-thập và xử lý:
+Ứng dụng miễn phí và hiện một banner quảng cáo ở đầu màn hình, qua **Unity LevelPlay** (Unity,
+trước đây là ironSource). LevelPlay lấy quảng cáo từ mạng của chính nó và từ **Unity Ads**, cũng
+của Unity.
 
-- mã định danh thiết bị dùng cho quảng cáo (IDFA trên iOS nếu bạn cho phép, Advertising ID trên
-  Android);
-- địa chỉ IP, loại thiết bị, hệ điều hành, ngôn ngữ;
-- thông tin tương tác với quảng cáo (hiển thị, bấm).
+Theo khai báo của Unity, hai SDK này có thể thu thập:
 
-Ở Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, ứng dụng hỏi sự đồng ý của bạn trước khi
-hiện quảng cáo cá nhân hoá, và bạn đổi lựa chọn bất cứ lúc nào trong **Cài đặt → Tuỳ chọn quảng
-cáo & quyền riêng tư**. Trên iOS, ứng dụng chỉ dùng IDFA khi bạn cho phép trong hộp thoại
-"Cho phép theo dõi". Cách Google dùng dữ liệu: https://policies.google.com/technologies/partner-sites
+- mã nhận dạng thiết bị dùng cho quảng cáo (Advertising ID và App set ID trên Android; trên iOS
+  là mã riêng của nhà phát triển, vì ứng dụng không xin quyền theo dõi);
+- vị trí ước lượng suy ra từ địa chỉ IP (ứng dụng không có quyền vị trí);
+- quảng cáo nào được hiển thị và tương tác của bạn với quảng cáo;
+- thông tin thiết bị (hãng, đời máy, hệ điều hành, ngôn ngữ, loại kết nối) và dữ liệu hiệu năng,
+  chẩn đoán của SDK;
+- trên Android, danh sách một số ứng dụng chợ ứng dụng có trên máy, để ghi nhận lượt cài từ quảng
+  cáo.
 
-## Mua gỡ quảng cáo
+Unity dùng dữ liệu này để hiển thị quảng cáo, đo lường, phân tích và chống gian lận. Cách Unity
+xử lý dữ liệu: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-Gói **Gỡ quảng cáo** được mua qua App Store hoặc Google Play. Apple/Google xử lý thanh toán;
-chúng tôi không nhận thông tin thẻ hay tài khoản thanh toán của bạn. Đã mua thì ứng dụng không
-khởi động thư viện quảng cáo nữa.
+Ứng dụng **không** xin quyền theo dõi (App Tracking Transparency) trên iOS, nên không mạng nào
+đọc được IDFA của bạn. Ở Khu vực Kinh tế châu Âu, Vương quốc Anh và Thụy Sĩ, ứng dụng **không**
+hiện quảng cáo và không khởi động thư viện quảng cáo; vùng được xác định ngay trên máy, từ quốc gia
+của mạng di động, của cửa hàng ứng dụng và múi giờ.
+
+Cấu hình quảng cáo (mạng nào được dùng, bật hay tắt) được tải qua **Firebase Remote Config**
+(Google), kèm mã cài đặt Firebase, quốc gia, ngôn ngữ, múi giờ và phiên bản hệ điều hành. Dữ liệu
+này không dùng cho quảng cáo.
+
+## Báo cáo sự cố
+
+Khi ứng dụng gặp lỗi và phải đóng, ứng dụng gửi một báo cáo sự cố qua **Firebase Crashlytics**
+(Google) để chúng tôi tìm và sửa lỗi. Báo cáo gồm:
+
+- thông tin về lỗi (vị trí trong mã nguồn, thời điểm);
+- loại thiết bị, phiên bản hệ điều hành, phiên bản ứng dụng, bộ nhớ và dung lượng còn trống;
+- một mã cài đặt ngẫu nhiên của Firebase (Firebase installation ID), không gắn với danh tính
+  của bạn và đổi khi bạn cài lại ứng dụng.
+
+Báo cáo không chứa tên bạn nhập, hình ảnh camera hay ảnh đã chụp, và không dùng cho quảng cáo.
+Google lưu báo cáo sự cố trong 90 ngày. Cách Google xử lý dữ liệu Firebase:
+https://firebase.google.com/support/privacy
 
 ## Trẻ em
 
@@ -57,7 +81,7 @@ Câu hỏi về quyền riêng tư: hadosolution@gmail.com
 
 # Privacy Policy — SpotMyName
 
-*Effective: November 15, 2026*
+*Effective: December 19, 2026*
 
 SpotMyName ("the app") is made by Hadoso. This page explains what data the app uses, why, and
 how you control it.
@@ -77,23 +101,45 @@ to type them again. They are not sent to us or anyone else. Deleting the app del
 
 ## Advertising
 
-The free version shows banner ads through **Google AdMob**. To serve ads, Google may collect and
-process:
+The app is free and shows one banner ad at the top of the screen through **Unity LevelPlay**
+(Unity, formerly ironSource). LevelPlay serves ads from its own network and from **Unity Ads**,
+also by Unity.
 
-- your device's advertising identifier (IDFA on iOS if you allow it, Advertising ID on Android);
-- IP address, device type, operating system, language;
-- ad interactions (impressions, taps).
+According to Unity's disclosures, these SDKs may collect:
 
-In the European Economic Area, the UK and Switzerland, the app asks for your consent before
-showing personalised ads, and you can change your choice at any time in **Settings → Ad choices
-& privacy**. On iOS the app uses the IDFA only if you allow it in the "Allow tracking" prompt.
-How Google uses data: https://policies.google.com/technologies/partner-sites
+- your device's advertising identifiers (Advertising ID and App set ID on Android; on iOS the
+  developer-scoped identifier, because the app does not ask for tracking permission);
+- approximate location derived from your IP address (the app has no location permission);
+- which ads are shown and how you interact with them;
+- device information (manufacturer, model, operating system, language, connection type) and SDK
+  performance and diagnostics data;
+- on Android, a list of some app-store apps on the device, to attribute installs from ads.
 
-## Remove ads purchase
+Unity uses this data to serve ads, measure and analyse them, and prevent fraud. How Unity handles
+data: https://unity.com/legal/game-player-and-app-user-privacy-policy
 
-**Remove ads** is bought through the App Store or Google Play. Apple/Google handle payment; we
-never receive your card or payment account details. Once purchased, the app no longer starts the
-ads library.
+The app does **not** ask for tracking permission (App Tracking Transparency) on iOS, so no ad
+network can read your IDFA. In the European Economic Area, the UK and Switzerland the app does
+**not** show ads and does not start the ads library; the region is worked out on the device from
+the country of your mobile network and app store and your time zone.
+
+The ad configuration (which networks are used, on or off) is fetched through **Firebase Remote
+Config** (Google), together with a Firebase installation ID, country, language, time zone and
+operating system version. This data is not used for advertising.
+
+## Crash reports
+
+When the app hits an error and has to close, it sends a crash report through **Firebase
+Crashlytics** (Google) so we can find and fix the bug. A report contains:
+
+- details about the error (where in the code, when it happened);
+- device model, operating system version, app version, free memory and storage;
+- a random Firebase installation ID that is not tied to your identity and changes when you
+  reinstall the app.
+
+Reports never contain the names you enter, camera images or photos you took, and are not used
+for advertising. Google keeps crash reports for 90 days. How Google handles Firebase data:
+https://firebase.google.com/support/privacy
 
 ## Children
 
