@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Sách Nói Hay
 
 # Chính sách quyền riêng tư của ứng dụng Sách Nói Hay
 
-*Có hiệu lực từ ngày 11/12/2026.* [English version below](#privacy-policy-english).
+*Có hiệu lực từ ngày 22/12/2026.* [English version below](#privacy-policy-english).
 
 Chính sách này giải thích ứng dụng Android **Sách Nói Hay** (mã ứng dụng `com.hadoso.sachnoi`)
 do **HaDoSolution** phát triển (sau đây gọi là "chúng tôi") thu thập, sử dụng và chia sẻ dữ liệu
@@ -24,17 +24,19 @@ nào khi bạn dùng ứng dụng. Chính sách chỉ áp dụng cho ứng dụn
 ## 2. Dữ liệu lưu trên máy của bạn
 
 Những dữ liệu sau được lưu trong bộ nhớ của ứng dụng trên máy bạn, **không gửi về máy chủ của
-chúng tôi**:
+chúng tôi**, trừ những chỗ ghi rõ:
 
 - Danh sách sách đã nghe gần đây, chương và vị trí đang nghe dở, phần trăm đã nghe.
 - Dấu trang và ghi chú bạn tự viết cho dấu trang.
 - Tốc độ phát và các lựa chọn trong màn Cài đặt.
 - Bản lưu danh mục và danh sách sách, để mở ứng dụng nhanh hơn.
 - Mã truy cập (token) dùng để gọi máy chủ của ứng dụng.
+- Danh sách sách bạn đã yêu cầu và tiến độ của từng yêu cầu, cùng một mã cài đặt ngẫu nhiên. Mã này
+  được gửi về máy chủ khi bạn yêu cầu sách, như mô tả ở mục 3.
 
-Nếu bạn bật sao lưu của Android, hệ điều hành có thể đưa các dữ liệu trên (trừ mã truy cập) vào
-bản sao lưu trong tài khoản Google của chính bạn. Gỡ ứng dụng hoặc chọn "Xoá dữ liệu" trong phần
-cài đặt ứng dụng của Android sẽ xoá toàn bộ dữ liệu này.
+Nếu bạn bật sao lưu của Android, hệ điều hành có thể đưa các dữ liệu trên (trừ mã truy cập, danh
+sách yêu cầu và mã cài đặt) vào bản sao lưu trong tài khoản Google của chính bạn. Gỡ ứng dụng hoặc
+chọn "Xoá dữ liệu" trong phần cài đặt ứng dụng của Android sẽ xoá toàn bộ dữ liệu này.
 
 ## 3. Dữ liệu gửi tới máy chủ của chúng tôi
 
@@ -44,6 +46,11 @@ cài đặt ứng dụng của Android sẽ xoá toàn bộ dữ liệu này.
 - **Từ khoá tìm kiếm** bạn nhập vào ô tìm kiếm.
 - **Yêu cầu sách mới:** tên sách, tác giả và người đọc mà bạn điền vào form "Yêu cầu sách mới".
   Form này không hỏi thông tin cá nhân.
+- **Mã cài đặt ngẫu nhiên:** ứng dụng tự sinh mã này khi bạn yêu cầu sách lần đầu, gửi kèm yêu cầu
+  cùng số phiên bản ứng dụng, và gửi lại khi hỏi tiến độ, để báo cho bạn biết khi sách đã có. Mã
+  không lấy từ phần cứng hay tài khoản của bạn, không dùng cho quảng cáo và không chia sẻ cho bên
+  thứ ba. Gỡ ứng dụng hoặc xoá dữ liệu ứng dụng thì mã trên máy bạn mất, và lần sau là một mã khác;
+  các yêu cầu đã gửi vẫn được lưu trên máy chủ kèm mã cũ.
 
 Như mọi kết nối Internet, máy chủ nhận được **địa chỉ IP** của bạn và ghi nhật ký truy cập (thời
 gian, đường dẫn, địa chỉ IP) để vận hành, chống lạm dụng và xử lý sự cố. Nhật ký chỉ được giữ
@@ -149,17 +156,23 @@ HaDoSolution, email: **hadosolution@gmail.com**
 
 # Privacy Policy – Sách Nói Hay (English)
 
-*Effective 11 December 2026.* This policy covers the Android app **Sách Nói Hay**
+*Effective 22 December 2026.* This policy covers the Android app **Sách Nói Hay**
 (`com.hadoso.sachnoi`), developed by **HaDoSolution**. This summary follows the Vietnamese
 version above, which prevails if they differ.
 
 - **No account.** The app does not ask for your name, email or phone number.
 - **Kept on your device:** listening history, playback position, bookmarks and notes,
-  playback speed, settings, a cached catalogue, and an API access token. Android backup may
-  include these (except the token) in your own Google account backup. Uninstalling or clearing
+  playback speed, settings, a cached catalogue, an API access token, and your book requests with a
+  random installation ID. Android backup may include these (except the token, the requests and the
+  installation ID) in your own Google account backup. Uninstalling or clearing
   the app's data removes them. Firebase Analytics receives listening events by book ID and
   chapter number, as described below.
 - **Sent to our servers** (over HTTPS): what you browse and play, search terms, and book requests (title, author, narrator).
+  A book request also carries the app version and a random installation ID that the app creates at your
+  first request; the app sends the ID again to check progress, so it can tell you when the book is
+  available. The ID is not derived from your device or account, is not used for ads and is not shared
+  with third parties. Clearing the app's data or uninstalling removes it from your device; requests
+  already sent stay on our servers with the old ID.
   Servers receive your IP address and keep short-lived access logs for operation and abuse
   prevention.
 - **Advertising – Unity LevelPlay (ironSource Ads, Unity Ads):** banner and full-screen ads through
