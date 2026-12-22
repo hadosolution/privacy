@@ -6,7 +6,7 @@
 
 ## Tiếng Việt
 
-**Cập nhật lần cuối: 08/12/2026**
+**Cập nhật lần cuối: 22/12/2026**
 
 Ứng dụng: **Ca dao - Tục ngữ Việt Nam**, package `com.hadoso.cadao`.
 Liên hệ: **hadosolution@gmail.com**
@@ -30,6 +30,9 @@ Những thứ sau nằm trong bộ nhớ riêng của ứng dụng trên thiết
 
 - Danh sách câu bạn đã đánh dấu "đã xem"
 - Danh sách câu yêu thích và thứ tự bạn thêm chúng
+- Vài con số để biết lúc nào nên mời bạn đánh giá ứng dụng: số ngày bạn đã mở
+  ứng dụng, số câu bạn đã thêm vào yêu thích, và ngày gần nhất ứng dụng đã mời.
+  Các con số này không rời khỏi máy và không nằm trong bản sao lưu.
 
 Gỡ ứng dụng là xóa hết những dữ liệu này.
 
@@ -53,6 +56,11 @@ Gỡ ứng dụng là xóa hết những dữ liệu này.
   dạng giọng nói có sẵn trên máy (thường là của Google). Âm thanh do dịch vụ đó
   xử lý theo chính sách của nó; ứng dụng chỉ nhận lại đoạn chữ đã nhận dạng để
   tìm kiếm, và không tự xin quyền micrô.
+- **Đánh giá trên Google Play:** thỉnh thoảng, sau khi bạn thêm một câu vào yêu
+  thích, ứng dụng nhờ Google Play hiện hộp thoại đánh giá của Google Play. Số sao và
+  lời nhận xét bạn nhập (nếu có) được gửi thẳng tới Google Play và đăng công khai
+  trên trang của ứng dụng theo điều khoản của Google Play; ứng dụng không nhận được
+  chúng, cũng không biết hộp thoại có hiện hay bạn có đánh giá hay không.
 
 ### Dữ liệu được gửi đi tự động
 
@@ -166,7 +174,7 @@ ngày cập nhật mới.
 
 ## English
 
-**Last updated: 8 December 2026**
+**Last updated: 22 December 2026**
 
 App: **Ca dao - Tục ngữ Việt Nam** (Vietnamese folk verses and proverbs), package
 `com.hadoso.cadao`.
@@ -191,6 +199,10 @@ The following is kept in the app's private storage on your device:
 
 - The sentences you have marked as read
 - Your favourite sentences and the order in which you added them
+- A few counts used to decide when to invite you to rate the app: how many days
+  you have opened it, how many sentences you have added to favourites, and the
+  date it last invited you. They never leave your device and are not in the
+  backup.
 
 Uninstalling the app deletes all of it.
 
@@ -214,6 +226,11 @@ Uninstalling the app deletes all of it.
   recognition service on your device (usually Google's). That service processes
   the audio under its own policy; the app only receives the recognised text to
   search with, and does not request the microphone permission itself.
+- **Rating on Google Play:** now and then, after you add a sentence to your
+  favourites, the app asks Google Play to show its rating dialog. The stars and any
+  review you enter go straight to Google Play and are published on the app's page
+  under Google Play's terms; the app does not receive them, and does not know
+  whether the dialog appeared or whether you rated the app.
 
 ### Data sent automatically
 
