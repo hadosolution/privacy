@@ -6,7 +6,7 @@
 
 ## Tiếng Việt
 
-**Cập nhật lần cuối: 08/12/2026**
+**Cập nhật lần cuối: 21/12/2026**
 
 Ứng dụng: **Canh giờ tắt nhạc** (Music Timer), package
 `com.hadoso.musictimer`.
@@ -39,7 +39,8 @@ Những thứ sau nằm trong bộ nhớ riêng của ứng dụng trên thiết
 - Cấu hình "tự hẹn mỗi tối" (bật/tắt, các ngày, giờ, thời lượng)
 - Lựa chọn ngôn ngữ
 - Số lần hẹn giờ đã chạy trọn, và lúc ứng dụng đã mời bạn đánh giá, dùng để biết khi
-  nào nên mời (nhiều nhất hai lần)
+  nào nên mời (từ các phiên bản sau 1.6.5: hai lần mời cách nhau ít nhất 120 ngày; tới
+  1.6.5: nhiều nhất hai lần)
 
 Gỡ ứng dụng là xóa hết những dữ liệu này.
 
@@ -89,8 +90,10 @@ chọn quyền riêng tư*. Biểu mẫu và dòng cài đặt đó đã gỡ �
 
 Khi ứng dụng gặp lỗi làm dừng app, hoặc một số lỗi app tự vượt qua được, một báo
 cáo được gửi đi gồm loại lỗi, dòng lệnh nơi xảy ra lỗi, kiểu máy, phiên bản
-Android và phiên bản ứng dụng, kèm một mã cài đặt ngẫu nhiên. Báo cáo này không
-chứa nội dung cá nhân nào của bạn.
+Android và phiên bản ứng dụng, kèm một mã cài đặt ngẫu nhiên. Ở các phiên bản sau
+1.6.5, báo cáo còn kèm vài dòng ghi tính năng lắc để gia hạn đã bắt đầu, dừng hay
+hết hạn lúc nào trong lần chạy đó. Báo cáo này không chứa nội dung cá nhân nào của
+bạn.
 
 #### Số liệu sử dụng — Google Analytics for Firebase
 
@@ -103,7 +106,7 @@ chứa nội dung cá nhân nào của bạn.
   được tắt đúng giờ không, và trễ bao nhiêu giây
 - **Bỏ qua lịch** — khi bạn bỏ qua lượt tự hẹn tối nay, và bỏ qua từ đâu
 - **Mời đánh giá** — ứng dụng có mời bạn đánh giá không, sau bao nhiêu lần hẹn giờ
-  chạy trọn, và đó là lần mời thứ nhất hay thứ hai
+  chạy trọn; tới phiên bản 1.6.5 còn kèm đó là lần mời thứ nhất hay thứ hai
 - **Sự kiện quảng cáo** — đã thử mạng quảng cáo nào, quảng cáo có tải được hay hiện
   được không, và doanh thu ước tính của mỗi lượt hiện quảng cáo
 
@@ -177,7 +180,7 @@ ngày cập nhật mới.
 
 ## English
 
-**Last updated: 8 December 2026**
+**Last updated: 21 December 2026**
 
 App: **Music Timer** (Canh giờ tắt nhạc), package `com.hadoso.musictimer`.
 Contact: **hadosolution@gmail.com**
@@ -210,7 +213,8 @@ The following lives in the app's private storage on your phone:
 - The nightly schedule (on/off, days, time, duration)
 - Your language choice
 - How many timers have run to completion, and when the app asked you for a
-  review, used to decide when to ask (at most twice)
+  review, used to decide when to ask (in versions after 1.6.5, at least 120 days
+  apart; up to 1.6.5, at most twice)
 
 Uninstalling the app deletes all of it.
 
@@ -264,8 +268,10 @@ under *Settings → Privacy options*. That form and that setting were removed in
 
 When the app crashes, or hits certain errors it recovers from, a report is sent
 containing the error type, the line where it happened, your device model,
-Android version, app version, and a random installation identifier. It contains
-none of your personal content.
+Android version, app version, and a random installation identifier. In versions
+after 1.6.5, the report also carries a few lines noting when the shake-to-extend
+feature started, stopped or timed out during that run. It contains none of your
+personal content.
 
 #### Usage counts — Google Analytics for Firebase
 
@@ -278,7 +284,8 @@ The app records these anonymous events:
   music was actually stopped on time, and by how many seconds it was late
 - **Schedule skipped** — when you skip tonight's scheduled timer, and from where
 - **Review prompt** — whether the app asked for a review, after how many
-  completed timers, and whether it was the first or the second ask
+  completed timers; up to version 1.6.5, also whether it was the first or the
+  second ask
 - **Ad events** — which ad network was tried, whether an ad loaded or was shown,
   and the estimated revenue of each ad impression
 
