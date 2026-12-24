@@ -2,14 +2,14 @@
 
 # Chính sách quyền riêng tư của Lời Bài Hát
 
-Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 07/12/2026.
+Có hiệu lực từ 28/10/2026. Cập nhật lần cuối ngày 24/12/2026.
 
 Lời Bài Hát là ứng dụng tra cứu lời bài hát Việt Nam xem được khi không có mạng, do
 **HaDoSolution** phát hành trên Google Play. Chính sách này nói rõ app lưu gì trên máy bạn, gửi gì
 ra ngoài, gửi cho ai, và bạn thay đổi điều đó bằng cách nào.
 
-Chính sách áp dụng cho **phiên bản 3.0.0 trở đi**. Trong thời gian bản 3.0.0 được phát hành dần, một
-số máy còn chạy phiên bản 2.6; chỗ nào phiên bản 2.6 làm khác, chính sách ghi rõ ở đó. Phiên bản
+Chính sách áp dụng cho **phiên bản 3.0.0 trở đi**. Một số máy còn
+chạy phiên bản 2.6; chỗ nào phiên bản 2.6 làm khác, chính sách ghi rõ ở đó. Phiên bản
 3.1.0 đổi mạng quảng cáo và cách làm ở châu Âu (mục 2); chỗ nào các bản 3.0.x làm khác, chính sách
 cũng ghi rõ. Bạn xem phiên bản đang dùng ở *Cài đặt → Thông tin ứng dụng → Phiên bản*.
 
@@ -26,8 +26,8 @@ cũng ghi rõ. Bạn xem phiên bản đang dùng ở *Cài đặt → Thông ti
   Analytics ở trạng thái từ chối (mục 2, 3).
 - Khi bạn **gửi yêu cầu bài hát**, nội dung bạn gõ được gửi về máy chủ của chúng tôi, kèm một mã
   ngẫu nhiên của lần cài để app báo cho bạn khi bài đã có (mục 5).
-- App **tải dữ liệu bài hát mới** từ máy chủ của chúng tôi hoặc từ GitHub; việc tải không gửi gì về
-  bạn (mục 6).
+- App **tải dữ liệu bài hát mới** từ máy chủ của chúng tôi hoặc từ GitHub; việc tải không gửi
+  mã nào nhận ra bạn (mục 6).
 - Chúng tôi **không bán** dữ liệu của bạn cho ai.
 
 ## 1. Dữ liệu lưu trên máy bạn
@@ -110,8 +110,8 @@ Google:
   Android;
 - vị trí gần đúng, do Google suy ra từ địa chỉ IP;
 - các sự kiện tự động: lần đầu mở app, phiên sử dụng, màn hình đã mở, cập nhật app;
-- một lần duy nhất sau khi nâng cấp lên 3.0.0: **số** bài yêu thích đã được chuyển sang bản mới — chỉ
-  là con số, không có tên bài;
+- một lần duy nhất sau khi nâng cấp lên 3.0.0: **số** bài yêu thích và số bài đã xem được chuyển sang
+  bản mới, và việc chuyển có thành công không (hỏng thì kèm loại lỗi) — không có tên bài;
 - từ bản 3.0.6, khi bạn mở một bài, bấm tìm hay chạm một kết quả tìm, gửi yêu cầu bài hát, hay app
   tải được dữ liệu bài hát mới: chỉ **loại thao tác** — bài mở từ danh sách nào, tìm theo kiểu nào
   (soạn giả, lời, tên bài) và có ra bài không, số bản dữ liệu — không có tên bài hay từ khoá;
@@ -139,6 +139,10 @@ báo cáo sự cố để chúng tôi tìm và sửa lỗi ấy. Báo cáo gồm
   lỗi.
 
 Báo cáo không chứa bài yêu thích, từ khoá tìm kiếm hay bất cứ thứ gì bạn gõ.
+
+Đi kèm Crashlytics, SDK Firebase Sessions gửi cho Google một thông báo khi một phiên dùng app bắt đầu,
+để tính tỉ lệ phiên không gặp lỗi: tên gói và phiên bản app, phiên bản Android, hãng và đời máy, loại
+kết nối mạng, và thời điểm app được mở lên màn hình.
 
 **Cấu hình từ xa.** Từ phiên bản 3.1.0, mỗi khi app khởi động, SDK Firebase Remote Config hỏi Google
 cấu hình quảng cáo mới nhất — mạng nào được thử trước — để chúng tôi đổi được cấu hình đó mà không
@@ -169,7 +173,7 @@ danh bạ của bạn.
 ## 5. Yêu cầu bài hát và góp ý
 
 **Yêu cầu bài hát.** Khi bạn bấm *Gửi* ở màn Yêu cầu bài hát, app gửi về máy chủ của HaDoSolution
-đúng những gì bạn điền — tên bài, tác giả, ca sĩ, ghi chú — cùng tên và phiên bản app, qua
+đúng những gì bạn điền — tên bài, tác giả, ca sĩ — cùng tên và phiên bản app, qua
 kết nối mã hoá HTTPS. Kèm theo là một **mã ngẫu nhiên app tạo cho mỗi lần cài**, chỉ dùng để tra
 trạng thái các yêu cầu bạn đã gửi.
 
@@ -180,11 +184,20 @@ lần) yêu cầu nào đã sang bước mới — đã tiếp nhận, đang so�
 Mã này không chứa tên, email hay số điện thoại của bạn; gỡ rồi cài lại app là có mã mới (trừ khi
 Android khôi phục bản sao lưu ở mục 1, khi đó máy mới dùng tiếp mã cũ để bạn vẫn theo dõi được yêu
 cầu đã gửi). Máy chủ nhận thêm địa chỉ IP của bạn như mọi kết nối Internet. Chúng tôi dùng yêu cầu
-để chọn bài bổ sung vào app và báo lại trong app khi bài đã có. Đừng ghi thông tin cá nhân vào ô
-ghi chú.
+để chọn bài bổ sung vào app và báo lại trong app khi bài đã có. Đừng ghi thông tin cá nhân vào các
+ô này.
 
-**Góp ý qua email.** Mục góp ý mở ứng dụng email của bạn. Khi bạn gửi, chúng tôi nhận được địa chỉ
+**Góp ý qua email.** Mục góp ý mở ứng dụng email của bạn, với phiên bản Android, phiên bản app, hãng và
+đời máy điền sẵn ở cuối thư; bạn xoá được chúng trước khi gửi. Khi bạn gửi, chúng tôi nhận được địa chỉ
 email và nội dung thư, và chỉ dùng chúng để trả lời bạn.
+
+**Mời chấm sao.** Sau khi bạn dùng app một thời gian, app có thể nhờ Google Play mở hộp thoại đánh giá.
+Hộp thoại đó là của Google Play: điểm và lời bạn viết gửi thẳng cho Google Play, app không nhận được và
+không biết bạn có đánh giá hay không.
+
+**Tìm bằng giọng nói.** Nút micro ở ô tìm mở ứng dụng nhận dạng giọng nói có sẵn trên máy bạn. Ứng dụng
+đó nghe và xử lý giọng nói theo chính sách của nó; app chỉ nhận lại chữ, dùng như chữ bạn gõ, và không
+xin quyền ghi âm.
 
 ## 6. Tải dữ liệu bài hát mới
 
@@ -195,7 +208,7 @@ dữ liệu bài hát mới không, rồi tải về. Bạn tắt việc tự t�
 Dữ liệu được tải từ máy chủ của HaDoSolution (`api.code2smile.com`), hoặc từ GitHub khi máy chủ của
 chúng tôi không trả lời. Đây là các tệp tĩnh: app chỉ xin tệp, **không gửi mã nào về bạn**. Như mọi
 kết nối Internet, máy chủ trả tệp — của chúng tôi, hoặc của GitHub, Inc. — nhận địa chỉ IP của máy
-bạn; GitHub xử lý dữ liệu đó theo [Tuyên bố quyền riêng tư của
+bạn, kèm tên và phiên bản app, phiên bản Android và đời máy; GitHub xử lý dữ liệu đó theo [Tuyên bố quyền riêng tư của
 GitHub](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 Dữ liệu tải về được ký số và kiểm tra trước khi dùng.
 
@@ -204,7 +217,7 @@ Dữ liệu tải về được ký số và kiểm tra trước khi dùng.
 Dữ liệu ở mục 2 đi tới bên cung cấp mạng quảng cáo đang hiện quảng cáo cho bạn — Unity hoặc Google —
 và họ có thể chia sẻ tiếp theo chính sách đã dẫn ở đó. Dữ liệu ở mục 3 đi tới Google,
 bên cung cấp các dịch vụ ấy. Yêu cầu bài hát và thư góp ý chỉ tới
-chúng tôi. Ngoài địa chỉ IP mà GitHub nhận khi app tải dữ liệu (mục 6), chúng tôi không gửi dữ liệu
+chúng tôi. Ngoài những gì GitHub nhận khi app tải dữ liệu (mục 6), chúng tôi không gửi dữ liệu
 của bạn cho ai khác và không bán nó.
 
 ## 8. Bảo mật
@@ -228,7 +241,7 @@ tôi theo địa chỉ ở mục 12.
 
 ## 11. Thay đổi chính sách
 
-Khi chính sách này đổi, chúng tôi cập nhật trang này và ngày có hiệu lực ở đầu trang.
+Khi chính sách này đổi, chúng tôi cập nhật trang này và ngày cập nhật ở đầu trang.
 
 ## 12. Liên hệ
 
@@ -238,14 +251,14 @@ HaDoSolution — hadosolution@gmail.com
 
 # Lời Bài Hát Privacy Policy
 
-Effective 28 October 2026. Last updated 7 December 2026.
+Effective 28 October 2026. Last updated 24 December 2026.
 
 Lời Bài Hát is an offline lyrics app for Vietnamese songs, published on
 Google Play by **HaDoSolution**. This policy explains what the app stores on your device, what it
 sends out, who receives it, and how you can change that.
 
-This policy covers **version 3.0.0 and later**. While version 3.0.0 is being rolled out, some devices
-still run version 2.6; wherever version 2.6 behaves differently, the policy says so. Version 3.1.0
+This policy covers **version 3.0.0 and later**. Some devices still run
+version 2.6; wherever version 2.6 behaves differently, the policy says so. Version 3.1.0
 changes the ad networks and what happens in Europe (section 2); wherever the 3.0.x versions behave
 differently, the policy says so too. You can see your version under *Settings → App information →
 Version*.
@@ -263,8 +276,8 @@ Version*.
   sets Google Analytics to denied (sections 2 and 3).
 - When you **request a song**, what you type is sent to our server, with a random per-install code
   the app uses to tell you when the song is ready (section 5).
-- The app **downloads new song data** from our server or from GitHub; downloading sends nothing
-  about you (section 6).
+- The app **downloads new song data** from our server or from GitHub; downloading sends no
+  code that identifies you (section 6).
 - We **do not sell** your data to anyone.
 
 ## 1. Data stored on your device
@@ -349,8 +362,8 @@ automatically sends Google:
   advertising ID;
 - your approximate location, which Google derives from your IP address;
 - automatic events: first open, sessions, screens viewed, app updates;
-- once, after upgrading to 3.0.0: the **number** of favourite songs carried over to the new version —
-  a count only, with no song titles;
+- once, after upgrading to 3.0.0: the **number** of favourite songs and of viewed songs carried over
+  to the new version, and whether the move succeeded (if not, the type of error) — no song titles;
 - from version 3.0.6, when you open a song, run a search or tap a search result, send a song request,
   or the app downloads new song data: only the **kind of action** — which list the song was opened
   from, which kind of search (lyricist, lyrics, title) and whether it found a song, the data release
@@ -379,6 +392,10 @@ sends Google a crash report so that we can find and fix the problem. The report 
   devices hit the same error.
 
 The report contains no favourites, searches or anything you type.
+
+Alongside Crashlytics, the Firebase Sessions SDK tells Google when a session of using the app starts, to
+work out the share of sessions without errors: the app's package name and version, the Android version,
+the device's make and model, the type of network connection, and when the app came to the screen.
 
 **Remote configuration.** From version 3.1.0, each time the app starts, the Firebase Remote Config
 SDK asks Google for the latest ad configuration — which network to try first — so that we can change
@@ -409,7 +426,7 @@ your phone number, IMEI or contacts.
 ## 5. Song requests and feedback
 
 **Song requests.** When you tap *Send* on the song request screen, the app sends HaDoSolution's
-server exactly what you filled in — title, composer, singer, notes — together with the app
+server exactly what you filled in — title, composer, singer — together with the app
 name and version, over an encrypted HTTPS connection. With it goes a **random code the app creates
 once per install**, used only to look up the status of the requests you sent.
 
@@ -422,10 +439,20 @@ The code holds nothing about you — not your name, email or phone number — an
 creates a new one (unless Android restores the backup in section 1, in which case the new phone keeps
 the old code so you can still follow your requests). Like any internet connection, the server also
 sees your IP address. We use requests to choose which songs to add and to tell you in the app when a
-song is available. Please do not put personal information in the notes field.
+song is available. Please do not put personal information in these fields.
 
-**Feedback by email.** The feedback option opens your email app. When you send a message we receive
-your email address and the message, and we use them only to reply to you.
+**Feedback by email.** The feedback option opens your email app, with the Android version, the app
+version and the device's make and model already filled in at the end; you can delete them before sending.
+When you send a message we receive your email address and the message, and we use them only to reply to
+you.
+
+**Rating invitation.** After you have used the app for a while, it may ask Google Play to open its rating
+dialog. That dialog belongs to Google Play: your stars and any review go straight to Google Play, and the
+app neither receives them nor knows whether you rated it.
+
+**Voice search.** The microphone button in the search box opens the speech recognition app already on your
+device. That app listens to and processes your voice under its own policy; our app only gets the text
+back, treats it like text you type, and does not ask for permission to record audio.
 
 ## 6. Downloading new song data
 
@@ -437,7 +464,8 @@ a newer set of song data exists, and downloads it. You can turn automatic downlo
 The data comes from HaDoSolution's server (`api.code2smile.com`), or from GitHub when our server does
 not answer. These are static files: the app only asks for the file and **sends no code about you**.
 Like any internet connection, the server delivering the file — ours, or GitHub, Inc.'s — sees your
-device's IP address; GitHub handles it under the [GitHub General Privacy
+device's IP address, along with the app name and version, the Android version and the device model;
+GitHub handles it under the [GitHub General Privacy
 Statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement).
 Downloaded data is digitally signed and checked before it is used.
 
@@ -446,7 +474,7 @@ Downloaded data is digitally signed and checked before it is used.
 The data in section 2 goes to the provider of the ad network serving your ads — Unity or Google —
 which may share it further under the policy linked there. The data in section 3 goes to
 Google, which provides those services. Song requests and feedback
-emails reach only us. Apart from the IP address GitHub sees when the app downloads data (section 6),
+emails reach only us. Apart from what GitHub sees when the app downloads data (section 6),
 we send your data to no one else, and we do not sell it.
 
 ## 8. Security
@@ -470,7 +498,7 @@ ask Unity or Google about the data they hold, use the contact details in their p
 
 ## 11. Changes to this policy
 
-When this policy changes, we update this page and the effective date at the top.
+When this policy changes, we update this page and the "last updated" date at the top.
 
 ## 12. Contact
 
