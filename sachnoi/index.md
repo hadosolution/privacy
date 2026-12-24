@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Sách Nói Hay
 
 # Chính sách quyền riêng tư của ứng dụng Sách Nói Hay
 
-*Có hiệu lực từ ngày 22/12/2026.* [English version below](#privacy-policy-english).
+*Có hiệu lực từ ngày 24/12/2026.* [English version below](#privacy-policy-english).
 
 Chính sách này giải thích ứng dụng Android **Sách Nói Hay** (mã ứng dụng `com.hadoso.sachnoi`)
 do **HaDoSolution** phát triển (sau đây gọi là "chúng tôi") thu thập, sử dụng và chia sẻ dữ liệu
@@ -45,7 +45,8 @@ chọn "Xoá dữ liệu" trong phần cài đặt ứng dụng của Android s�
 - **Nội dung bạn xem:** danh mục, danh sách sách, chi tiết sách và các chương bạn mở.
 - **Từ khoá tìm kiếm** bạn nhập vào ô tìm kiếm.
 - **Yêu cầu sách mới:** tên sách, tác giả và người đọc mà bạn điền vào form "Yêu cầu sách mới".
-  Form này không hỏi thông tin cá nhân.
+  Form này không hỏi thông tin cá nhân. Mỗi lần bạn bấm Gửi, yêu cầu mang thêm một mã ngẫu nhiên
+  riêng cho lần gửi đó, để bấm "Thử lại" không tạo ra yêu cầu trùng.
 - **Mã cài đặt ngẫu nhiên:** ứng dụng tự sinh mã này khi bạn yêu cầu sách lần đầu, gửi kèm yêu cầu
   cùng số phiên bản ứng dụng, và gửi lại khi hỏi tiến độ, để báo cho bạn biết khi sách đã có. Mã
   không lấy từ phần cứng hay tài khoản của bạn, không dùng cho quảng cáo và không chia sẻ cho bên
@@ -54,7 +55,8 @@ chọn "Xoá dữ liệu" trong phần cài đặt ứng dụng của Android s�
 
 Như mọi kết nối Internet, máy chủ nhận được **địa chỉ IP** của bạn và ghi nhật ký truy cập (thời
 gian, đường dẫn, địa chỉ IP) để vận hành, chống lạm dụng và xử lý sự cố. Nhật ký chỉ được giữ
-trong thời gian ngắn. Ứng dụng không gửi kèm tên, email hay danh bạ của bạn.
+trong thời gian ngắn. Mọi yêu cầu ứng dụng gửi tới máy chủ đều kèm số phiên bản của ứng dụng, để
+máy chủ biết bản nào cần cập nhật. Ứng dụng không gửi kèm tên, email hay danh bạ của bạn.
 
 Mọi kết nối tới máy chủ đều được mã hoá bằng HTTPS. Đường dẫn âm thanh có chữ ký và hết hạn sau
 một thời gian ngắn.
@@ -94,7 +96,8 @@ của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách Uni
   Chúng tôi dùng chúng để biết tính năng nào được dùng và cải thiện ứng dụng. Ở EEA, Vương quốc
   Anh và Thuỵ Sĩ, Firebase Analytics **bị tắt**, như quảng cáo ở mục 4.1.
 - **Firebase Crashlytics** thu thông tin khi ứng dụng bị lỗi: nội dung lỗi, trạng thái ứng dụng
-  lúc lỗi, thông tin thiết bị và một mã cài đặt ngẫu nhiên. Chúng tôi dùng chúng để sửa lỗi.
+  lúc lỗi, thông tin thiết bị và mã cài đặt của Crashlytics (Crashlytics installation ID, một mã
+  khác với mã cài đặt ngẫu nhiên ở mục 3). Chúng tôi dùng chúng để sửa lỗi.
 - **Firebase Remote Config** cho phép chúng tôi đổi cấu hình của ứng dụng, như cách sắp xếp
   quảng cáo, mà không cần phát hành bản mới. Khi tải cấu hình, thư viện gửi mã cài đặt Firebase
   (Firebase installation ID), mã quốc gia, ngôn ngữ, múi giờ, phiên bản Android và phiên bản ứng
@@ -156,7 +159,7 @@ HaDoSolution, email: **hadosolution@gmail.com**
 
 # Privacy Policy – Sách Nói Hay (English)
 
-*Effective 22 December 2026.* This policy covers the Android app **Sách Nói Hay**
+*Effective 24 December 2026.* This policy covers the Android app **Sách Nói Hay**
 (`com.hadoso.sachnoi`), developed by **HaDoSolution**. This summary follows the Vietnamese
 version above, which prevails if they differ.
 
@@ -168,7 +171,9 @@ version above, which prevails if they differ.
   the app's data removes them. Firebase Analytics receives listening events by book ID and
   chapter number, as described below.
 - **Sent to our servers** (over HTTPS): what you browse and play, search terms, and book requests (title, author, narrator).
-  A book request also carries the app version and a random installation ID that the app creates at your
+  Every request to our servers carries the app version, so the server knows which versions need an
+  update. A book request also carries a random ID for that one submission, so that retrying does not
+  create a duplicate, and a random installation ID that the app creates at your
   first request; the app sends the ID again to check progress, so it can tell you when the book is
   available. The ID is not derived from your device or account, is not used for ads and is not shared
   with third parties. Clearing the app's data or uninstalling removes it from your device; requests
@@ -190,7 +195,8 @@ version above, which prevails if they differ.
   the book you start and the chapters you finish, as book ID and chapter number; the number of
   search results, never the search terms; book requests sent; review prompts; ad events such as
   loads, impressions and estimated revenue); Crashlytics collects crash
-  traces, app state, device information and a random installation ID. Remote Config lets us
+  traces, app state, device information and a Crashlytics installation ID (a different identifier
+  from the random installation ID above). Remote Config lets us
   change app settings, such as ad ordering, without a new release; when fetching them it sends the
   Firebase installation ID, country code, language, time zone, Android version and app version.
   This happens in every region, including the EEA, the UK and Switzerland, where Analytics stays
