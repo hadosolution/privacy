@@ -4,7 +4,7 @@ title: ESL English — Privacy Policy
 
 # Privacy Policy for ESL English
 
-_Last updated: 14 December 2026_
+_Last updated: 24 December 2026_
 
 This policy explains what information the Android app **ESL English**
 (package `com.hadoso.android.storyenglish`, "the app") collects, why, and what
@@ -20,8 +20,8 @@ choices you have. The app is published by HaDoSolution ("we").
   Google AdMob), measures app usage through Google Analytics for
   Firebase, and reports crashes through Firebase Crashlytics. These services
   collect some device information, described below.
-- The app may ask you once, through Google Play, to rate it; any rating or
-  review you leave goes to Google Play, not to us.
+- The app may ask you from time to time, through Google Play, to rate it; any
+  rating or review you leave goes to Google Play, not to us.
 - If you are in the European Economic Area, the United Kingdom or Switzerland,
   the app shows no ads and does not collect usage analytics.
 
@@ -32,8 +32,8 @@ The following stays on your device and is never sent to us:
 - Your reading speed, text size and list filter.
 - The story you were reading last, the stories you marked as learned, and where
   you paused in the story you listened to last.
-- How many times you have listened to a story to the end, and whether the app has
-  already asked you to rate it.
+- How many times you have listened to a story to the end, on how many days you
+  have used the app, and when the app last asked you to rate it.
 - Audio files you choose to download for offline listening.
 
 Uninstalling the app, or clearing its storage in Android settings, deletes all
@@ -107,8 +107,9 @@ Firebase privacy information: <https://firebase.google.com/support/privacy>
 ### Ratings and reviews — Google Play In-App Review
 
 After you have listened to a story to the end three times (the same story or
-different ones), the app may ask you once,
-through Google Play, to rate it. The rating card is shown by Google Play, and
+different ones), the app may ask you, through Google Play, to rate it. It asks at
+most once every 120 days, and only after you have listened to another story to
+the end since the last time it asked. The rating card is shown by Google Play, and
 Google Play decides whether to show it. If you choose to leave a rating or a
 review, you give it to Google Play, which publishes it on the app's Play Store
 page under your Google Play profile; the app itself never sees your rating or
