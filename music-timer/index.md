@@ -6,7 +6,7 @@
 
 ## Tiếng Việt
 
-**Cập nhật lần cuối: 21/12/2026**
+**Cập nhật lần cuối: 24/12/2026**
 
 Ứng dụng: **Canh giờ tắt nhạc** (Music Timer), package
 `com.hadoso.musictimer`.
@@ -102,6 +102,8 @@ bạn.
 - **Bắt đầu hẹn giờ** — kèm việc bạn dùng preset hay chọn giờ trên đồng hồ, và
   bạn bật từ đâu (trong app, widget, nút cài đặt nhanh, shortcut, trợ lý ảo,
   hay lịch tự hẹn)
+- **Gia hạn hẹn giờ** (từ phiên bản 1.6.7) — khi bạn dời giờ tắt muộn hơn lúc hẹn
+  giờ đang chạy, và dời từ đâu (trong app, nút trên thông báo, hay lắc máy)
 - **Hẹn giờ chạy trọn**, **hẹn giờ nổ trễ** và **hẹn giờ bị lỡ** — nhạc có thực sự
   được tắt đúng giờ không, và trễ bao nhiêu giây
 - **Bỏ qua lịch** — khi bạn bỏ qua lượt tự hẹn tối nay, và bỏ qua từ đâu
@@ -180,7 +182,7 @@ ngày cập nhật mới.
 
 ## English
 
-**Last updated: 21 December 2026**
+**Last updated: 24 December 2026**
 
 App: **Music Timer** (Canh giờ tắt nhạc), package `com.hadoso.musictimer`.
 Contact: **hadosolution@gmail.com**
@@ -280,6 +282,9 @@ The app records these anonymous events:
 - **Timer started** — with whether you used a preset or picked a clock time, and
   where you started it from (in-app, widget, Quick Settings tile, shortcut,
   assistant, or the nightly schedule)
+- **Timer extended** (from version 1.6.7) — when you move the stop time of a
+  running timer later, and from where (in-app, the notification button, or a
+  shake)
 - **Timer completed**, **timer fired late**, and **timer missed** — whether the
   music was actually stopped on time, and by how many seconds it was late
 - **Schedule skipped** — when you skip tonight's scheduled timer, and from where
