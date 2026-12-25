@@ -6,7 +6,7 @@
 
 ## Tiếng Việt
 
-**Cập nhật lần cuối: 22/12/2026**
+**Cập nhật lần cuối: 25/12/2026**
 
 Ứng dụng: **Ca dao - Tục ngữ Việt Nam**, package `com.hadoso.cadao`.
 Liên hệ: **hadosolution@gmail.com**
@@ -124,6 +124,13 @@ tính của mỗi lần hiện. Các sự kiện này không mang nội dung nà
 vực Kinh tế Châu Âu, Vương quốc Anh và Thụy Sĩ (nhận ra như ở mục Quảng cáo),
 Firebase Analytics tắt, nên không số liệu sử dụng nào được gửi đi.
 
+Từ bản cập nhật sau phiên bản 1.5.0, ứng dụng gửi thêm các sự kiện sử dụng: bạn
+đang ở tab nào hay ở ô tìm kiếm; bạn vừa đánh dấu một câu là đã xem, thêm một câu
+vào Yêu thích, chép hay chia sẻ một câu; một lần tìm kiếm có ra kết quả hay không;
+và ứng dụng vừa mời bạn đánh giá. Mỗi sự kiện chỉ là tên của việc đó: không kèm
+câu nào, không kèm chữ bạn gõ. Ở Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thụy
+Sĩ, các sự kiện này cũng không được gửi đi.
+
 Chính sách của Google: https://firebase.google.com/support/privacy
 
 #### Cấu hình quảng cáo — Firebase Remote Config
@@ -174,7 +181,7 @@ ngày cập nhật mới.
 
 ## English
 
-**Last updated: 22 December 2026**
+**Last updated: 25 December 2026**
 
 App: **Ca dao - Tục ngữ Việt Nam** (Vietnamese folk verses and proverbs), package
 `com.hadoso.cadao`.
@@ -296,6 +303,14 @@ was tried, whether an ad loaded, whether it was shown, and the estimated revenue
 of each impression. These events carry none of your content. In the European
 Economic Area, the United Kingdom and Switzerland (recognised as described under
 Ads), Firebase Analytics is turned off, so no usage statistics are sent.
+
+From the update after version 1.5.0, the app also sends usage events: which tab
+you are on, or that you are in the search box; that you just marked a sentence as
+seen, added one to Favourites, copied or shared one; whether a search found
+anything; and that the app just invited you to rate it. Each event is only the
+name of that action: it carries no sentence and none of the text you type. In the
+European Economic Area, the United Kingdom and Switzerland these events are not
+sent either.
 
 Google's policy: https://firebase.google.com/support/privacy
 
