@@ -10,7 +10,7 @@ title: Chính sách quyền riêng tư – Đờn Ca Tài Tử
 
 ## Tiếng Việt
 
-**Cập nhật lần cuối: 09/12/2026**
+**Cập nhật lần cuối: 25/12/2026**
 
 Ứng dụng: **Đờn Ca Tài Tử**, package `com.hadoso.dancataitu`.
 Liên hệ: **hadosolution@gmail.com**
@@ -20,7 +20,9 @@ Liên hệ: **hadosolution@gmail.com**
 Ứng dụng không có tài khoản, không yêu cầu đăng nhập, và không thu thập tên,
 email, số điện thoại, danh bạ, ảnh hay tệp của bạn. Lòng bản các bài bản nằm sẵn
 trong ứng dụng; bài bạn đánh dấu, bài vừa xem và lịch sử tìm kiếm được lưu
-**trên chính máy bạn**.
+**trên chính máy bạn**. Để biết ứng dụng được dùng ra sao và bài nào cần bổ sung,
+ứng dụng gửi đi bài bạn mở, bản thu bạn nghe và từ khoá tìm không ra bài nào (xem
+mục Số liệu sử dụng).
 
 Ứng dụng tải bản thu từ máy chủ của nhà phát triển khi bạn nghe, hiển thị quảng
 cáo của Unity LevelPlay (Google AdMob có thể được bật lại), và thu
@@ -55,7 +57,7 @@ bạn; nhà phát triển không truy cập được bản sao lưu đó.
   và ghi chú bạn nhập tới máy chủ của nhà phát triển, để bổ sung bài vào ứng
   dụng. Yêu cầu không kèm tên, email hay mã nhận dạng nào của bạn; như mọi kết
   nối mạng, máy chủ thấy địa chỉ IP của kết nối.
-- **Gởi phản hồi:** mục này trong Cài đặt mở ứng dụng email trên máy bạn, soạn
+- **Góp ý, báo lỗi:** mục này trong menu mở ứng dụng email trên máy bạn, soạn
   sẵn một thư tới nhà phát triển kèm phiên bản Android, phiên bản ứng dụng, hãng
   và kiểu máy. Thư chỉ được gửi khi bạn bấm gửi trong ứng dụng email, và bạn xoá
   được những dòng đó trước khi gửi.
@@ -119,11 +121,19 @@ nhiên. Báo cáo này không chứa nội dung cá nhân nào của bạn.
 Ứng dụng dùng các số liệu Firebase Analytics tự ghi nhận, như lần mở ứng dụng
 đầu tiên, phiên sử dụng, kiểu máy, phiên bản Android, phiên bản ứng dụng và quốc
 gia, kèm một mã ngẫu nhiên của bản cài đặt, và các sự kiện của quảng cáo (khởi
-tạo, tải, hiển thị, doanh thu ước tính của một lượt hiển thị). Ứng dụng không gửi
-bài bạn xem, tìm hay đánh dấu. Những số liệu này chỉ để biết ứng dụng được dùng ra
-sao, quảng cáo chạy thế nào và ứng dụng đang chạy trên những máy nào. Ở EEA, Vương
-quốc Anh và Thuỵ Sĩ, ứng dụng tắt Firebase Analytics, theo cùng cách nhận ra vùng
-như ở mục quảng cáo.
+tạo, tải, hiển thị, doanh thu ước tính của một lượt hiển thị). Ứng dụng còn gửi:
+
+- bài bạn mở: mã và tên bài, và bài đó có bản thu hay không;
+- bản thu bạn nghe: mã và tên bản thu, và bài của nó;
+- mỗi lượt tìm: số kết quả. Khi không ra kết quả nào, từ khoá bạn gõ được gửi kèm,
+  cắt còn tối đa 40 ký tự, để biết người dùng cần bài nào mà ứng dụng chưa có. Vì
+  vậy, chữ gì gõ vào ô tìm mà không ra bài nào (kể cả một cái tên) cũng được gửi đi.
+
+Ứng dụng không gửi bài bạn đánh dấu. Những số liệu này chỉ để biết ứng dụng được
+dùng ra sao, bài nào cần bổ sung, quảng cáo chạy thế nào và ứng dụng đang chạy trên
+những máy nào. Ở EEA, Vương quốc Anh và Thuỵ Sĩ, ứng dụng tắt Firebase Analytics,
+theo cùng cách nhận ra vùng như ở mục quảng cáo, nên không gửi số liệu nào ở mục
+này.
 
 #### Cấu hình từ xa — Firebase Remote Config
 
@@ -173,7 +183,7 @@ ngày cập nhật mới.
 
 ## English
 
-**Last updated: 9 December 2026**
+**Last updated: 25 December 2026**
 
 App: **Đờn Ca Tài Tử** (a reference of Southern Vietnamese traditional music and
 cải lương opera scores), package `com.hadoso.dancataitu`.
@@ -184,7 +194,9 @@ Contact: **hadosolution@gmail.com**
 The app has no accounts and no sign-in, and it does not collect your name, email
 address, phone number, contacts, photos or files. All scores ship inside the
 app; your bookmarks, recently viewed songs and search history are stored **on
-your own device**.
+your own device**. To learn how the app is used and which songs are missing, the
+app sends the songs you open, the recordings you play and any search term that
+finds nothing (see Usage statistics).
 
 The app downloads recordings from the developer's server when you listen, shows
 ads from Unity LevelPlay (Google AdMob may be turned back on), and
@@ -219,7 +231,7 @@ developer has no access to that backup.
   author and note you typed to the developer's server so the song can be added.
   The request carries no name, email address or identifier of yours; as with any
   network connection, the server sees the connection's IP address.
-- **Send feedback:** this item in Settings opens the email app on your device
+- **Feedback (Góp ý, báo lỗi):** this item in the menu opens the email app on your device
   with a draft to the developer that includes your Android version, app version,
   device brand and model. Nothing is sent until you press send in your email app,
   and you can delete those lines first.
@@ -288,11 +300,20 @@ your personal content.
 The app uses the statistics Firebase Analytics records on its own, such as first
 open, sessions, device model, Android version, app version and country, together
 with a random installation ID, and ad events (initialisation, loading, display,
-the estimated revenue of an impression). The app does not send the songs you view,
-search for or bookmark. These statistics are used only to understand how the app
-is used, how ads perform and which devices it runs on. In the EEA, the United
-Kingdom and Switzerland the app turns Firebase Analytics off, recognising the
-region the same way as in the ads section.
+the estimated revenue of an impression). The app also sends:
+
+- the songs you open: the song's ID and name, and whether it has a recording;
+- the recordings you play: the recording's ID and title, and its song;
+- each search: the number of results. When a search finds nothing, the term you
+  typed is sent with it, cut to at most 40 characters, to learn which songs people
+  need that the app does not have yet. Whatever you type into the search box that
+  finds no song, a name included, is therefore sent.
+
+The app does not send the songs you bookmark. These statistics are used only to
+understand how the app is used, which songs to add, how ads perform and which
+devices it runs on. In the EEA, the United Kingdom and Switzerland the app turns
+Firebase Analytics off, recognising the region the same way as in the ads section,
+so none of the statistics in this section is sent.
 
 #### Remote configuration — Firebase Remote Config
 
