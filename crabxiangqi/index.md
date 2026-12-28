@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của CrabXiangqi
 
-Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 11/12/2026.
+Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 29/12/2026.
 
 CrabXiangqi là game cờ tướng chơi offline cho Android, iPhone và iPad. Trên Google Play, app do
 **HaDoSolution** phát hành; trên App Store, người bán là **Luan Vo**. Mỗi bên chịu trách nhiệm về dữ
@@ -170,8 +170,9 @@ mô tả chế độ này tại <https://support.google.com/analytics/answer/997
 
 ## 4. Báo cáo sự cố — Firebase Crashlytics
 
-Khi app gặp lỗi và bị đóng đột ngột, SDK Firebase Crashlytics gửi cho Google một báo cáo sự cố để
-chúng tôi tìm và sửa lỗi ấy. Báo cáo gồm:
+Khi app gặp lỗi và bị đóng đột ngột, hoặc khi app không mở được một tệp của chính nó (chẳng hạn một
+hiệu ứng âm thanh) dù vẫn chạy tiếp, SDK Firebase Crashlytics gửi cho Google một báo cáo sự cố để chúng
+tôi tìm và sửa lỗi ấy. Báo cáo gồm:
 
 - dấu vết lỗi (stack trace): đoạn code nào đang chạy lúc lỗi xảy ra;
 - trạng thái của app lúc đó, gồm màn hình đang mở và các sự kiện gần nhất ở mục 3;
@@ -244,7 +245,7 @@ Email: hadosolution@gmail.com
 
 # CrabXiangqi Privacy Policy
 
-Effective 29 September 2026. Last updated 11 December 2026.
+Effective 29 September 2026. Last updated 29 December 2026.
 
 CrabXiangqi is an offline Xiangqi (Chinese chess) game for Android, iPhone and iPad. On Google Play
 it is published by **HaDoSolution**; on the App Store the seller is **Luan Vo**. Each is responsible
@@ -419,8 +420,9 @@ no identifier. Google describes this mode at <https://support.google.com/analyti
 
 ## 4. Crash reports — Firebase Crashlytics
 
-When the app hits an error and closes unexpectedly, the Firebase Crashlytics SDK sends Google a
-crash report so that we can find and fix the problem. The report contains:
+When the app hits an error and closes unexpectedly, or when it cannot open one of its own files (such as
+a sound effect) even though it keeps running, the Firebase Crashlytics SDK sends Google a crash report so
+that we can find and fix the problem. The report contains:
 
 - a stack trace: which part of the code was running when the error happened;
 - the state of the app at that moment, including the open screen and the most recent events from
