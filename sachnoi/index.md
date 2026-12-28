@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Sách Nói Hay
 
 # Chính sách quyền riêng tư của ứng dụng Sách Nói Hay
 
-*Có hiệu lực từ ngày 24/12/2026.* [English version below](#privacy-policy-english).
+*Có hiệu lực từ ngày 28/12/2026.* [English version below](#privacy-policy-english).
 
 Chính sách này giải thích ứng dụng Android **Sách Nói Hay** (mã ứng dụng `com.hadoso.sachnoi`)
 do **HaDoSolution** phát triển (sau đây gọi là "chúng tôi") thu thập, sử dụng và chia sẻ dữ liệu
@@ -14,8 +14,8 @@ nào khi bạn dùng ứng dụng. Chính sách chỉ áp dụng cho ứng dụn
 
 - Ứng dụng **không có tài khoản** và **không hỏi** tên, email hay số điện thoại của bạn.
 - Danh sách nghe gần đây, chỗ đang nghe dở, dấu trang và tốc độ phát **lưu trên máy của bạn**.
-  Firebase Analytics nhận sự kiện bắt đầu nghe và nghe hết chương, kèm mã sách và số chương, như
-  mô tả ở mục 4.2.
+  Firebase Analytics nhận sự kiện bắt đầu nghe, thời lượng đã nghe, lỗi phát và nghe hết chương,
+  kèm mã sách và số chương, như mô tả ở mục 4.2.
 - Ứng dụng **có quảng cáo** do Unity LevelPlay (gồm ironSource Ads và Unity Ads) cung cấp. Unity
   và Google Firebase thu một số dữ liệu thiết bị, như mã quảng cáo (Advertising ID), như mô tả ở
   mục 4.
@@ -90,7 +90,9 @@ của bạn. Ứng dụng không bao giờ tự đồng ý thay bạn. Cách Uni
 
 - **Firebase Analytics** thu mã phiên bản cài đặt (app-instance ID), mã quảng cáo Android, vị
   trí gần đúng suy ra từ IP và các sự kiện sử dụng: mở ứng dụng, màn hình đã xem, phiên dùng;
-  sách bạn bắt đầu nghe và chương bạn nghe hết (mã sách, số chương); số kết quả của một lần tìm
+  sách bạn bắt đầu nghe và chương bạn nghe hết (mã sách, số chương); mốc thời lượng bạn đã nghe một
+  sách (1, 5, 15 phút, kèm mã sách); lần một sách không phát được (mã sách, nhóm nguyên nhân) hay danh
+  sách sách không tải được (nhóm nguyên nhân); số kết quả của một lần tìm
   kiếm (không gửi từ khoá bạn gõ); việc gửi một yêu cầu sách; lần ứng dụng mời bạn đánh giá; và
   sự kiện quảng cáo (khởi tạo, tải, hiển thị, doanh thu ước tính của lượt hiển thị).
   Chúng tôi dùng chúng để biết tính năng nào được dùng và cải thiện ứng dụng. Ở EEA, Vương quốc
@@ -159,7 +161,7 @@ HaDoSolution, email: **hadosolution@gmail.com**
 
 # Privacy Policy – Sách Nói Hay (English)
 
-*Effective 24 December 2026.* This policy covers the Android app **Sách Nói Hay**
+*Effective 28 December 2026.* This policy covers the Android app **Sách Nói Hay**
 (`com.hadoso.sachnoi`), developed by **HaDoSolution**. This summary follows the Vietnamese
 version above, which prevails if they differ.
 
@@ -192,7 +194,9 @@ version above, which prevails if they differ.
   your behalf. See the [Unity privacy policy](https://unity.com/legal/privacy-policy).
 - **Analytics, crash reporting and configuration – Google Firebase:** Analytics collects an app-instance ID,
   the Advertising ID, coarse location from IP and usage events (app opens, screens, sessions;
-  the book you start and the chapters you finish, as book ID and chapter number; the number of
+  the book you start and the chapters you finish, as book ID and chapter number; how long you have
+  listened to a book (1, 5 and 15 minute marks, with the book ID); a book that fails to play (book ID and
+  a general cause) or a book list that fails to load (a general cause); the number of
   search results, never the search terms; book requests sent; review prompts; ad events such as
   loads, impressions and estimated revenue); Crashlytics collects crash
   traces, app state, device information and a Crashlytics installation ID (a different identifier
