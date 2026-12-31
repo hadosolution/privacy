@@ -4,7 +4,7 @@ title: Chính sách quyền riêng tư – Lời Vọng Cổ
 
 # Chính sách quyền riêng tư – Lời Vọng Cổ
 
-*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 07/12/2026. English version at the end of this page.*
+*Có hiệu lực từ ngày 30/10/2026, cập nhật ngày 31/12/2026. English version at the end of this page.*
 
 Ứng dụng **Lời Vọng Cổ** cho iPhone và iPad (sau đây gọi là "ứng dụng") do
 Luan Vo phát triển và phát hành. Chính sách này giải thích ứng dụng
@@ -169,11 +169,16 @@ Tìm hiểu thêm:
 
 ### Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ
 
-Với người dùng ở các khu vực này, ứng dụng không hiển thị quảng cáo và không
-khởi động bộ công cụ quảng cáo nào, nên không gửi dữ liệu nào cho các mạng quảng
-cáo. Firebase Analytics chạy ở chế độ không được đồng ý (không lưu dữ liệu phân
-tích hay quảng cáo trên thiết bị). Ứng dụng nhận biết khu vực từ quốc gia của tài
-khoản App Store, vùng và múi giờ cài trên thiết bị; không dùng vị trí.
+Với người dùng ở các khu vực này, ứng dụng hỏi ý bạn bằng một bảng lựa chọn của
+Google (User Messaging Platform) ở lần mở đầu tiên. Trước khi bạn trả lời, ứng
+dụng không hiển thị quảng cáo và không khởi động bộ công cụ quảng cáo nào. Bạn
+đồng ý thì quảng cáo có thể được cá nhân hoá; bạn từ chối thì ứng dụng vẫn hiển
+thị quảng cáo, nhưng không cá nhân hoá. Firebase Analytics theo đúng lựa chọn đó,
+và chạy ở chế độ không được đồng ý cho tới khi bạn chọn. Bạn đổi lựa chọn bất cứ
+lúc nào ở dòng "Quyền riêng tư" trong menu của ứng dụng. Google xác định bạn có ở
+các khu vực này hay không từ địa chỉ IP của thiết bị. Ứng dụng cũng tự nhận biết
+khu vực từ quốc gia của tài khoản App Store, vùng và múi giờ cài trên thiết bị, để
+tắt được quảng cáo ở đó khi không hỏi được ý bạn; ứng dụng không dùng vị trí.
 
 ## Trẻ em
 
@@ -205,7 +210,7 @@ chúng tôi hỗ trợ dễ hơn. Ứng dụng không tự gửi thư: bạn xem
 
 # Privacy Policy – Lời Vọng Cổ (English)
 
-*Effective October 30, 2026, updated December 7, 2026.*
+*Effective October 30, 2026, updated December 31, 2026.*
 
 **Lời Vọng Cổ** for iPhone and iPad (the "app") is developed and published by
 Luan Vo. This policy explains how the app handles your data.
@@ -345,11 +350,16 @@ Learn more: [Google Privacy Policy](https://policies.google.com/privacy) ·
 
 ### The EEA, the UK and Switzerland
 
-For users in these regions the app shows no ads and starts no advertising SDK,
-so no data is sent to ad networks. Firebase Analytics runs with consent denied
-(no analytics or advertising storage on the device). The app infers the region
-from the App Store account country and the region and time zone set on the
-device; it does not use location.
+For users in these regions the app asks for your choice with a Google consent
+form (User Messaging Platform) on first launch. Until you answer, the app shows
+no ads and starts no advertising SDK. If you consent, ads may be personalised;
+if you do not, the app still shows ads, but not personalised ones. Firebase
+Analytics follows the same choice, and runs with consent denied until you
+choose. You can change your choice at any time under "Quyền riêng tư" (Privacy)
+in the app menu. Google determines whether you are in these regions from the
+device's IP address. The app also infers the region from the App Store account
+country and the region and time zone set on the device, so that ads can be
+turned off there when you cannot be asked; the app does not use location.
 
 ## Children
 
