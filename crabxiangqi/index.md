@@ -2,7 +2,7 @@
 
 # Chính sách quyền riêng tư của CrabXiangqi
 
-Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 29/12/2026.
+Có hiệu lực từ 29/09/2026. Cập nhật lần cuối ngày 31/12/2026.
 
 CrabXiangqi là game cờ tướng chơi offline cho Android, iPhone và iPad. Trên Google Play, app do
 **HaDoSolution** phát hành; trên App Store, người bán là **Luan Vo**. Mỗi bên chịu trách nhiệm về dữ
@@ -17,10 +17,11 @@ cách nào. Chỗ nào Android và iPhone/iPad khác nhau, chính sách ghi riê
 - Ván cờ, lịch sử ván và cài đặt **nằm trên máy bạn**. Chúng tôi không có bản sao nào.
 - App hiện **một dải quảng cáo** trong ván cờ, qua các mạng quảng cáo Unity LevelPlay (gồm Unity Ads) và
   Google AdMob (mục 2); gửi **số liệu sử dụng ẩn danh** cho Google Analytics for Firebase; tải **cấu
-  hình quảng cáo** từ Firebase Remote Config; và gửi **báo cáo sự cố** cho Firebase Crashlytics khi
+  hình quảng cáo** từ Firebase Remote Config; hỏi **nền tảng xin đồng ý của Google** ở mỗi lần mở app xem
+  có cần hỏi bạn không (mục 2); và gửi **báo cáo sự cố** cho Firebase Crashlytics khi
   app bị lỗi. Các dịch vụ này là nơi duy nhất dữ liệu rời khỏi máy **tới một bên khác ngoài bạn**.
-- Nếu bạn ở **Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ**, app **không hiện quảng cáo**,
-  không khởi động mạng quảng cáo nào, và đặt Firebase Analytics ở chế độ không được đồng ý (mục 2).
+- Nếu bạn ở **Khu vực Kinh tế Châu Âu, Vương quốc Anh hoặc Thuỵ Sĩ**, app **hỏi bạn trước** khi hiện
+  quảng cáo, và bạn đổi được lựa chọn bất cứ lúc nào trong *Cài đặt → Quyền riêng tư* (mục 2).
 - App **không xin quyền theo dõi** của Apple, nên trên iPhone và iPad không mạng nào đọc được mã quảng
   cáo của Apple (IDFA). App cũng không xin quyền vị trí.
 - Khi bạn **chơi hai máy qua Wi-Fi**, tên máy và nước đi đi thẳng sang máy của người chơi cùng, trong
@@ -35,13 +36,16 @@ App lưu trong bộ nhớ riêng của nó trên máy:
 - ván đang đánh dở, để bạn chơi tiếp sau khi đóng app;
 - lịch sử tối đa 50 ván đã chơi và bảng thống kê thắng thua;
 - tiến độ bài học và cờ thế;
-- ngày mở app lần đầu, dùng để không hiện quảng cáo trong mấy ngày đầu;
+- ngày mở app lần đầu, số ngày bạn đã dùng app và lần mời chấm điểm gần nhất, để không mời bạn chấm
+  điểm quá sớm hay quá thường xuyên;
 - tên máy bạn đặt cho việc chơi qua Wi-Fi, nếu bạn đã sửa nó;
 - cấu hình quảng cáo tải lần gần nhất (mục 2), để dùng khi không có mạng;
-- trên iPhone và iPad: kết quả lần xét vùng gần nhất (bạn có ở khu vực nêu ở mục 2 hay không), để
-  lần mở sau không hiện quảng cáo trước khi xét lại.
+- lựa chọn của bạn trong form đồng ý của Google, nếu bạn được hỏi (mục 2). Các mạng quảng cáo và
+  Firebase đọc lựa chọn này trên máy để làm theo nó;
+- trên iPhone và iPad: kết quả lần đoán khu vực gần nhất và quốc gia của tài khoản App Store (mục 2).
 
-Những dữ liệu này không được gửi cho chúng tôi.
+Những dữ liệu này không được gửi cho chúng tôi. Để không hiện quảng cáo trong mấy ngày đầu, app đọc ngày
+cài app mà hệ điều hành ghi sẵn; các bản từ 1.5.0 trở về trước dùng ngày mở app lần đầu.
 
 - **Android:** nếu bạn bật sao lưu của Android, Android có thể sao lưu đúng tệp cài đặt ấy vào tài
   khoản Google của bạn để khôi phục khi đổi máy. Bản sao lưu do Google giữ theo [chính sách của
@@ -113,18 +117,30 @@ Google](https://policies.google.com/technologies/partner-sites).
 
 ### Khu vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ
 
-Nếu bạn ở các khu vực này, app **không hiện quảng cáo và không khởi động mạng quảng cáo nào**, nên
-không gửi dữ liệu nào cho các mạng ở trên. Firebase Analytics chạy ở chế độ không được đồng ý cho cả
-dữ liệu phân tích và dữ liệu quảng cáo (mục 3).
+Mỗi lần mở, app hỏi nền tảng xin đồng ý của Google (User Messaging Platform) xem bạn có ở các khu vực
+này không. Google nhận địa chỉ IP của bạn, dùng nó để suy ra khu vực, cùng số liệu về hiệu năng và về
+cách bạn dùng form. App không dùng quyền vị trí.
 
-App nhận biết khu vực từ các tín hiệu có sẵn trên máy, không dùng vị trí và không cần quyền nào:
+Ở các khu vực này, app hiện form đồng ý của Google và **không khởi động mạng quảng cáo nào trước khi
+bạn trả lời**:
+
+- **đồng ý:** Google, Unity và các đối tác nêu trong form được dùng dữ liệu ở trên cho quảng cáo cá
+  nhân hoá, và Firebase Analytics được ghi số liệu sử dụng (mục 3);
+- **không đồng ý:** app vẫn hiện quảng cáo, nhưng các mạng nhận được lựa chọn của bạn và không được
+  dùng dữ liệu của bạn để cá nhân hoá quảng cáo. Firebase Analytics ở chế độ không được đồng ý (mục 3);
+- **chọn từng mục đích và từng đối tác** trong phần tuỳ chọn của form.
+
+Bạn mở lại form để đổi ý bất cứ lúc nào trong *Cài đặt → Quyền riêng tư* của app. Ở nơi khác, Google
+trả lời là không cần hỏi, và app không hiện form.
+
+App còn tự đoán khu vực từ các tín hiệu có sẵn trên máy, để chúng tôi tắt được quảng cáo ở các khu vực này
+khi cần, chẳng hạn khi form của Google gặp sự cố:
 
 - trên Android: quốc gia của thẻ SIM, quốc gia của mạng di động, vùng và múi giờ cài trên máy;
 - trên iPhone và iPad: quốc gia của tài khoản App Store, vùng và múi giờ cài trên máy.
 
-Chỉ cần một tín hiệu chỉ vào các khu vực này là app coi bạn ở đó. App xét lại mỗi khi bạn quay lại
-app và khi múi giờ đổi; quảng cáo đang hiện bị gỡ ngay khi kết quả đổi. Trên iPhone và iPad, lần mở
-đầu tiên app không hiện quảng cáo cho tới khi biết quốc gia của tài khoản App Store.
+Chỉ cần một tín hiệu chỉ vào các khu vực này là app coi bạn ở đó. App đoán ngay trên máy, không dùng vị trí,
+không cần quyền nào, và không gửi các tín hiệu này hay kết quả đi đâu.
 
 ### Cấu hình quảng cáo (Firebase Remote Config)
 
@@ -162,11 +178,10 @@ dạng tổng hợp. Hộp chấm điểm là của Google Play hoặc App Store
 thẳng tới cửa hàng theo điều khoản của họ, và app không nhận được chúng.
 
 Ở lần mở app đầu tiên, Firebase Analytics bắt đầu ở chế độ **không được đồng ý** cho cả dữ liệu
-phân tích và dữ liệu quảng cáo. Mỗi khi app xét khu vực (mục 2), app đặt lại chế độ theo kết quả:
-không ở Khu vực Kinh tế Châu Âu, Vương quốc Anh hay Thuỵ Sĩ thì được đồng ý; ở đó thì không được đồng
-ý — kể cả khi trước đó bạn từng mở app ở nơi khác. Ở chế độ không được đồng ý, Firebase không đọc hay
-ghi mã nhận dạng phân tích trên máy, và chỉ có thể gửi các sự kiện không kèm mã nhận dạng nào. Google
-mô tả chế độ này tại <https://support.google.com/analytics/answer/9976101>.
+phân tích và dữ liệu quảng cáo. Ở nơi không cần hỏi (mục 2), app chuyển nó sang chế độ được đồng ý. Ở Khu
+vực Kinh tế Châu Âu, Vương quốc Anh và Thuỵ Sĩ, chế độ theo đúng lựa chọn của bạn trong form. Ở chế độ
+không được đồng ý, Firebase không đọc hay ghi mã nhận dạng phân tích trên máy, và chỉ có thể gửi các
+sự kiện không kèm mã nhận dạng nào. Google mô tả chế độ này tại <https://support.google.com/analytics/answer/9976101>.
 
 ## 4. Báo cáo sự cố — Firebase Crashlytics
 
@@ -183,12 +198,13 @@ tôi tìm và sửa lỗi ấy. Báo cáo gồm:
 
 Báo cáo không chứa ván cờ, nước đi hay bất cứ thứ gì bạn nhập vào. Firebase chỉ dùng dữ liệu này để
 cung cấp dịch vụ báo cáo sự cố. Báo cáo được gửi ở mọi nơi, kể cả châu Âu, vì nó chỉ dùng để sửa lỗi
-của app; việc xét khu vực ở mục 2 không ảnh hưởng tới nó.
+của app; lựa chọn của bạn trong form ở mục 2 không ảnh hưởng tới nó.
 
 ## 5. Chia sẻ dữ liệu
 
 Dữ liệu ở mục 2 đi tới mạng quảng cáo đang được hỏi — Unity hoặc Google — và mỗi bên có
-thể chia sẻ tiếp theo chính sách của mình đã dẫn ở đó. Dữ liệu ở mục 3 và 4, cùng yêu cầu tải cấu
+thể chia sẻ tiếp theo chính sách của mình đã dẫn ở đó. Riêng nền tảng xin đồng ý của Google nhận địa
+chỉ IP của bạn ở mỗi lần mở app, dù mạng nào đang được hỏi và dù bạn ở đâu. Dữ liệu ở mục 3 và 4, cùng yêu cầu tải cấu
 hình quảng cáo, đi tới Google, bên cung cấp các dịch vụ Firebase. Chúng tôi không gửi dữ liệu của bạn
 cho ai khác và không bán nó.
 
@@ -245,7 +261,7 @@ Email: hadosolution@gmail.com
 
 # CrabXiangqi Privacy Policy
 
-Effective 29 September 2026. Last updated 29 December 2026.
+Effective 29 September 2026. Last updated 31 December 2026.
 
 CrabXiangqi is an offline Xiangqi (Chinese chess) game for Android, iPhone and iPad. On Google Play
 it is published by **HaDoSolution**; on the App Store the seller is **Luan Vo**. Each is responsible
@@ -260,11 +276,13 @@ Where Android and iPhone/iPad differ, the policy says so for each.
 - Your games, game history and settings **stay on your device**. We keep no copy.
 - The app shows **one banner ad** during a game, through the Unity LevelPlay (including Unity Ads)
   and Google AdMob ad networks (section 2); sends **anonymous usage statistics** to Google Analytics for
-  Firebase; downloads its **ad configuration** from Firebase Remote Config; and sends a **crash
+  Firebase; downloads its **ad configuration** from Firebase Remote Config; asks **Google's consent
+  platform** each time it opens whether you need to be asked (section 2); and sends a **crash
   report** to Firebase Crashlytics when the app fails. Those services are the only places data leaves
   your device **for anyone other than you**.
-- If you are in the **European Economic Area, the United Kingdom or Switzerland**, the app **shows no
-  ads**, starts no ad network, and runs Firebase Analytics with consent denied (section 2).
+- If you are in the **European Economic Area, the United Kingdom or Switzerland**, the app **asks you
+  first** before showing ads, and you can change your choice at any time in *Settings → Privacy*
+  (section 2).
 - The app **does not ask for Apple's tracking permission**, so on iPhone and iPad no network can read
   Apple's advertising identifier (IDFA). The app does not ask for location permission either.
 - When you **play two devices over Wi-Fi**, your device name and your moves go straight to the other
@@ -279,13 +297,17 @@ The app keeps, in its own private storage on your device:
 - an unfinished game, so you can resume it after closing the app;
 - a history of up to 50 finished games, and your win/loss statistics;
 - your progress through the lessons and puzzles;
-- the date you first opened the app, used to show no ads during the first few days;
+- the date you first opened the app, the number of days you have used it and the last time it invited
+  you to rate it, so that it does not ask too early or too often;
 - the device name you set for playing over Wi-Fi, if you changed it;
 - the most recently downloaded ad configuration (section 2), for use when you are offline;
-- on iPhone and iPad: the result of the last region check (whether you are in a region listed in
-  section 2), so that the next launch shows no ads before the region is checked again.
+- your choice in Google's consent form, if you were asked (section 2). The ad networks and Firebase
+  read this choice on your device in order to follow it;
+- on iPhone and iPad: the result of the last region estimate and the country of your App Store account
+  (section 2).
 
-None of this is sent to us.
+None of this is sent to us. To show no ads during the first few days, the app reads the install date
+already recorded by the operating system; versions 1.5.0 and earlier use the date you first opened the app.
 
 - **Android:** if you turn on Android backup, Android may back up that settings file to your Google
   account so it can be restored on a new device. Google holds that backup under [Google's Privacy
@@ -358,22 +380,32 @@ services](https://policies.google.com/technologies/partner-sites).
 
 ### The European Economic Area, the United Kingdom and Switzerland
 
-If you are in these regions, the app **shows no ads and starts no ad network**, so no data is sent to
-the networks above. Firebase Analytics runs with consent denied for both analytics and advertising
-data (section 3).
+Each time it opens, the app asks Google's consent platform (User Messaging Platform) whether you are in
+one of these regions. Google receives your IP address, from which it derives your region, along with
+performance data and data about how you use the form. The app does not use location permission.
 
-The app works out your region from signals already on your device, without using your location and
-without asking for any permission:
+In these regions, the app shows Google's consent form and **starts no ad network until you answer**:
+
+- **consent:** Google, Unity and the partners listed in the form may use the data above for
+  personalised ads, and Firebase Analytics may record usage statistics (section 3);
+- **do not consent:** the app still shows ads, but the networks receive your choice and may not use your
+  data to personalise them. Firebase Analytics runs with consent denied (section 3);
+- **choose individual purposes and partners** in the form's options.
+
+You can reopen the form and change your mind at any time in the app, under *Settings → Privacy*.
+Elsewhere, Google answers that no consent is needed and the app shows no form.
+
+The app also estimates your region itself from signals already on your device, so that we can turn ads off
+in these regions when needed, for example if Google's form stops working:
 
 - on Android: the country of your SIM card, the country of your mobile network, and the region and
   time zone set on your device;
 - on iPhone and iPad: the country of your App Store account, and the region and time zone set on
   your device.
 
-One signal pointing to these regions is enough for the app to treat you as being there. The app
-checks again whenever you return to it and when the time zone changes; an ad on screen is removed as
-soon as the result changes. On iPhone and iPad, the very first launch shows no ads until the country
-of your App Store account is known.
+One signal pointing to these regions is enough for the app to treat you as being there. The estimate is
+made on your device, without using your location and without asking for any permission, and neither the
+signals nor the result are sent anywhere.
 
 ### Ad configuration (Firebase Remote Config)
 
@@ -412,11 +444,10 @@ rating prompt belongs to Google Play or the App Store: the stars and review you 
 to the store under its terms, and the app never receives them.
 
 The first time you open the app, Firebase Analytics begins with **consent denied** for both analytics
-and advertising data. Each time the app checks your region (section 2), it sets consent from the
-result: granted if you are not in the European Economic Area, the United Kingdom or Switzerland;
-denied if you are — even if you opened the app somewhere else before. With consent denied, Firebase
-neither reads nor writes analytics identifiers on your device, and may only send events that carry
-no identifier. Google describes this mode at <https://support.google.com/analytics/answer/9976101>.
+and advertising data. Where no consent is needed (section 2), the app switches it to consent granted. In
+the European Economic Area, the United Kingdom and Switzerland, it follows your choice in the form.
+With consent denied, Firebase neither reads nor writes analytics identifiers on your device, and may
+only send events that carry no identifier. Google describes this mode at <https://support.google.com/analytics/answer/9976101>.
 
 ## 4. Crash reports — Firebase Crashlytics
 
@@ -434,12 +465,13 @@ that we can find and fix the problem. The report contains:
 
 The report contains no games, moves or anything you type. Firebase uses this data only to provide
 its crash reporting service. Crash reports are sent everywhere, including Europe, because they are
-used only to fix the app; the region check described in section 2 does not affect them.
+used only to fix the app; your choice in the form described in section 2 does not affect them.
 
 ## 5. Sharing
 
 The data in section 2 goes to the ad network being asked — Unity or Google — and each may
-share it further under its own policy linked there. The data in sections 3 and 4, and the request
+share it further under its own policy linked there. Separately, Google's consent platform receives your
+IP address each time the app opens, whichever network is asked and wherever you are. The data in sections 3 and 4, and the request
 for the ad configuration, go to Google, which provides the Firebase services. We send your data to no
 one else, and we do not sell it.
 
